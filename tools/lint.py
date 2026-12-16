@@ -97,10 +97,14 @@ def check_uncited_raw(raw, source_pages):
 
 
 def check_model_scope(pages):
-    scoped = [p for p in pages if p["fm"].get("models") or p["fm"].get("status") == "legacy"]
+    def filled(v):
+        # Frontmatter values are strings; "[]" and "" mean "not set".
+        return bool(v) and v.strip() not in ("[]", '""', "''")
+
+    scoped = [p for p in pages if filled(p["fm"].get("models", "")) or p["fm"].get("status") == "legacy"]
     found = []
     for p in scoped:
-        if p["fm"].get("models") and not p["fm"].get("as_of"):
+        if filled(p["fm"].get("models", "")) and not filled(p["fm"].get("as_of", "")):
             found.append(f"{p['rel']}: has models: but no as_of:")
         if p["fm"].get("status") == "legacy" and not p["fm"].get("superseded_by"):
             found.append(f"{p['rel']}: status legacy but no superseded_by:")

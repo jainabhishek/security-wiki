@@ -46,6 +46,7 @@ not have its page yet.
 - [[prompt-injection-defenses]] — design patterns that limit damage: Rule of Two, CaMeL, FIDES, spotlighting, classifiers
 - [[llm-application-security]] — risks in AI features a team ships (OWASP LLM Top 10, agentic Top 10)
 - [[ai-red-teaming]] — testing AI systems and agents for failures, and failure-mode taxonomies
+- [[agent-monitoring-and-audit-logging]] — recording and reviewing what agents do: action logs, monitors, and alerts
 
 ### AI-written code
 
@@ -97,7 +98,8 @@ not have its page yet.
 ### Products, tools, and systems
 
 - AI coding agents: [[claude-code]] · [[codex]] · [[gemini-cli]]
-- AI security systems: [[codex-security]] · [[big-sleep]] · [[codemender]] · [[llamafirewall]] · [[cyberseceval]]
+- Agent protocols: [[model-context-protocol]]
+- AI security systems and benchmarks: [[codex-security]] · [[big-sleep]] · [[codemender]] · [[llamafirewall]] · [[cyberseceval]] · [[agentdojo]]
 - Code security tooling: [[codeql]] · [[dependabot]] · [[oss-fuzz]] · [[openssf-scorecard]] · [[sigstore]] · [[osv]]
 - Proof tools: [[lean]] · [[rocq]] · [[isabelle]] · [[fstar-and-hacl-star]] · [[dafny]] · [[verus]] · [[kani]] · [[cbmc]] · [[frama-c]] · [[saw-and-cryptol]] · [[tamarin-prover]] · [[proverif]] · [[aeneas]]
 - Proof projects: [[code-proof]] · [[lean-openssl]] · [[alphaproof-code]] · [[aristotle]] · [[cedar]] · [[sel4]]

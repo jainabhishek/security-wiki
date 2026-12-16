@@ -84,6 +84,8 @@ sentence or in the cited source page's `evidence:` frontmatter field:
 | `vendor-measured` | A vendor's own measurement of its own system, with method shown. |
 | `vendor-claim` | A vendor's claim that nobody outside the vendor can check yet. |
 | `docs` | Product documentation that states how a product behaves. |
+| `advisory` | A security advisory or incident report from a maintainer, registry, or CNA (for example oss-security, GHSA, PyPI incident posts). |
+| `community-guide` | Guidance from an open working group that is not a formal standard (for example OpenSSF guides, OWASP cheat sheets). |
 
 Write "X reports" or "X claims" for `vendor-claim` facts. Never state them as
 plain fact.
@@ -110,11 +112,14 @@ Some security claims hold only for one model: cyber-capability ratings in a
 system card, prompt-injection success rates, and per-model safeguards. Any page carrying claims true only of specific models must declare:
 
 ```yaml
-models: [claude-fable-5-2, gpt-6.3-astra]   # exact API model IDs
+models: [claude-fable-5-2, "GPT-5.6 Sol"]   # API model IDs; else the name the source prints
 as_of: YYYY-MM-DD                       # date the claims were verified
 ```
 
 Rules for these pages:
+
+- **Use the exact API model ID when the source gives it.** Otherwise write the
+  model name exactly as the source prints it, in quotes. Never guess an ID.
 
 - **Scope follows the vendor's own current/legacy split.** Ingest guidance only
   for models the vendor lists as current; do not invent a version rule of our own
