@@ -1,0 +1,313 @@
+# Wiki Schema
+
+This repository is an **LLM-maintained research wiki** on how to secure a
+codebase, built on the pattern in [`README.md`](README.md).
+
+**Topic.** How a software company of 20 to 200 people secures its codebase:
+the code itself, its dependencies and build pipeline, its secrets and access
+controls, the AI agents that read and change the code, and the ways to find
+and prove bugs with and without AI. Out of scope: network and cloud
+infrastructure, model training and model-weight security, and compliance
+certification as such. `sources.md` holds the approved source list. You (the LLM agent) are the sole author and maintainer
+of everything under `wiki/`. The human curates sources, directs analysis, and
+asks questions. You do all the reading, summarizing, cross-referencing, filing,
+and bookkeeping.
+
+Read this file at the start of every session. It is the contract.
+
+---
+
+## Layers
+
+1. **`raw/`** — Immutable source documents (articles, papers, reports, notes,
+   data). You **read** from here but **never modify or delete** anything in it.
+   This is the source of truth. Images go in `raw/assets/`.
+2. **`wiki/`** — Everything you generate. You own this layer entirely.
+3. **This file (`AGENTS.md`)** — The schema. Conventions and workflows. You and
+   the human co-evolve it as the wiki matures. When you discover a convention
+   that works, write it down here.
+   <!-- sync-note -->
+   Generated from `CLAUDE.md` by `tools/sync_agents.py`. Do not edit this
+   file directly; edit `CLAUDE.md` and rerun the script.
+   <!-- /sync-note -->
+
+Navigation files at the repo root:
+- **`index.md`** — content catalog (what exists, by category).
+- **`log.md`** — append-only chronological record (what happened, when).
+
+---
+
+## Wiki structure
+
+```
+wiki/
+  overview.md          # Top-level orientation + the current thesis/synthesis
+  sources/             # One page per ingested source (the summary)
+  entities/            # People, orgs, products, datasets, places — proper nouns
+  concepts/            # Ideas, methods, theories, recurring topics
+  synthesis/           # Comparisons, analyses, answers worth keeping (from queries)
+```
+
+Filenames: lowercase `kebab-case.md` (e.g. `transformer-architecture.md`).
+Keep names stable — pages are linked by filename. Rename only with a full
+back-reference sweep.
+
+## Page conventions
+
+- Every page starts with **YAML frontmatter** (see `templates/`). At minimum:
+  `title`, `type`, `created`, `updated`, `tags`. Source pages also carry
+  `source_url`/`source_path` and `author`/`date`.
+- **Wikilinks**: link with Obsidian-style double-bracket links using the target
+  page slug, with no `.md` and no path. Cross-reference aggressively — a fact
+  about an entity that appears in a source should link both ways.
+- **Cite sources inline.** Any non-obvious claim on an entity/concept/synthesis
+  page should cite the real source page it came from.
+- **Atomic pages.** One entity or one concept per page. If a page is growing two
+  distinct topics, split it.
+- Prefer **updating** an existing page over creating a near-duplicate. Run
+  `tools/dedup.py check <slug>` before you create any page (see Ingest).
+- When new data **contradicts** an existing claim, do not silently overwrite.
+  Add a `## Contradictions / open questions` note recording both claims, their
+  sources, and dates. Flag it to the human.
+
+### Evidence labels
+
+Security claims vary in how far anyone can check them. Every claim on a
+concept, entity, or synthesis page carries one of these labels, either in the
+sentence or in the cited source page's `evidence:` frontmatter field:
+
+| Label | Meaning |
+|-------|---------|
+| `standard` | A published standard or government guidance (NIST, CISA, OWASP, MITRE, ETSI). |
+| `peer-reviewed` | A paper in a peer-reviewed venue. |
+| `preprint` | An arXiv or similar paper without peer review. |
+| `vendor-measured` | A vendor's own measurement of its own system, with method shown. |
+| `vendor-claim` | A vendor's claim that nobody outside the vendor can check yet. |
+| `docs` | Product documentation that states how a product behaves. |
+
+Write "X reports" or "X claims" for `vendor-claim` facts. Never state them as
+plain fact.
+
+### The word "verified"
+
+Never describe code as "verified" or "proved" without its scope: the tool
+and its version, the property proved, the code or build that the proof
+covers, and the stated assumptions. A proof covers only what its
+specification states. Lean's kernel had a soundness bug in 2026 (fixed after
+v4.31.0), so a Lean claim names the Lean version and the checker used.
+
+### Time-scoped claims
+
+Standards, tools, and threat data change fast. A source page records the
+edition or version it describes (for example `OWASP Top 10:2025`,
+`SLSA v1.2`, `Lean v4.35.0`). When a newer edition replaces an older one,
+mark the old source page `status: superseded` with `superseded_by:`, and keep
+its claims as true of that edition.
+
+### Model-scoped pages
+
+Some security claims hold only for one model: cyber-capability ratings in a
+system card, prompt-injection success rates, and per-model safeguards. Any page carrying claims true only of specific models must declare:
+
+```yaml
+models: [claude-fable-5-2, gpt-6.3-astra]   # exact API model IDs
+as_of: YYYY-MM-DD                       # date the claims were verified
+```
+
+Rules for these pages:
+
+- **Scope follows the vendor's own current/legacy split.** Ingest guidance only
+  for models the vendor lists as current; do not invent a version rule of our own
+  (e.g. "5-series only"), which needs hand-editing at every release.
+- **Values live in `wiki/sources/`, never in concepts.** Concept pages hold
+  durable axes and frameworks; a concept page must not contain effort settings,
+  token limits, parameter names, or per-model behaviors.
+- **A model leaving its vendor's current list makes every page scoped to it stale
+  by construction.** Re-verify, retire, or mark legacy; do not silently carry
+  forward.
+- **Marking a page legacy.** Keep the page, and add `status: legacy` plus
+  `superseded_by: [<slug>, ...]` to its frontmatter. Put a one-line banner at
+  the top of the body that names the vendor's legacy listing, the date checked,
+  and the replacement pages. Move the page to the "Legacy" subsection of
+  `index.md`. Do not edit the page's claims: they stay true of the legacy model.
+
+---
+
+## Operations
+
+### Ingest (a new source arrives in `raw/`)
+
+1. Read the source fully. For markdown with inline images, read the text first,
+   then view referenced images in `raw/assets/` separately if they add context.
+2. Discuss key takeaways with the human (unless told to batch silently).
+3. **Check for duplicates before you create any page.** Run
+   `python3 tools/dedup.py check <slug> --title "<title>"`, and for a source
+   page add `--url <source_url> --path raw/<file>`. The tool compares the slug,
+   the title, and the source with every existing page, near matches included.
+   - Exit 0: no candidates. Create the page.
+   - Exit 1: candidates found. Do not create the page. Show the human each
+     proposed merge and wait. The tool never merges, and neither do you
+     without the human's approval. If the human approves a merge, update the
+     existing page instead. If the human says the pages are distinct, add the
+     pair to `dedup-ignore.txt` with the reason, then create the page.
+4. Create `wiki/sources/<slug>.md` from `templates/source.md` — a faithful
+   summary with citations back to specific sections. Keep the source's exact
+   numbers, names, and short quotes on the source page, so a concept page can
+   cite them instead of restating them.
+5. Update or create affected **entity** and **concept** pages (step 3 applies
+   to each new page). A single source typically touches **10–15 pages**. Add
+   wikilinks both directions.
+6. Update **`wiki/overview.md`** if the source shifts the thesis.
+7. Update **`index.md`** (add new pages, refresh one-line summaries).
+8. Append an entry to **`log.md`** (see format below).
+9. Bump `updated:` frontmatter on every page you touched.
+10. Run `python3 tools/lint.py`. Fix any problem that your ingest caused.
+
+**Agent-written captures of web sources.** When the agent fetches a web page
+into `raw/`, the capture is a condensed paraphrase, not a copy. The repo is
+public and the sources are copyrighted. Keep every heading, number, parameter
+name, and code identifier; paraphrase prose and example prompts; quote at most a
+few short phrases (under 15 words each). The header records the URL, publisher,
+byline date, capture date, and the fetch method actually used. Captures written
+before 2026-10-12 that quote prompt blocks verbatim stay as they are, because
+`raw/` is immutable.
+
+### Query (the human asks a question)
+
+The wiki is the map; `raw/` is the record. A wiki page tells you which sources
+matter and how they connect. A summary can drop or round a specific fact, so
+exact facts come from the raw source.
+
+1. **Find pages from the map.** Read `index.md` to locate candidate pages. Run
+   `python3 tools/search.py "<query>" --scope wiki` for anything not obvious
+   from the index.
+2. Read the relevant pages and draft the answer from them.
+3. **Confirm specific claims in `raw/` before you answer.** For every exact
+   number, quote, date, parameter name, or other specific claim in the answer:
+   - Follow the wiki page's citation to its source page, then open the file in
+     that page's `source_path`.
+   - Find the passage, for example with
+     `python3 tools/search.py "<terms>" --scope raw`. Each raw result gives a
+     `path:line` and the source page that cites it.
+   - Cite the raw line next to the source page, for example
+     `[[source-slug]] (raw/source-slug.md:42)`.
+   - If the raw source disagrees with the wiki page, the raw source wins. Answer
+     from the raw source, fix the wiki page, and record the fix in `log.md`.
+   - If no raw source supports the claim, say so in the answer. Do not present
+     it as a sourced fact.
+4. Run `python3 tools/search.py "<query>" --scope raw` once more for detail
+   that no wiki page summarizes. A strong raw match with no matching wiki
+   page is a gap: mention it, and offer to update the wiki.
+5. If the answer is durable and reusable (a comparison, an analysis, a discovered
+   connection), **file it** into `wiki/synthesis/` so the exploration compounds.
+   Then update `index.md` and `log.md`.
+6. Answers may take other forms when asked: comparison table, Marp slides,
+   matplotlib chart. Default to a markdown page.
+
+### Lint (health check, run periodically)
+
+Lint has two parts. Report both, and don't auto-fix without confirmation.
+
+**1. Mechanical checks.** Run `python3 tools/lint.py` and paste its summary
+table into the report. Every check prints what it examined and how many
+problems it found, so "0 found" means "checked and found none". The checks:
+
+| Check | What it finds |
+|-------|---------------|
+| `frontmatter` | pages missing `title`, `type`, `created`, `updated`, or `tags` |
+| `broken-links` | `[[wikilinks]]` in `wiki/` and `index.md` with no target page |
+| `orphans` | pages with no inbound wikilink from another page |
+| `not-in-index` | pages that `index.md` does not link to |
+| `no-citation` | non-source pages that link to no source page |
+| `source-file` | source pages whose `source_path` is missing from `raw/` |
+| `uncited-raw` | raw files that no source page names in `source_path` |
+| `model-scope` | `models:` with no `as_of:`; `status: legacy` with no `superseded_by:` |
+| `duplicates` | possible duplicate pages, from `tools/dedup.py --all` |
+
+For each duplicate pair, propose a merge and let the human decide, as in
+Ingest step 3.
+
+**2. Judgment checks.** The tool cannot do these. Read pages, and for each one
+say what you read, so the human knows its coverage:
+- **Contradictions** between pages.
+- **Stale claims** superseded by newer sources.
+- **Missing pages** — concepts/entities referenced but with no page.
+- **Missing cross-references** — pages that should link but don't.
+- **Data gaps** — open questions a web search or new source could fill.
+- Suggest new questions to investigate and sources to seek.
+
+---
+
+## `log.md` entry format
+
+Append-only. Newest at the bottom. One line per event, parseable with
+`grep "^## \[" log.md`:
+
+```
+## [YYYY-MM-DD] ingest | <Source Title>
+- summary: wiki/sources/<slug>.md
+- touched: <entity-page>, <concept-page>, overview
+```
+
+Use the event types: `ingest`, `query`, `lint`, `schema` (changes to this file).
+
+---
+
+## Tools
+
+All tools are pure stdlib Python with no install step. They resolve paths from
+their own location and know only the layout (`raw/`, `wiki/`, `index.md`), so
+another wiki with the same layout can copy `tools/` unchanged.
+
+- **`tools/search.py "<query>"`** — local BM25 search over `wiki/` and `raw/`.
+  Each result is labeled `[wiki]` or `[raw]` and gives `path:line` for the best
+  matching line. `--scope wiki|raw|all` limits the search (default `all`).
+  `-n N` sets the result count. `--list` lists documents in scope. `--orphans`
+  lists wiki pages with no inbound links.
+- **`tools/dedup.py check <slug> [--title T] [--url U] [--path P]`** — run
+  before you create a page. Proposes merges with existing pages; never edits a
+  file. `tools/dedup.py --all` compares every pair of pages. Exit 1 means a
+  human must decide. Pairs judged distinct go in `dedup-ignore.txt`.
+- **`tools/lint.py`** — the mechanical lint checks, with counts for each.
+  Exit 1 if any check found a problem.
+- **`tools/sync_agents.py`** — regenerates `AGENTS.md` from this file.
+  `--check` exits 1 if `AGENTS.md` is stale.
+- **`tools/wikilib.py`** — shared loaders for the tools above; not run directly.
+
+---
+
+## Bulk ingest (many sources at once)
+
+When agents capture many sources in parallel:
+
+- `sources-manifest.tsv` assigns every approved source its ID, slug,
+  priority, and section. The slug is both the raw file name and the source
+  page name. Never invent a slug for a manifest source.
+- Each agent owns only the files for its assigned IDs: `raw/<slug>.md` and
+  `wiki/sources/<slug>.md`. No agent edits concept, entity, index, overview,
+  or log files during capture.
+- Source pages link only to concept and entity slugs from the page plan in
+  `index.md`. An agent that needs a page outside the plan lists the proposed
+  slug in its report, and the human or the lead agent decides.
+- Concept and entity pages are written after capture, one owner per page.
+
+**How to capture a page.** Run
+`python3 -I tools/fetch_text.py <url> --save <scratch dir>` and read the whole
+output. It prints the HTTP status, the final URL, and the full text. For a
+PDF, it runs `tools/pdftext.swift`. Use a summarizing fetch tool only when
+`fetch_text.py` fails, and record that in the capture header, because a
+summary can drop or round facts.
+
+## Style
+
+Follow the plain-English rules (ASD-STE100 style):
+
+- One word, one meaning. Pick one name per thing and repeat it.
+- One idea per sentence. Descriptions: 25 words or fewer.
+- Active voice with a named actor. Present tense.
+- Concrete over evaluative: give numbers, versions, paths, and identifiers.
+  Delete "robust", "seamless", "significantly", and similar filler.
+- Write densely and factually. This is a reference work, not an essay.
+- Neutral, encyclopedic tone. Attribute claims; don't editorialize.
+- When unsure whether something belongs, prefer filing it over losing it —
+  the lint pass will catch redundancy later.
