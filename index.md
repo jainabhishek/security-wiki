@@ -66,6 +66,7 @@ not have its page yet.
 - [[ai-assisted-formal-verification]] — AI agents that write proofs of real code (Axiom, Meta, DeepMind, Anthropic and Theorem, MIT)
 - [[proof-trust-base]] — what you must trust in a proof: kernels, checkers, axioms, the compiler, and the 2026 Lean kernel bug
 - [[specification-gap]] — a proof covers only what its specification states: the gap between proved and intended
+- [[program-logics]] — Hoare logic and separation logic: the reasoning rules behind most proofs of code
 - [[rust-verification]] — tools for proving Rust code: Verus, Kani, Aeneas, Anneal, and the std-library challenge
 - [[verified-cryptography]] — proved crypto code in production: HACL*, SymCrypt, libcrux, CryptoProver
 - [[protocol-verification]] — proving protocol designs against an attacker: Tamarin, ProVerif, TLS 1.3, Signal
@@ -80,7 +81,7 @@ not have its page yet.
 ### Organizations
 
 - [[anthropic]] · [[openai]] · [[google]] · [[google-deepmind]] · [[project-zero]] · [[meta]] · [[microsoft]] · [[github]] · [[aws]]
-- [[nist]] · [[cisa]] · [[ncsc-uk]] · [[mitre]] · [[owasp]] · [[openssf]] · [[darpa]] · [[lean-fro]]
+- [[nist]] · [[cisa]] · [[ncsc-uk]] · [[enisa]] · [[mitre]] · [[owasp]] · [[openssf]] · [[darpa]] · [[lean-fro]]
 - [[axiom-math]] · [[harmonic]] · [[math-inc]] · [[galois]] · [[genproof]]
 
 ### Standards and frameworks
@@ -99,9 +100,10 @@ not have its page yet.
 
 - AI coding agents: [[claude-code]] · [[codex]] · [[gemini-cli]]
 - Agent protocols: [[model-context-protocol]]
-- AI security systems and benchmarks: [[codex-security]] · [[big-sleep]] · [[codemender]] · [[llamafirewall]] · [[cyberseceval]] · [[agentdojo]]
+- Vendor cyber-defense programs: [[daybreak]] (OpenAI) · [[project-glasswing]] (Anthropic)
+- AI security systems and benchmarks: [[codex-security]] · [[claude-security]] · [[big-sleep]] · [[codemender]] · [[llamafirewall]] · [[cyberseceval]] · [[agentdojo]]
 - Code security tooling: [[codeql]] · [[dependabot]] · [[oss-fuzz]] · [[openssf-scorecard]] · [[sigstore]] · [[osv]]
-- Proof tools: [[lean]] · [[rocq]] · [[isabelle]] · [[fstar-and-hacl-star]] · [[dafny]] · [[verus]] · [[kani]] · [[cbmc]] · [[frama-c]] · [[saw-and-cryptol]] · [[tamarin-prover]] · [[proverif]] · [[aeneas]]
+- Proof tools: [[lean]] · [[rocq]] · [[isabelle]] · [[fstar-and-hacl-star]] · [[dafny]] · [[verus]] · [[kani]] · [[cbmc]] · [[frama-c]] · [[saw-and-cryptol]] · [[tamarin-prover]] · [[proverif]] · [[aeneas]] · [[compcert]]
 - Proof projects: [[code-proof]] · [[lean-openssl]] · [[alphaproof-code]] · [[aristotle]] · [[cedar]] · [[sel4]]
 
 ## Sources
