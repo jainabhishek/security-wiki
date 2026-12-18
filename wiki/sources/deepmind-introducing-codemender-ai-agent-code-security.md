@@ -54,7 +54,7 @@ CodeMender uses Gemini Deep Think models with program analysis tools (static and
 ## Notable claims & data
 
 - `vendor-claim`: 72 upstreamed fixes in six months; the bounds-safety claim about CVE-2023-4863 is Google's judgment, not a test result.
-- The page gives no false-patch rate. Compare [[arxiv-sok-darpa-s-ai-cyber-challenge-competition]], which measured 16 to 46% semantically wrong patches among AI patchers that passed tests.
+- The page gives no false-patch rate. Compare [[arxiv-sok-darpa-s-ai-cyber-challenge-competition]], which measured semantically wrong patches among patches that passed automatic checks: 16 to 21% for the high-accuracy contest systems and 38 to 46% for two baseline agents.
 
 ## Connections
 

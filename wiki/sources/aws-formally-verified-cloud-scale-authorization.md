@@ -24,7 +24,7 @@ tags: [dafny, aws, authorization, shadow-testing, java]
 
 ## Summary
 
-AWS rewrote its authorization engine, invoked 1 billion times per second, in Dafny and proved it correct against an executable specification. A custom compiler turns the Dafny into readable Java. The team tested the specification against the old engine with differential tests and with shadow testing on production traffic. AWS deployed AuthV2 in early 2024 and reports average latency down 65% across services. The paper shows what a proof effort needs beyond a verifier: a trustworthy spec, a compiler people accept, and stable proofs.
+AWS rewrote its authorization engine, invoked 1 billion times per second, in Dafny and proved it correct against an executable specification. A custom compiler turns the Dafny into readable Java. The team tested the specification against the old engine with differential tests and with shadow testing on production traffic. AWS deployed AuthV2 in early 2024 and reports average latency down 65% across all services (69% on four high-traffic services). The paper shows what a proof effort needs beyond a verifier: a trustworthy spec, a compiler people accept, and stable proofs.
 
 ## Key points
 

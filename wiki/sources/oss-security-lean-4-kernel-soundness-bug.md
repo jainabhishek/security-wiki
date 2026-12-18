@@ -24,7 +24,7 @@ tags: [lean, kernel, soundness-bug, proof-trust, advisory, supply-chain]
 
 ## Summary
 
-Jonathan Brossard posted this advisory on 2026-08-02. It describes a kernel bug in Lean 4 up to and including v4.31.0 and nightlies through 2026-07-27. The kernel accepted a projection whose structure name did not match the value's type. With a hash collision this produced a proof of `False`. The forged proof ran with `--trust=0`, listed no axioms, and passed the `leanchecker` replay and the independent Nanoda checker. The fix was in `nightly-2026-07-29`. The label `preprint` is a stand-in: this is a public advisory by a third party, not a paper, and the wiki's label set has no better fit.
+Jonathan Brossard posted this advisory on 2026-08-02. It describes a kernel bug in Lean 4 up to and including v4.31.0 and nightlies through 2026-07-27. The kernel accepted a projection whose structure name did not match the value's type. With a hash collision this produced a proof of `False`. The forged proof ran with `--trust=0`, listed no axioms, and passed the `leanchecker` replay and the independent Nanoda checker. The fix was in `nightly-2026-07-29`. The page carries the `advisory` label: this is a public advisory by a third party, not a paper.
 
 ## Key points
 

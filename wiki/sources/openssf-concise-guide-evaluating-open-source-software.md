@@ -24,7 +24,7 @@ tags: [dependency-vetting, openssf, checklist, typosquatting]
 
 ## Summary
 
-The guide is a checklist in eight groups: initial assessment, maintenance and sustainability, security practices, usability and security, adoption and licensing, practical testing, code evaluation, and further resources. It asks whether you need the dependency, whether it is the real project, whether anyone maintains it, whether it follows security practice, and whether it behaves safely when you install and run it. The guide says that any named tool is only an example, and that even good projects fail some questions. It is guidance from a foundation working group. The wiki labels it `standard`, but it is not a formal standard like NIST or OWASP Top 10.
+The guide is a checklist in eight groups: initial assessment, maintenance and sustainability, security practices, usability and security, adoption and licensing, practical testing, code evaluation, and further resources. It asks whether you need the dependency, whether it is the real project, whether anyone maintains it, whether it follows security practice, and whether it behaves safely when you install and run it. The guide says that any named tool is only an example, and that even good projects fail some questions. It is guidance from a foundation working group. The wiki labels it `community-guide`, because it is not a formal standard like NIST or OWASP Top 10.
 
 ## Key points
 

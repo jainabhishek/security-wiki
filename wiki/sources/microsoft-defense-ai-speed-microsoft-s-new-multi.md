@@ -58,7 +58,7 @@ Microsoft's Autonomous Code Security team describes MDASH, a pipeline with five 
 
 - `vendor-measured`: the CyberGym score and the planted-bug test are Microsoft's runs. The leaderboard and the test driver are public or private respectively, so only the CyberGym score can be cross-checked.
 - Microsoft states the MSRC recall numbers are retrospective on internal code and do not predict future rates.
-- The post calls the DARPA AIxCC a $29.5 million challenge; [[microsoft-3-lessons-frontier-ai-vulnerability-research]] gives Team Atlanta a $6 million award. These describe different amounts (competition total versus one team's prize).
+- The post calls the DARPA AIxCC a $29.5 million challenge. [[darpa-ai-cyber-challenge-marks-pivotal-inflection-point]] names only the top three prizes ($4 million, $3 million, $1.5 million).
 
 ## Connections
 

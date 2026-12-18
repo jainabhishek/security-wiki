@@ -10,7 +10,7 @@ source_path: raw/anthropic-configure-permissions.md
 source_id: S102
 publisher: Anthropic (code.claude.com)
 evidence: docs
-edition: Claude Code docs as read 2026-12-16 (names versions up to v2.1.349)
+edition: Claude Code docs as read 2026-12-16 (names versions up to v2.1.345)
 models: []
 as_of:
 status:
@@ -69,7 +69,7 @@ Managed settings let an administrator set rules that users cannot override. Proj
 
 ## Notable claims & data
 
-- Version gates named on the page: v2.1.172 (WebFetch wildcards), v2.1.228 (Write deny check), v2.1.257 (input redirect check), v2.1.269 (`tee` check), v2.1.290, v2.1.292, v2.1.314, v2.1.317, v2.1.325, v2.1.326, v2.1.345, v2.1.349.
+- Version gates named on the page: v2.1.172 (WebFetch wildcards), v2.1.228 (Write deny check), v2.1.257 (input redirect check), v2.1.269 (`tee` check), v2.1.290, v2.1.292, v2.1.314, v2.1.317, v2.1.325, v2.1.326, v2.1.345.
 - The page says rules in `deny` or `ask` "aren't a security boundary" for Bash and PowerShell, and that the sandbox is not one either.
 - Up to 5 rules save for one approved compound command.
 - Commands longer than 10,000 characters always prompt.

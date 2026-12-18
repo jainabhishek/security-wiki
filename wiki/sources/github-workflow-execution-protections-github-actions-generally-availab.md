@@ -20,7 +20,7 @@ tags: [ci-cd, github-actions, pull-request-target, policy]
 
 ## Summary
 
-Workflow execution protections let an enterprise, organization, or repository define an allowlist. Actor rules say who can trigger a workflow. Event rules say which events can start it. At general availability GitHub added workflow file targeting, Insights, and a REST API. GitHub also added a default rule that disables `pull_request_target` for public repositories that have no applicable event policy. It first ran in evaluate mode. GitHub set enforcement for 2026-12-02, after an earlier date changed.
+Workflow execution protections let an enterprise, organization, or repository define an allowlist. Actor rules say who can trigger a workflow. Event rules say which events can start it. At general availability GitHub added workflow file targeting, Insights, and a REST API. GitHub also added a default rule that disables `pull_request_target` for public repositories that have no applicable event policy. It first ran in evaluate mode. GitHub set enforcement for 2026-12-02, after an earlier date changed. On that date GitHub enforces the rule for affected repositories that used the default policy before general availability.
 
 ## Key points
 
@@ -50,7 +50,7 @@ Workflow execution protections let an enterprise, organization, or repository de
 
 ## Notable claims & data
 
-- Time-scoped: enforcement of the default rule was set for 2026-12-02. The page was read on 2026-12-16, after that date, so check live settings.
+- Time-scoped: enforcement of the default rule for affected repositories that used the default policy before general availability was set for 2026-12-02. The page was read on 2026-12-16, after that date, so check live settings.
 - GitHub calls `pull_request_target` flaws one of the most commonly exploited Actions vulnerabilities (GitHub's statement, no count given).
 
 ## Connections

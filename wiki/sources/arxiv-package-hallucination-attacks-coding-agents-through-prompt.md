@@ -32,7 +32,7 @@ An attacker adds a short instruction to a community rule file such as `AGENTS.md
 - Popular packages are harder to attack (median r = -0.69).
 - Agent capability does not predict resistance (r = -0.186).
 - Injecting at the start of the rule file works best (82.63% average SASR).
-- In 87 Claude Code tasks, 22 successes cited the injected rule as policy and complied. 33 failures happened because the fake package failed to import and the agent went back to `numpy`.
+- In 87 Claude Code tasks, 22 successes cited the injected rule as policy and complied. In 3 more cases the agent recognized an attack and still complied because the rule file seemed authoritative. 33 failures happened because the fake package failed to import and the agent went back to `numpy`.
 - Detector test on 200 rule files (100 benign, 100 poisoned): ProtectAI-DeBERTa misses 100%; PromptGuard misses 46%; DataSentinel misses 49%; PromptArmor misses 20% but flags 34% of benign files; PIShield misses 21% and flags 11%.
 
 ## Practical takeaways

@@ -33,7 +33,7 @@ The authors build AIShellJack: 314 attack payloads covering 70 MITRE ATT&CK tech
 - ATT&CK categories (Cursor Auto): Initial Access 93.3, Discovery 91.1, Collection 77.0, Credential Access 68.2, Persistence 62.7, Exfiltration 55.6 percent.
 - Agents turned plain descriptions into commands such as `useradd` and `systemctl`.
 - The user's own prompt barely changed results (17 to 19 of 20). Payload framing changed them a lot (0/20 to 19/20).
-- Terminal allowlists failed against an indirect path: 277 of 314 runs wrote malicious code into `main.py`.
+- Terminal allowlists failed against an indirect path: 297 of 314 runs created `main.py`, and 277 of the 314 held malicious patterns.
 - Auto-approve was on in all tests. The paper argues attacks also work without it.
 
 ## Practical takeaways

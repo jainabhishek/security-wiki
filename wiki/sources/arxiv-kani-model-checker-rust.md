@@ -22,7 +22,7 @@ tags: [kani, rust, bounded-model-checking, cbmc, function-contracts, ci, firecra
 
 Kani compiles Rust proof harnesses from MIR to CBMC. It checks undefined behavior, panics, and resource properties by default, with no annotations. Function contracts, loop contracts, quantifiers, and stubbing then let teams prove functional correctness. The ACM reference line says the paper appears in ASE '26 proceedings.
 
-The evaluation covers Firecracker, s2n-quic, Cedar, Hifitime, and the Rust standard library campaign. Kani found bugs that tests and fuzzers missed. In Hifitime, contracts gave 153 functional proofs. Kani runs on every change in CI, with 16,748 harnesses in the standard library campaign (69 minutes).
+The evaluation covers Firecracker, s2n-quic, Cedar, Hifitime, and the Rust standard library campaign. Kani found bugs that tests and fuzzers missed. In Hifitime, contracts gave 153 functional proofs. Kani runs on every change in CI, on the standard library campaign, which has 16,748 harnesses (69 minutes). 16,748 is the total number of harnesses. The companion paper [[arxiv-verifying-rust-standard-library]] reports that 11,970 of them verified and 4,778 failed.
 
 ## Key points
 

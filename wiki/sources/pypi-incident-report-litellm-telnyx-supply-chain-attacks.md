@@ -31,12 +31,12 @@ PyPI staff report that a token leaked from an exploited Trivy dependency was use
 - The attack injects malware into popular existing packages, not new typosquats. Stolen PyPI and GitHub tokens feed the next compromise.
 - `litellm` exposure: 2h 32m from upload to quarantine; over 119k downloads; 13 user reports. `telnyx` exposure: 3h 42m, quarantined automatically after reports from trusted reporters.
 - PyPI infers that about 40-50% of `litellm` installs are unpinned, from about 15-20 million installs a week.
-- Cooldown settings: `exclude-newer = "P3D"` in `uv`; `uploaded-prior-to = P3D` in `pip` 26.1; `--uploaded-prior-to=<date>` in `pip` 26.0.
+- Cooldown settings: `exclude-newer = "P3D"` in `uv`; `uploaded-prior-to = P3D` in `pip` 26.1 (the post lists 26.1 as expected April 2026, so check that it has shipped); `--uploaded-prior-to=<date>` in `pip` 26.0.
 - Maintainers should avoid `pull_request_target`, pass inputs through environment variables, pin to commit SHAs, and use GitHub Environments for review.
 
 ## Practical takeaways
 
-1. Set a global cooldown of 3 days for package installs: `exclude-newer = "P3D"` in `~/.config/uv/uv.toml`, and `uploaded-prior-to = P3D` in `pip.conf` once on `pip` 26.1.
+1. Set a global cooldown of 3 days for package installs: `exclude-newer = "P3D"` in `~/.config/uv/uv.toml`, and `uploaded-prior-to = P3D` in `pip.conf` once on `pip` 26.1 (the post lists it as expected April 2026; check that it has shipped).
 2. Keep a lock file with hashes for every application: `uv lock` or `pip-compile --generate-hashes`. Do not treat `pip freeze` as a lock.
 3. Keep security updates fast. Dependabot and Renovate bypass cooldowns for security fixes by default; check that yours do.
 4. If you publish packages, switch from long-lived API tokens to Trusted Publishers, and require a GitHub Environment reviewer on the publish job.

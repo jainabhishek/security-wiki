@@ -28,7 +28,7 @@ Aqua Security reports that on 2026-03-19 an attacker with stolen credentials rel
 
 ## Key points
 
-- Root cause: an earlier compromise (late February 2026) was followed by a credential rotation that was not atomic. The attacker kept a valid token and took the newly rotated secrets.
+- Root cause: an earlier compromise (late February 2026) was followed by a credential rotation that was not atomic. The attacker may have used a valid token to take the newly rotated secrets during a rotation window of a few days.
 - Tag hijacking: mutable tags in `trivy-action` and `setup-trivy` let one force-push change what every user's workflow ran.
 - The stealer ran before the real scan. It read `Runner.Worker` memory through `/proc/<pid>/mem` and swept 50+ file paths for cloud, SSH, Kubernetes, Docker, and `.env` secrets.
 - Safe by design: SHA pins to a safe commit, image digests, source builds, and releases under GitHub immutable releases (v0.69.3, `trivy-action` 0.35.0) were not affected.
@@ -56,7 +56,7 @@ Aqua Security reports that on 2026-03-19 an attacker with stolen credentials rel
 
 - Aqua reports exposure windows: v0.69.4 about 3 hours; `trivy-action` about 12 hours; `setup-trivy` about 4 hours; Docker Hub images about 10 hours.
 - C2 host `scan.aquasecurtiy.org` (typosquat) and IP `45.148.10.212`.
-- The advisory page date is 2026-03-21; the manifest note says the exact day was not parsed. The CVE publication date of 2026-03-23 comes from a search, not from this page.
+- The advisory page date is 2026-03-21, but the text describes events on 2026-03-22 and 2026-03-23, so the page changed after that date. The manifest note says the exact day was not parsed. The CVE publication date of 2026-03-23 comes from a search, not from this page.
 
 ## Connections
 

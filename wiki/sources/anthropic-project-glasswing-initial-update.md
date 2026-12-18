@@ -32,7 +32,7 @@ Anthropic and about 50 partners used Claude Mythos Preview for one month. They r
 - Open source: 6,202 of 23,019 estimated high or critical. Of 1,752 checked: 90.6% valid (1,587) and 62.4% high or critical (1,094). Projection: nearly 3,900.
 - Disclosure funnel: about 530 disclosed (estimated high or critical), 827 more confirmed and waiting, 75 patched, 65 with public advisories.
 - 1,129 unvetted bugs disclosed on maintainer request, 175 estimated high or critical.
-- Average two weeks to patch a high or critical bug.
+- A high- or critical-severity bug takes on average two weeks to patch. The update says this in its passage on maintainer triage, not about partners.
 - Claude Security (public beta): Claude Opus 4.7 patched over 2,100 vulnerabilities in three weeks.
 - Anthropic cites a 90-day disclosure window and about 45 days after a patch.
 

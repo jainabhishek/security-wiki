@@ -2,7 +2,7 @@
 title: Security-Focused Guide for AI Code Assistant Instructions
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-18
 author: OpenSSF Best Practices Working Group and AI/ML Working Group
 date: 2025-08-01
 source_url: https://best.openssf.org/Security-Focused-Guide-for-AI-Code-Assistant-Instructions
@@ -56,8 +56,8 @@ The guide tells teams to put security rules into the instruction files that AI c
 
 - No measurement of the sample instructions is given. The guide cites other work for effects.
 - Numbers it quotes: 19.7 percent of proposed packages did not exist (Spracklen et al.), about 40 percent of programs vulnerable (ANSSI and BSI), about half of correct programs exploitable (BaxBench).
-- Evidence label: community guidance, not a formal standard. No label in CLAUDE.md fits exactly; `standard` is the nearest.
+- Evidence label: community guidance, not a formal standard. The wiki label is `community-guide`.
 
 ## Connections
 
-Cites [[usenix-have-package-you-comprehensive-analysis-package-hallucinations]] and [[arxiv-baxbench-can-llms-generate-correct-secure-backends]]. Complements [[ncsc-vibe-coding-spectrum-approach-ai-assisted-software]] (oversight levels) and [[openssf-securing-open-source-age-ai-practical-guide]] (OpenSSF and CNCF guide for open source).
+Cites [[usenix-have-package-you-comprehensive-analysis-package-hallucinations]] and [[arxiv-baxbench-can-llms-generate-correct-secure-backends]]. Complements [[ncsc-vibe-coding-spectrum-approach-ai-assisted-software]] (oversight levels) and the OpenSSF and CNCF guide "Securing Open Source in the Age of AI" (S199, not captured) (OpenSSF and CNCF guide for open source).

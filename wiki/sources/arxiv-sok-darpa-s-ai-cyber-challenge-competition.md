@@ -32,7 +32,7 @@ The authors (mostly from Team Atlanta, the winner) study the August 2025 AIxCC f
 - Scores: Team Atlanta 392.8, Trail of Bits 219.4, Theori 210.7, Fuzzing Brain 153.7, Shellphish 135.9, 42-b3yond-6ug 105.0, Lacrosse 9.6.
 - Stability caused most of the gap: crashes, disk exhaustion (wireshark needed about 1 TB), and a submission bug cost teams points. An accuracy multiplier moved Theori below Trail of Bits.
 - A plain parallel-fuzzing baseline solves 54% of the vulnerabilities (75% in C, 17% in Java). Six systems solved bugs that the baseline missed; the authors credit LLM components, mainly for diff-directed (delta) and constraint-heavy cases.
-- Patches: 38 to 46% of patches from two baseline agents (MultiRetrieval, Claude Code) pass automatic checks but are semantically wrong. The best contest systems reach 16 to 21%. Wrong patches often hide the crash instead of fixing the root cause.
+- Patches: two baseline agents (MultiRetrieval, Claude Code) wrote patches that pass automatic checks but are semantically wrong: Claude Code 20 of 53 (37.7%), MultiRetrieval 26 of 57 (45.6%). The paper's Key Finding 6 rounds this to 38 to 46%. The high-accuracy contest systems have 16 to 21% semantic incorrectness (Key Finding 7). Wrong patches often hide the crash instead of fixing the root cause.
 - Seven Java bugs were never patched (infinite loops, ReDoS, JVM crash). Patch pipelines depend on crash stack traces.
 - 91 of 99 bundles of linked findings were correct. 25 real 0-days found in 10 projects; 12 patched.
 - About 94% of LLM spend went to Anthropic and OpenAI.

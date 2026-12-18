@@ -25,7 +25,7 @@ The page describes the login methods for Claude Code: claude.ai accounts, the Cl
 ## Key points
 
 - Managed settings `forceLoginMethod` and `forceLoginOrgUUID` restrict logins to your organization. `allowedProviders` (v2.1.285 or later) restricts which services a machine can reach.
-- These keys do not cover every path. `claude setup-token` and `/install-github-app` enforce only `forceLoginMethod`. Saved Console credentials are not checked at startup.
+- These keys do not cover every path. `claude setup-token` and `/install-github-app` enforce only `forceLoginMethod`. Saved Console credentials are not checked at startup. Separately, `forceLoginOrgUUID` makes Claude Code refuse sessions that use `ANTHROPIC_API_KEY`, `ANTHROPIC_AUTH_TOKEN`, or `apiKeyHelper`.
 - Server-managed settings reach a developer only after login. So login restrictions must come from device management.
 - Credential precedence: cloud provider variables, `ANTHROPIC_AUTH_TOKEN`, `ANTHROPIC_API_KEY`, `apiKeyHelper`, `CLAUDE_CODE_OAUTH_TOKEN`, profile or federation credentials, then `/login` OAuth.
 - Storage: macOS Keychain (fallback file), `~/.claude/.credentials.json` with mode `0600` on Linux, a profile-protected file on Windows.

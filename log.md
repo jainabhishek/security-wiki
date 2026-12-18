@@ -23,3 +23,47 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 ## [2026-12-16] query | source list approved
 - The human approved `sources.md`: 410 sources in 10 sections.
 - Capture order: core (wave 1), then useful (wave 2), then optional (wave 3).
+
+## [2026-12-16] ingest | Bulk capture of the approved source list
+- summary: 423 source pages in `wiki/sources/`, each with its capture in `raw/`
+  (402 of the 410 approved sources, plus H01–H21).
+- Not captured: S045, S080, S189, S191 (downloads blocked), S135 (no report
+  text found), S199 (behind a form), S351 (ACM HTTP 403), S407 (needs
+  JavaScript). `wiki/overview.md` lists them under "Known gaps".
+- Captured in part: S111 (landing page only); S040, S096, S097 (abstracts only).
+- Commits: 93c6723 (wave 1, core), f4eec9c (OWASP Top 10 and ASVS in full),
+  03b1e9e (wave 2, useful), cb727e9 (wave 3, optional).
+
+## [2026-12-16] ingest | Concept and entity pages written from the source pages
+- touched: 44 concept pages (`wiki/concepts/`), 66 entity pages
+  (`wiki/entities/`), overview, index
+- One owner per page. Each concept page has a numbered "What to do" list with
+  a citation for each step, and a "Contradictions / open questions" section.
+- Slug collisions: `isabelle`, `lean-fro`, `mitre-atlas`, `proverif`, and
+  `tamarin-prover` were planned as entity slugs, but source pages already use
+  them. These slugs stay source pages; no entity page was written.
+- `index.md` now lists all 423 source pages by section.
+
+## [2026-12-16] lint | Source pages corrected against raw
+- The topic-page writers checked figures against `raw/` and reported source
+  pages that disagreed. A fix pass checked each report against `raw/` again.
+- About 30 source pages fixed (36 changed in all, with the link fixes in
+  the 2026-12-18 entry). Examples: AIxCC wrong-patch shares now 20 of 53
+  (37.7%) and 26 of 57 (45.6%); Kani harnesses now 16,748 total with 11,970
+  verified; Google memory-safety 70% scoped to Chrome, Android, and Microsoft;
+  Claude Code docs version corrected to v2.1.345; Glasswing patch time
+  reworded to match raw.
+- Rejected reports (raw did not support them): "GPT-6 Astra" and "GPT-6.3
+  Astra" are separate models; "over 30 projects" is in the Daybreak raw file;
+  "0.3% at 15 attempts" is in the Gemini Titanium raw file.
+- Removed an unsupported "$6 million" Team Atlanta award from
+  `ai-vulnerability-discovery` and two source pages. No raw file has it.
+
+## [2026-12-18] lint | First full lint after the build
+- frontmatter 0, broken-links 0, orphans 0, not-in-index 0, no-citation 0,
+  source-file 0, uncited-raw 0, model-scope 0, duplicates 14.
+- Fixed before this run: 7 links to the uncaptured S045 and S199 became plain
+  text; `overview` gained an inbound link from `secure-development-lifecycle`.
+- The 14 duplicate pairs wait for the human. 8 pair an entity page with the
+  source page for one edition of the same standard or program. 6 pair
+  distinct documents with similar slugs or titles.

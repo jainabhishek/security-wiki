@@ -38,7 +38,7 @@ The rules cover who can push, create, or delete refs; signed commits; required p
 ## Practical takeaways
 
 - Put your default branch and release branches under one organization-wide ruleset. Require a pull request, at least one approval, and a dismiss on new pushes.
-- Turn on "Require approval of the most recent reviewable push" and "Dismiss stale pull request approvals" so a change cannot gain extra commits after approval.
+- Turn on "Dismiss stale pull request approvals" so a change cannot gain extra commits after approval. GitHub calls this the safer option against hijacked pull requests. "Require approval of the most recent reviewable push" adds that a person other than the last pusher must approve.
 - Require code owner review for sensitive paths such as `.github/workflows/`, auth code, and infrastructure files. Use "Required reviewers" for security-team review on those paths.
 - Require status checks for tests, static analysis, and dependency review. Pin each check to the GitHub App that posts it.
 - Block force pushes and deletions on protected refs. Keep the restriction on deletions on.

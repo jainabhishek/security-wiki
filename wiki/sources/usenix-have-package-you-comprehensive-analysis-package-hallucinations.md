@@ -33,7 +33,7 @@ The authors generated 576,000 Python and JavaScript code samples with 16 LLMs an
 - Python 15.8 percent, JavaScript 21.3 percent on average.
 - Persistence: 43 percent of hallucinated names returned in all 10 retries; 39 percent never returned.
 - Higher temperature raises the rate sharply above 1. Newer topics raise it by about 10 percent.
-- Most hallucinated names are not near-misses of real packages (not simple typosquats).
+- Most hallucinated names are not near-misses of real packages (not simple typosquats). Most unique hallucinated names appeared in only 1 of the 16 tests.
 - A list check at generation time fails when the attacker has already published the name.
 - Mitigation results on DeepSeek 6.7B and CodeLlama 7B: RAG 12.24 and 13.40 percent; self-refinement 13.04 and 25.51 percent; fine-tuning 2.66 and 10.27 percent; ensemble 2.40 and 9.32 percent.
 - The authors withhold their list of hallucinated names to avoid enabling attacks.

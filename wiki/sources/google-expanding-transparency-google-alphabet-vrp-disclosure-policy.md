@@ -53,4 +53,4 @@ Google reports that duplicate vulnerability reports are 15 times the 2023 level 
 
 - Related disclosure policies: [[anthropic-updating-coordinated-vulnerability-disclosure-policy-timelin]], [[project-zero-policy-disclosure-2026-edition]].
 - Reports flood from AI tools: [[microsoft-note-this-month-s-patch-tuesday]] (Microsoft reports a similar rise).
-- Reward rules for AI findings: [[google-ai-vulnerability-reward-program-rules]].
+- Reward rules for AI findings: Google AI vulnerability reward program rules (no page in this wiki).

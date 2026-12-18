@@ -29,7 +29,7 @@ The repository holds Claude Code skills (`/threat-model`, `/vuln-scan`, `/triage
 - Patch check: build, original PoC no longer crashes, tests pass, and a fresh find agent cannot get around the fix.
 - Sandbox: gVisor (`runsc`), a Docker network `vp-internal` with no internet route, and an allowlist proxy (default `api.anthropic.com:443`). Set `VP_EGRESS_ALLOW` to change it.
 - Rules: no plain Docker with `runc`, no `--privileged`, no host networking, no credential paths mounted, no MCP servers that write to the outside world.
-- Anthropic's principle: "constraints must be enforced in code, not in prompts."
+- Anthropic's principle: enforce constraints in code, not in prompts.
 - Severity from preconditions. Do not let the model compute CVSS scores; use a calculator.
 - Find, fix, then find again beats more parallel agents.
 - Turn each PoC into a regression test. Have the model write Semgrep or CodeQL rules for repeatable patterns.

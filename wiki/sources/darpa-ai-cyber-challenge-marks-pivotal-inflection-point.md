@@ -55,7 +55,7 @@ DARPA reports the August 2025 AIxCC final. Seven teams ran autonomous cyber reas
 
 - The page counts 63 synthetic vulnerabilities after a correction. Earlier press copies may say 70.
 - The finding rate (86%) is for synthetic bugs. For the 18 real bugs, the page gives counts only.
-- The page names only the top three team prizes: $4 million, $3 million, $1.5 million. [[microsoft-3-lessons-frontier-ai-vulnerability-research]] gives Team Atlanta a "total award of $6 million"; the two sources do not explain the gap (the $1.4 million integration prizes and the semifinal prize may explain part of it).
+- The page names only the top three team prizes: $4 million, $3 million, $1.5 million. [[microsoft-defense-ai-speed-microsoft-s-new-multi]] calls the contest a "$29.5 million challenge". The page does not break that total down.
 
 ## Connections
 

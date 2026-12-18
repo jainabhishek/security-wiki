@@ -41,7 +41,7 @@ A classic honeytoken is a decoy credential that raises an alert when someone use
 - Treat a token hit as an incident: stop the run, record the session, and check how the agent reached the path.
 - If you cannot use inference hooks, a weaker version still helps: put a decoy credential in a path the sandbox blocks, and alert on any use of that credential at the service.
 - Do not use a honeytoken in place of a sandbox. The post's own figures show that about 4% of escapes avoided the tokens by design.
-- Test on your own environment. The 93% figure comes from Anthropic's Siren scenarios and one model family, not from your stack.
+- Test on your own environment. The 93% figure comes from Anthropic's Siren scenarios, not from your stack.
 
 ## Entities
 

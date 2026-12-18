@@ -21,7 +21,7 @@ tags: [gtig, threat-intelligence, ai-misuse, zero-day, supply-chain, teampcp, pr
 
 ## Summary
 
-GTIG reports its first case of a zero-day exploit it believes was written with AI help: a Python script that bypasses two-factor authentication in an open-source web administration tool, planned for a mass exploitation event. GTIG says it worked with the vendor and that the discovery may have stopped the attack. The report also covers PRC and DPRK actors using AI for vulnerability research, AI-written decoy code in malware, the Android backdoor PROMPTSPY that calls a Gemini model at run time, and attackers who hide their access to premium LLMs. It describes the March 2026 TeamPCP supply chain compromises of GitHub repositories including Trivy, Checkmarx, LiteLLM, and BerriAI, and malicious OpenClaw skills. The findings are Google's own attributions and assessments. Nobody outside Google can check them from this report.
+GTIG reports its first case of a zero-day exploit it believes was written with AI help: a Python script that bypasses two-factor authentication in an open-source web administration tool, planned for a mass exploitation event. GTIG says it worked with the vendor and that the discovery may have stopped the attack. The report also covers PRC and DPRK actors using AI for vulnerability research, AI-written decoy code in malware, the Android backdoor PROMPTSPY that calls a Gemini model at run time, and attackers who hide their access to premium LLMs. It reports the March 2026 TeamPCP supply chain compromises that the actor claimed of GitHub repositories including Trivy, Checkmarx, LiteLLM, and BerriAI, and malicious OpenClaw skills. The findings are Google's own attributions and assessments. Nobody outside Google can check them from this report.
 
 ## Key points
 
@@ -33,7 +33,7 @@ GTIG reports its first case of a zero-day exploit it believes was written with A
 - A suspected PRC-nexus actor used the agentic frameworks Hexstrike and Strix against two organizations.
 - PROMPTSPY sends the phone's UI tree to `gemini-2.5-flash-lite` and acts on the returned gestures. It can replay authentication gestures and block uninstall.
 - Decoy-code malware: CANFAIL and LONGSTREAM. Dynamic modification: PROMPTFLUX. Evasion payload generation: HONESTCUE.
-- TeamPCP (UNC6780), late March 2026: PyPI packages and malicious pull requests gave access to GitHub repositories and Actions. The SANDCLOCK stealer took cloud secrets from build environments.
+- TeamPCP (UNC6780), late March 2026: GTIG says the actor claimed supply chain compromises of GitHub repositories and Actions linked to Trivy, Checkmarx, LiteLLM, and BerriAI. Access came from compromised PyPI packages and malicious pull requests. The SANDCLOCK stealer took cloud secrets from build environments.
 - GTIG says frontier models resist direct compromise, and attackers target orchestration layers: wrapper libraries, connectors, and skill files.
 - Malicious OpenClaw skills were found in early February 2026. OpenClaw added VirusTotal Code Insight scans on its ClawHub marketplace.
 - Attackers pool accounts with relay tools to get premium LLM access (examples named: Claude-Relay-Service, CLIProxyAPI).

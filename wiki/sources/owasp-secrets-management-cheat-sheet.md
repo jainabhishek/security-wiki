@@ -24,7 +24,7 @@ tags: [secrets, rotation, vault, detection, incident-response, owasp]
 
 ## Summary
 
-The cheat sheet covers the whole secret lifecycle. It argues for one central store with path-based least-privilege access, automated delivery, dynamic short-lived secrets, and risk-based rotation. It gives two rotation patterns (dual-credential with overlap, and orchestrated multi-step for services with a single credential). It warns that a vault TTL ends only the lease in the vault: the backing service must also stop accepting the credential. Further sections cover containers, encryption, detection (pre-commit, multiple tools, a documented response), and an incident procedure of revoke, rotate, delete, and log. CI/CD and cloud guidance live in sister sheets. The content is consensus guidance, so the label is `standard`.
+The cheat sheet covers the whole secret lifecycle. It argues for one central store with path-based least-privilege access, automated delivery, dynamic short-lived secrets, and risk-based rotation. It gives two rotation patterns (dual-credential with overlap, and orchestrated multi-step for services with a single credential). It warns that a vault TTL ends only the lease in the vault: the backing service must also stop accepting the credential. Further sections cover containers, encryption, detection (pre-commit, multiple tools, a documented response), and an incident procedure of revoke, rotate, delete, and log. CI/CD and cloud guidance live in sister sheets. The content is guidance from an open working group and is not a formal standard, so the label is `community-guide`.
 
 ## Key points
 

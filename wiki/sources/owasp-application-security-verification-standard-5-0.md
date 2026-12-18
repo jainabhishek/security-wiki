@@ -37,7 +37,7 @@ ASVS 5.0.0 was published on 2025-05-30. It has 345 requirements in 17 chapters (
 - Cite as `v5.0.0-<chapter>.<section>.<requirement>`, for example `v5.0.0-1.2.5`. A major release (4.0.3 to 5.0.0) needs a full re-evaluation.
 - Compared with 4.0.3: 286 requirements became 345. Only 11 are unchanged. Level 1 fell from 46% to 20% of the total. OAuth and OIDC (V10) and WebRTC (V17) are new chapters. CWE and NIST SP 800-63 mappings were dropped.
 - OWASP does not certify vendors, verifiers, or software. The standard says that a tool run alone does not verify the requirements, and it discourages black-box testing.
-- The standard says Level 1 may suit "an early-stage startup" that holds limited sensitive data, and Level 3 suits a bank.
+- The standard says Level 1 may suit an early-stage startup that holds limited sensitive data, and Level 3 suits a bank.
 - The ASVS excludes the CI/CD pipeline, hosting, and operations. It says to read the ASVS together with guidance for those.
 - Appendix D lists processes removed from the ASVS (secure SDLC, threat modeling per design change, backdoor review, configuration drift detection) and refers to OWASP SAMM.
 

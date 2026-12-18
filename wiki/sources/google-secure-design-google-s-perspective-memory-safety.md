@@ -2,7 +2,7 @@
 title: "Secure by Design: Google's Perspective on Memory Safety"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-18
 author: Alex Rebert, Christoph Kern
 date: 2024-03-04
 source_url: https://research.google/pubs/secure-by-design-googles-perspective-on-memory-safety/
@@ -25,7 +25,7 @@ Alex Rebert and Christoph Kern argue that high-assurance memory safety needs lan
 
 ## Key points
 
-- Share of vulnerabilities from memory unsafety: Chrome 70% of high and critical; Android 70% of high and critical (falling); Google servers 16 to 29%; Project Zero 68% of in-the-wild zero days; Microsoft 70% of CVEs.
+- Share of vulnerabilities from memory unsafety: Chrome 70% of high and critical; Android 70% of high and critical (falling); Google servers 16 to 29% (all server workloads, including Go and Java/Kotlin; the 70% figures are for Chrome, Android, and Microsoft CVEs, not Google servers); Project Zero 68% of in-the-wild zero days; Microsoft 70% of CVEs.
 - Android 13 added 1.5 million lines of Rust with zero memory safety vulnerabilities (the report's figure).
 - Before 2012, Gmail-type front ends had a few dozen XSS bugs per year. After refactoring to Safe Coding the rate fell to near zero. Google Photos web has had no reported XSS.
 - Bug finding alone is not enough: the 2023 libwebp 0-day CVE-2023-4863 sat in code with 97.55% fuzzing coverage in the relevant file.
@@ -61,6 +61,6 @@ Alex Rebert and Christoph Kern argue that high-assurance memory safety needs lan
 ## Connections
 
 - [[google-rust-android-move-fast-fix-things]] gives the later Android Rust data.
-- [[cisa-memory-safe-languages-reducing-vulnerabilities-modern-software]] and [[cisa-product-security-bad-practices]] set government expectations on memory safety.
+- The CISA and NSA guide "Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development" (S045, not captured) and [[cisa-product-security-bad-practices]] set government expectations on memory safety.
 - [[google-secure-design-google]] is the companion whitepaper from the same authors' team.
 - [[mitre-2026-cwe-top-25-most-dangerous-software]] still ranks five memory-safety weaknesses.
