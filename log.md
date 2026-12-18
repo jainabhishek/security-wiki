@@ -31,8 +31,8 @@ Event types: `ingest`, `query`, `lint`, `schema`.
   text found), S199 (behind a form), S351 (ACM HTTP 403), S407 (needs
   JavaScript). `wiki/overview.md` lists them under "Known gaps".
 - Captured in part: S111 (landing page only); S040, S096, S097 (abstracts only).
-- Commits: 93c6723 (wave 1, core), f4eec9c (OWASP Top 10 and ASVS in full),
-  03b1e9e (wave 2, useful), cb727e9 (wave 3, optional).
+- Commits: d772136 (wave 1, core), 388bbcd (OWASP Top 10 and ASVS in full),
+  6d5ecb1 (wave 2, useful), ad54194 (wave 3, optional).
 
 ## [2026-12-16] ingest | Concept and entity pages written from the source pages
 - touched: 44 concept pages (`wiki/concepts/`), 66 entity pages
