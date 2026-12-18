@@ -7,9 +7,13 @@ author: <author or unknown>
 date: <publication date or unknown>
 source_url: <url if web>
 source_path: raw/<filename>
+source_id: <S### from sources-manifest.tsv>
+publisher: <organization>
+evidence: <standard | peer-reviewed | preprint | vendor-measured | vendor-claim | docs>
+edition: <version or edition the source describes, if any>
 models: []          # required if claims are model-specific: exact API model IDs
 as_of: <YYYY-MM-DD> # required alongside models: date the claims were verified
-status:             # optional: `legacy` once the vendor lists the model as legacy
+status:             # optional: `legacy` (model retired) or `superseded` (newer edition exists)
 superseded_by: []   # required alongside status: legacy: replacement page slugs
 tags: []
 ---
@@ -27,6 +31,12 @@ author's claims; attribute, don't editorialize.
 
 - Point one (with section/page reference if available).
 - Point two.
+
+## Practical takeaways
+
+What a 20-to-200-person software company should do because of this source.
+Concrete steps only: settings, commands, policies, checks. Write "None" for a
+pure research source.
 
 ## Entities
 
