@@ -131,6 +131,11 @@ def decode(raw: bytes, ctype: str = "") -> str:
 def html_to_text(raw: bytes, ctype: str = "") -> tuple[str, str]:
     p = TextParser()
     p.feed(decode(raw, ctype))
+    rest = p.rawdata  # what the parser could not finish, before close() drops it
+    p.close()
+    if re.match(r"<[!?/a-zA-Z]", rest):
+        sys.exit(f"error: a tag or comment never closes ({rest[:40]!r}), so "
+                 f"{len(rest)} character(s) are lost; read the page another way")
     if p.skip:
         sys.exit("error: a skipped tag (script, nav, footer, ...) never closes, "
                  "so the text after it is lost; read the page another way")
@@ -142,6 +147,8 @@ def pdf_to_text(path: Path) -> str:
                        text=True, timeout=600)
     if r.returncode != 0:
         sys.exit(f"pdftext failed: {r.stderr.strip()[:300]}")
+    if r.stderr.strip():
+        print(r.stderr.strip()[:2000], file=sys.stderr)  # pages with no text
     return r.stdout
 
 

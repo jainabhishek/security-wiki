@@ -2,7 +2,7 @@
 title: Hooks reference (Claude Code docs)
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Anthropic
 date: living page (read 2026-12-16)
 source_url: https://code.claude.com/docs/en/hooks
@@ -43,7 +43,7 @@ Hooks run user-defined commands, HTTP calls, MCP tools, prompts, or subagents at
 - Write policy hooks to fail closed: if the hook cannot parse its input, exit `2` (the page's example denies when `jq` cannot read the input).
 - Set `onFailure: "block"` on any hook that enforces policy, so a crashed or missing script does not let the action through.
 - Ship team-wide hooks through managed settings and set `allowManagedHooksOnly` so a cloned repo cannot add its own hooks.
-- Before running `claude -p` or the Agent SDK over an untrusted repo, use `--bare` or `disableAllHooks`.
+- Before running `claude -p` or the Agent SDK over an untrusted repo, use `--bare` or `disableAllHooks` to stop its hooks. Neither one stops the project `env` block ([[anthropic-configure-permissions]] covers `--setting-sources user`).
 - Use `ConfigChange` and `InstructionsLoaded` hooks to log changes to settings and instruction files. These are common injection points.
 - Use `permissions.deny` for hard rules. Use hooks for extra checks, context, and logging.
 - Set `allowedHttpHookUrls` so a hook cannot post to an unknown host. List only needed names in `httpHookAllowedEnvVars`.

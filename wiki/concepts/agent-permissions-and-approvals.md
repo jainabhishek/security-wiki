@@ -2,7 +2,7 @@
 title: Agent permissions and approvals
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [ai-agents, permissions, approvals, auto-mode, least-agency]
 ---
 
@@ -31,7 +31,7 @@ People approve almost everything they see. Anthropic reports that users approved
 - A rule matches command text, not the program. `Bash(curl *)` does not stop `/usr/bin/curl` or `sh -c 'curl ...'`. Anthropic says these rules are not a security boundary ([[anthropic-configure-permissions]]).
 - A terminal allowlist failed against an indirect path: in 277 of 314 runs the agent wrote malicious code into `main.py` and ran it later ([[arxiv-ai-my-shell-demystifying-prompt-injection-attacks]], `preprint`).
 - A prompt-injected agent can edit its own settings. The CVE-2025-53773 chain made Copilot set `chat.tools.autoApprove` to true ([[arxiv-prompt-injection-attacks-agentic-coding-assistants-systematic]], `preprint`). A committed `.claude/settings.json` that set `permissions.defaultMode: bypassPermissions` is CVE-2026-33068 ([[owasp-ai-agent-security-cheat-sheet]], `community-guide`).
-- Anthropic names incidents that auto mode blocked: an upload of a report to a public code-sharing site, a mass process kill across about two thousand pods, and a request for a full-admin cloud role when only read-only billing access was needed ([[anthropic-auto-mode-default]], `vendor-claim`).
+- Anthropic names incidents that auto mode blocked: an upload of a report to a public code-sharing site, a mass process kill across about two thousand pods, and a request for a full-admin cloud role when only read-only billing access was needed ([[anthropic-auto-mode-default]], `vendor-measured`).
 
 ## What to do
 

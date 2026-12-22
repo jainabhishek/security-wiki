@@ -9,12 +9,24 @@ guard args.count >= 2, let doc = PDFDocument(url: URL(fileURLWithPath: args[1]))
     FileHandle.standardError.write("usage: pdftext.swift <file.pdf> [first] [last]\n".data(using: .utf8)!)
     exit(2)
 }
-let first = args.count > 2 ? max(1, Int(args[2]) ?? 1) : 1
-let last = args.count > 3 ? min(doc.pageCount, Int(args[3]) ?? doc.pageCount) : doc.pageCount
+func pageArg(_ i: Int, _ fallback: Int) -> Int {
+    guard args.count > i else { return fallback }
+    guard let n = Int(args[i]), n >= 1 else {
+        FileHandle.standardError.write("error: bad page number \(args[i])\n".data(using: .utf8)!)
+        exit(2)
+    }
+    return n
+}
+let first = pageArg(2, 1)
+let last = min(doc.pageCount, pageArg(3, doc.pageCount))
 print("[pages \(first)-\(last) of \(doc.pageCount)]")
 if first <= last {
     for i in (first - 1)..<last {
         print("\n===== page \(i + 1) =====")
-        print(doc.page(at: i)?.string ?? "")
+        let text = doc.page(at: i)?.string ?? ""
+        if text.trimmingCharacters(in: .whitespacesAndNewlines).isEmpty {
+            FileHandle.standardError.write("warning: page \(i + 1) has no text\n".data(using: .utf8)!)
+        }
+        print(text)
     }
 }

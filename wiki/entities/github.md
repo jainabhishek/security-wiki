@@ -3,7 +3,7 @@ title: GitHub
 type: entity
 subtype: org
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [vendor, github-actions, secret-scanning, supply-chain, rulesets]
 ---
 
@@ -26,7 +26,7 @@ Most GitHub sources are product docs (`docs`). Its blog posts are `vendor-claim`
 - June 2026 changes: `actions/checkout` no longer checks out untrusted fork code on common triggers such as `pull_request_target` unless you opt out. Untrusted triggers get a read-only cache. npm high-impact accounts go read-only for 72 hours after an email change ([[github-disrupting-supply-chain-attacks-npm-github-actions]]).
 - Artifact attestations alone give SLSA v1.0 Build Level 2. Build Level 3 needs a shared reusable workflow ([[github-artifact-attestations]]).
 - Immutable releases lock the tag and assets and stop repository resurrection ([[github-immutable-releases]]).
-- Trivy incident (2026-03-21): mutable tags in `trivy-action` let one force-push change what every workflow ran. SHA pins, image digests, and immutable releases were not affected ([[github-trivy-ecosystem-supply-chain-temporarily-compromised]]).
+- Trivy incident (2026-03-19): mutable tags in `trivy-action` let one force-push change what every workflow ran. SHA pins, image digests, and immutable releases were not affected ([[github-trivy-ecosystem-supply-chain-temporarily-compromised]]).
 - Agentic autofix reruns CodeQL on the original alert, opens a draft pull request, and uses Copilot ([[github-agentic-autofix-code-scanning-alerts-public-preview]]).
 
 ## Relationships

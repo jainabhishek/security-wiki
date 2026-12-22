@@ -3,7 +3,9 @@ title: AgentDojo
 type: entity
 subtype: dataset
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
+models: ["Gemini 2.5 Flash"]
+as_of: 2026-12-16
 tags: [benchmark, prompt-injection, agent-security, eth-zurich]
 ---
 

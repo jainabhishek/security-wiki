@@ -3,7 +3,9 @@ title: Claude Code
 type: entity
 subtype: product
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
+models: ["Claude Sonnet 4.6"]
+as_of: 2026-12-16
 tags: [claude-code, anthropic, coding-agent, permissions, sandbox]
 ---
 

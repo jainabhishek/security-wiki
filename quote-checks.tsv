@@ -4,9 +4,13 @@ concepts/agent-monitoring-and-audit-logging.md	should not be treated as a guaran
 concepts/formal-verification.md	code runs correctly without flaws	https://deepmind.google/blog/introducing-alphaproof-code/	2026-12-21
 concepts/mcp-security.md	cannot be a one-time event	https://techcommunity.microsoft.com/blog/microsoft-security-blog/the-state-of-mcp-security-in-2026/4531327	2026-12-21
 concepts/mcp-security.md	even if the CRM tool only allows reads	https://developers.openai.com/api/docs/guides/tools-connectors-mcp	2026-12-21
+concepts/proof-trust-base.md	was not sufficient	https://www.openwall.com/lists/oss-security/2026/08/02/1	2026-12-21
 concepts/protocol-verification.md	mathematically proving code runs correctly without flaws	https://deepmind.google/blog/introducing-alphaproof-code/	2026-12-21
 concepts/repository-access-control.md	Require secret scanning alerts are resolved	https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets	2026-12-21
 concepts/secrets-management.md	Require secret scanning alerts are resolved	https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets	2026-12-21
+concepts/secure-by-design.md	conservative estimate	https://blog.google/security/rust-in-android-move-fast-fix-things/	2026-12-21
+concepts/specification-gap.md	hundreds of mistakes	https://www.anthropic.com/research/formal-verification	2026-12-21
+concepts/threat-modeling.md	noticeable improvements	https://top10.owasp.org/2025/0x00_2025-Introduction/	2026-12-21
 concepts/verified-cryptography.md	mathematically proving code runs correctly without flaws	https://deepmind.google/blog/introducing-alphaproof-code/	2026-12-21
 entities/alphaproof-code.md	code runs correctly without flaws	https://deepmind.google/blog/introducing-alphaproof-code/	2026-12-21
 entities/gemini-cli.md	reduces but doesn't eliminate	https://geminicli.com/docs/cli/sandbox/	2026-12-21

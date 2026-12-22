@@ -3,7 +3,9 @@ title: Verus
 type: entity
 subtype: product
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
+models: ["GPT-4o"]
+as_of: 2026-12-16
 tags: [formal-verification, rust, verus, smt, systems]
 ---
 

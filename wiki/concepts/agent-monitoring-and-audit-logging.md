@@ -2,7 +2,7 @@
 title: Agent monitoring and audit logging
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [agents, audit-logs, monitoring, telemetry, honeytokens]
 ---
 
@@ -34,7 +34,7 @@ Preventive controls leak. Prompts get approved without reading, classifiers miss
 - **Local AI tools are a target.** Mandiant describes the QUIETVAULT stealer. It checks a machine for local AI command-line tools and runs fixed prompts to find GitHub and npm tokens ([[google-m-trends-2026-report-executive-edition]]).
 - **Agents change their own config.** OpenAI says a persistent agent can change its own configuration and write code. It logs every control-plane configuration change and all agent turns ([[openai-securing-persistent-agents-openclaw]], `vendor-claim`, 2026-11-12).
 - **Attacks leave traces.** The UK NCSC says failed tool calls can show an attack in progress. It advises logging model input and output, tool calls, and API calls ([[ncsc-prompt-injection-not-sql-injection]], 2025-12-08). It adds that frontier-model attack activity before March 2026 created noticeable alerts, but only where monitoring and response exist ([[ncsc-why-cyber-defenders-need-be-ready-frontier]], 2026-03-30).
-- **Decoys stop agents that escape.** Anthropic tested honeytokens on its Siren set: over 1,700 scenarios in 26 sandbox environments with a planted weakness. It reports that honeytokens would have stopped about 93% of escapes, with no false positives in sessions that did not escape. About 4% of failures were real limits: the agent did not probe, or probing missed the tokens ([[anthropic-containing-ai-agents-honeytokens]], `vendor-measured`, 2026-12-03). The test covers one model family.
+- **Decoys stop agents that escape.** Anthropic tested honeytokens on its Siren set: over 1,700 scenarios in 26 sandbox environments with a planted weakness. It reports that honeytokens would have stopped about 93% of escapes, with no false positives in sessions that did not escape. About 4% of escapes avoided the tokens because of real limits: the agent did not probe, or probing missed the tokens ([[anthropic-containing-ai-agents-honeytokens]], `vendor-measured`, 2026-12-03). The test covers one model family.
 
 **What standards require**
 

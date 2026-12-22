@@ -3,7 +3,9 @@ title: Google DeepMind
 type: entity
 subtype: org
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
+models: ["Gemini 3.5 Flash Cyber", "Gemini 3.5 Flash", "Claude Opus 4.6", "Gemini 2.5 Pro"]
+as_of: 2026-12-16
 tags: [google, ai-lab, codemender, alphaproof-code, prompt-injection]
 ---
 

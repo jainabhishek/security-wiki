@@ -9,7 +9,7 @@ source_url: <url if web>
 source_path: raw/<filename>
 source_id: <S### from sources-manifest.tsv>
 publisher: <organization>
-evidence: <standard | peer-reviewed | preprint | vendor-measured | vendor-claim | docs>
+evidence: <standard | peer-reviewed | preprint | vendor-measured | vendor-claim | docs | advisory | community-guide>
 edition: <version or edition the source describes, if any>
 models: []          # required if claims are model-specific: exact API model IDs
 as_of: <YYYY-MM-DD> # required alongside models: date the claims were verified

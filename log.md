@@ -89,7 +89,7 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - Corrected against `raw/`: the MCPTox and InjecAgent comparison, the Kani CI
   runtimes, the Rust standard library counts, and the order of events in the
   Anthropic evaluation incidents. The Trivy rotation claim now says "may have".
-- Quotes: 46 quoted strings that no raw file holds are on the live page.
+- Quotes: 50 quoted strings that no raw file holds are on the live page.
   `quote-checks.tsv` records each one. Attributed quotes that the live page
   does not hold became paraphrases. Example wording stays in quotation marks.
 - Moved per-model rates out of concept pages. Listed 10 more partial captures
@@ -115,3 +115,21 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - Tools: `lint.py` exits 1 on an empty wiki, `fetch_text.py` exits 1 when a
   skipped tag never closes, and `search.py` matches whole title words.
 - Gap: the npm v12.0.0 release notes are not in the source list.
+
+## [2026-12-21] lint | Fixes from advisor round 3
+- The advice for `claude -p` on an untrusted repository now names
+  `--setting-sources user`. `--bare` alone keeps the project `env` block.
+- `proof-trust-base` now says that the Kernel Arena listed `con-ron` and a
+  `nanoda` entry as accepting some invalid proofs.
+- Corrected the honeytoken figure: 4% of escapes, not 4% of failures.
+- Four entity pages with per-model figures gained `models:` and `as_of:`.
+- Tools: `fetch_text.py` exits 1 on an unclosed comment or tag.
+  `pdftext.swift` rejects a bad page number and warns about empty pages.
+- Known and not fixed, because `raw/` is immutable. Unquoted runs that match
+  the live page word for word: `raw/anthropic-bash-sandboxing-overview.md:11`
+  (23 words) and `:33` (22), and
+  `raw/ncsc-vibe-coding-spectrum-approach-ai-assisted-software.md:32` (18).
+  `raw/openai-codex-cloud-internet-access.md` lists 70 of the 71 preset
+  domains. The missing one is `rubygems.org`.
+- Round 2 and round 3 ran on Opus, because Codex had no credits. GPT Astra has
+  not finished a review. The loop ended after 3 rounds with no green light.
