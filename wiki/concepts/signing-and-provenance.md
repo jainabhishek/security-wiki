@@ -2,7 +2,7 @@
 title: Signing and provenance
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [slsa, sigstore, provenance, attestations, signing]
 ---
 
@@ -17,7 +17,7 @@ tags: [slsa, sigstore, provenance, attestations, signing]
 SLSA v1.2 (status Approved, released 2025-11-24, backwards compatible with v1.1) defines two tracks ([[slsa-specification-v1-2]], [[slsa-announcing-slsa-v1-2]]):
 
 - **Build Track.** L0 none. L1 provenance exists. L2 a hosted platform signs the provenance. L3 a hardened platform isolates builds and keeps the signing key away from build steps ([[slsa-specification-v1-2]]).
-- **Source Track** (new in v1.2). L1 version control. L2 preserved history and source provenance. L3 enforced technical controls. L4 two trusted people review changes to protected branches ([[slsa-specification-v1-2]]).
+- **Source Track** (new in v1.2). L1 version control. L2 preserved history and source provenance. L3 enforced technical controls. L4 two trusted persons agree to each change on a protected branch: the author plus one reviewer, or two reviewers ([[slsa-specification-v1-2]]).
 
 A Build Environment Track and a Dependency Track are still in development ([[slsa-announcing-slsa-v1-2]]).
 
@@ -42,7 +42,7 @@ Signing and provenance answer two questions after a compromise: did this artifac
 5. **Turn on immutable releases.** A published release locks its tag and assets, and GitHub makes a release attestation. Create a draft, attach all assets, then publish. Fix problems by publishing a new version ([[github-immutable-releases]]).
 6. **Publish packages with provenance.** npm trusted publishing from GitHub Actions or GitLab CI/CD creates provenance automatically for a public repository and a public package. It is not created for CircleCI ([[npm-trusted-publishing-npm-packages]]). On PyPI, add build attestations because Trusted Publishing alone does not show the package matches its source ([[pypi-trusted-publishers-security-model-considerations]]). See [[package-registry-security]].
 7. **Store provenance next to the artifact and in a log.** SLSA says to bind attestations to artifacts, publish them in at least one place (such as the release, a registry sidecar, or Rekor), and keep them immutable ([[slsa-specification-v1-2]]). Private GitHub repositories get no public transparency log ([[github-artifact-attestations]]).
-8. **Protect `main` and release branches for Source L4.** Block force pushes, tag moves, and tag deletes. Require two reviewers, remove "docs only" exceptions, and deny bot accounts the right to review ([[slsa-specification-v1-2]], [[github-rulesets]]). Require signed commits on release branches ([[github-rulesets]]). See [[repository-access-control]].
+8. **Protect `main` and release branches for Source L4.** Block force pushes, tag moves, and tag deletes. Require two trusted persons for each change (the author plus one reviewer, or two reviewers), remove "docs only" exceptions, and deny bot accounts the right to review ([[slsa-specification-v1-2]], [[github-rulesets]]). Require signed commits on release branches ([[github-rulesets]]). See [[repository-access-control]].
 9. **Have the CI platform, not a laptop, produce provenance.** Use ephemeral, isolated builds and limit user-controlled build parameters ([[owasp-software-supply-chain-security-cheat-sheet]]). NIST SP 800-204D asks for a trusted component outside developer control to sign build evidence, and for tamper-proof storage ([[nist-sp-800-204d-strategies-integration-software-supply]]).
 10. **Admit only your own signed images at deploy time.** NIST SP 800-204D DEPLOY-REQ-3 says to deploy only container images built by the secure build process ([[nist-sp-800-204d-strategies-integration-software-supply]]). The OpenSSF guide for AI assistants suggests pinning images by SHA256 digest and verifying them with `cosign` or `notation` ([[openssf-security-focused-guide-ai-code-assistant-instructions]]).
 11. **Keep signing keys offline or in an HSM.** NIST SP 800-204D says online signing keys should not serve roles that clients ultimately trust ([[nist-sp-800-204d-strategies-integration-software-supply]]).

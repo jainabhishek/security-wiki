@@ -10,8 +10,9 @@ Usage:
 
 What it does:
 - HTML: drops <script>, <style>, <nav>, <footer>, <svg>, and <noscript>.
-  It marks headings with "#" and list items with "-", and keeps link targets
-  when the link text differs from the URL.
+  It marks headings with "#" and list items with "-", and keeps the
+  target of an absolute link (http or https) when the link text differs from
+  the URL. It drops relative targets.
 - PDF: saves the file and prints its text with tools/pdftext.swift, which
   uses Apple's PDFKit (macOS only).
 - It prints the HTTP status, the final URL after redirects, and the content

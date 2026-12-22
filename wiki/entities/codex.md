@@ -3,7 +3,9 @@ title: Codex (OpenAI coding agent)
 type: entity
 subtype: product
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
+models: ["GPT-5.3 Codex", "GPT-5.4"]
+as_of: 2026-12-16
 tags: [codex, openai, coding-agent, sandbox, auto-review]
 ---
 
@@ -27,7 +29,7 @@ Codex has two control layers. Sandbox mode sets what commands can do. Approval p
 - Admins set limits in `requirements.toml`, such as `allowed_sandbox_modes` ([[openai-running-codex-safely]]).
 - Codex Cloud (Legacy) gives the agent phase no internet by default. The "Common dependencies" preset allows 71 domains ([[openai-codex-cloud-internet-access]]).
 - `openai/codex-action` defaults to `safety-strategy: drop-sudo`. Its own example uses tag versions, not commit SHAs ([[openai-codex-github-action]]).
-- A study of malicious issue requests found 79.2% executed against Codex Desktop. Framework defenses blocked 0 of 1,400 resisted runs ([[arxiv-issuetrojanbench-benchmarking-ai-coding-agents-against-malicious]]).
+- A study of malicious issue requests found 79.2% executed against Codex Desktop, with GPT-5.3 Codex and GPT-5.4. Framework defenses blocked 0 of 1,400 resisted runs ([[arxiv-issuetrojanbench-benchmarking-ai-coding-agents-against-malicious]]).
 - Codex Security and Daybreak build on Codex ([[openai-codex-security]], [[daybreak]]).
 
 ## Relationships

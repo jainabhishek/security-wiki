@@ -2,14 +2,14 @@
 title: "Beyond permission prompts: making Claude Code more secure and autonomous"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: David Dworken and Oliver Weller-Davies
 date: 2025-10-20
 source_url: https://www.anthropic.com/engineering/claude-code-sandboxing
 source_path: raw/anthropic-eng-claude-code-sandboxing.md
 source_id: H06
 publisher: Anthropic (Engineering blog)
-evidence: docs
+evidence: vendor-claim
 edition: Sandboxed bash tool (beta research preview) and Claude Code on the web, October 2025
 models: []
 as_of:

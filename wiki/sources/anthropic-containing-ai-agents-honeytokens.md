@@ -2,7 +2,7 @@
 title: Containing AI agents with honeytokens
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: Anthropic Frontier Red Team
 date: 2026-12-03
 source_url: https://www.anthropic.com/research/honeytokens
@@ -40,7 +40,7 @@ A classic honeytoken is a decoy credential that raises an alert when someone use
 - Make each token unique to your organization, and have a rotation plan.
 - Treat a token hit as an incident: stop the run, record the session, and check how the agent reached the path.
 - If you cannot use inference hooks, a weaker version still helps: put a decoy credential in a path the sandbox blocks, and alert on any use of that credential at the service.
-- Do not use a honeytoken in place of a sandbox. The post's own figures show that about 4% of escapes avoided the tokens by design.
+- Do not use a honeytoken in place of a sandbox. The post's own figures show that about 4% of escapes avoided the tokens because of real limits: the agent did not probe, or probing missed the tokens.
 - Test on your own environment. The 93% figure comes from Anthropic's Siren scenarios, not from your stack.
 
 ## Entities

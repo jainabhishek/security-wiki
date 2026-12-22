@@ -559,7 +559,7 @@ that were approved but not captured are listed in [[overview]] under "Known gaps
 - [[anthropic-auto-mode-production]] — Running auto mode in production (Anthropic, 2026-08-07) · `vendor-claim`
 - [[anthropic-cybersecurity-triage-agents]] — How Anthropic's cybersecurity team built a threat detection platform with Claude Code (Anthropic, 2026-05-12) · `vendor-claim`
 - [[anthropic-eng-claude-code-auto-mode]] — How we built Claude Code auto mode: a safer way to skip permissions (Anthropic, 2026-03-25) · `vendor-measured`
-- [[anthropic-eng-claude-code-sandboxing]] — Beyond permission prompts: making Claude Code more secure and autonomous (Anthropic, 2025-10-20) · `docs`
+- [[anthropic-eng-claude-code-sandboxing]] — Beyond permission prompts: making Claude Code more secure and autonomous (Anthropic, 2025-10-20) · `vendor-claim`
 - [[anthropic-llms-secure-source-code]] — Using LLMs to secure source code (Anthropic, 2026-05-27) · `vendor-claim`
 - [[anthropic-prompt-injection-defenses-browser]] — Mitigating the risk of prompt injections in browser use (Anthropic, 2025-11-24) · `vendor-measured`
 - [[anthropic-securing-ai-native-sdlc]] — How Anthropic secures its AI-native software development lifecycle (Anthropic, 2026-07-21) · `vendor-claim`

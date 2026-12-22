@@ -2,7 +2,7 @@
 title: Connect Claude Code to tools via MCP (Claude Code docs)
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: Anthropic
 date: living page (read 2026-12-16)
 source_url: https://code.claude.com/docs/en/mcp
@@ -40,7 +40,7 @@ The page covers installing MCP servers (HTTP, SSE, stdio, WebSocket), the three 
 ## Practical takeaways
 
 - Review every change to `.mcp.json` in code review. Treat it as executable configuration, since a server can run a local command.
-- In CI that runs `claude -p` over a repo, pass `--strict-mcp-config` with your own `--mcp-config`, or set `disabledMcpjsonServers`, because project servers load without a prompt.
+- In CI that runs `claude -p` over a repo, pass `--strict-mcp-config` with your own `--mcp-config`, because project servers load without a prompt. `disabledMcpjsonServers` blocks only the server names that you list, so it does not cover a server that a pull request adds.
 - Deploy `managed-mcp.json` or `allowedMcpServers` and `deniedMcpServers` in managed settings so only vetted servers load. Use `disableClaudeAiConnectors` if connectors are not approved.
 - Pin `oauth.scopes` to the minimum scopes for each server (for example read-only scopes).
 - Do not put long-lived tokens in `.mcp.json`. Use `${VAR}` with your own variable name, or a `headersHelper` that returns short-lived tokens.

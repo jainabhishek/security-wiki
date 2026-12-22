@@ -2,7 +2,7 @@
 title: MCP security
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [mcp, tool-poisoning, agent-tools, oauth, supply-chain]
 ---
 
@@ -57,7 +57,7 @@ Steps run from most to least important for a company of 20 to 200 people.
 
 1. **Keep an inventory with an owner for each server.** List every MCP server, plugin, and connector that agents can reach, including ones developers run locally. Add a rule that unregistered servers are not allowed. Review the list each quarter ([[microsoft-state-mcp-security-2026]], [[microsoft-securing-ai-agents-when-ai-tools-move]], [[anthropic-security-first-protecting-codebase]]).
 2. **Allow only approved servers, from central settings.** In Claude Code, deploy `managed-mcp.json` or `allowedMcpServers` and `deniedMcpServers`. Use `allowManagedMcpServersOnly` for a locked list. Set `disableClaudeAiConnectors` if connectors are not approved ([[anthropic-connect-claude-code-tools-mcp]], [[anthropic-securing-coding-agents-enterprise]]). In Codex, set `enabled_tools`, `disabled_tools`, and approval modes per server ([[openai-model-context-protocol]]). Treat each server, plugin, and skill as a dependency ([[anthropic-securing-coding-agents-enterprise]]).
-3. **Treat `.mcp.json` as executable config.** A server entry can run a local command. Review each change in a pull request. In CI that runs `claude -p`, pass `--strict-mcp-config` with your own server file, or set `disabledMcpjsonServers` ([[anthropic-connect-claude-code-tools-mcp]], [[anthropic-configure-permissions]]). See [[agent-configuration-attacks]].
+3. **Treat `.mcp.json` as executable config.** A server entry can run a local command. Review each change in a pull request. In CI that runs `claude -p`, pass `--strict-mcp-config` with your own server file. Do not rely on `disabledMcpjsonServers` there. It blocks servers by name, so a pull request can add a server under a new name ([[anthropic-connect-claude-code-tools-mcp]], [[anthropic-configure-permissions]]). See [[agent-configuration-attacks]].
 4. **Pin each tool definition by hash and alert on change.** Hash the full definition, including `inputSchema`, `outputSchema`, and `annotations`. A flipped `readOnlyHint` changes approval behavior with no visible description change. Block the server until a person reviews a changed hash. A hash catches metadata changes only, not changed server behavior ([[owasp-mcp-security-cheat-sheet]], [[owasp-securing-agentic-applications-v2]], [[microsoft-securing-ai-agents-when-ai-tools-move]]).
 5. **Give each tool the least access.** Allow only the tools the task needs. Pin `oauth.scopes` to the smallest set. Use a separate credential for each server. Enforce read-only at the data source with a read-only database role, not by filtering queries. Test that writes fail ([[anthropic-connect-claude-code-tools-mcp]], [[owasp-mcp-security-cheat-sheet]], [[openai-mcp-servers]]).
 6. **Keep human approval for writes and destructive tools.** Show the full tool call, not a summary. Do not set approval to never for servers that handle company or customer data. If you build a server, mark destructive tools so that the client always prompts ([[microsoft-state-mcp-security-2026]], [[openai-mcp-servers]], [[anthropic-connect-claude-code-tools-mcp]]). See [[agent-permissions-and-approvals]].
