@@ -2,7 +2,7 @@
 title: "Trusted Publishers: security model and considerations"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: PyPI maintainers (Python Software Foundation)
 date: living (read 2026-12-16)
 source_url: https://docs.pypi.org/trusted-publishers/security-model/
@@ -32,7 +32,7 @@ Trusted Publishing swaps long-lived PyPI API tokens for API tokens that expire w
 - OIDC tokens are sensitive too. An intercepted one mints API tokens until it expires.
 - GitHub: claims bind to the workflow file; renaming a file can make a new file match an old publisher. Fork PRs cannot get OIDC tokens.
 - Name a minimal `release.yml`, set `permissions` per job, use a dedicated environment with required reviewers, add tag protection for `v*`.
-- Use a two-step publish job: fetch artifacts from a separate build job, then run `pypa/gh-action-pypi-publish@release/v1`.
+- Use a two-step publish job: fetch artifacts from a separate build job, then run `pypa/gh-action-pypi-publish@release/v1`. That ref can move, so pin the action to a commit SHA in your own workflow (this wiki's advice, from [[github-secure-use-reference]]).
 - Trusted Publishers belong to projects, not to users. Review them when a maintainer leaves.
 - GitLab: only the top-level pipeline is in the claims, so any job in it can request a valid token. PyPI records the namespace ID at first use to block account resurrection.
 - Google Cloud: do not use default service accounts.

@@ -2,7 +2,7 @@
 title: AI-assisted formal verification
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [ai-agents, formal-verification, lean, proofs, 2026]
 ---
 
@@ -49,7 +49,7 @@ For a company of 20 to 200 people, run a small pilot. Do not plan a whole-produc
 4. **Give agents access to proof files only.** They may not edit the specification, the axioms, or the code under proof without approval ([[arxiv-scaling-verification-cryptographic-software-aeneas-rust-lean]], [[genproof-proofs-cheap-now-specs-next]]). If an agent must change code, log and audit every patch and reward proofs that show which inputs the patch changes ([[anthropic-llms-making-formal-software-verification-feasible-much]]).
 5. **Route specification changes through a separate critic or a human.** DeepMind's critic never sees proof attempts ([[deepmind-alphaproof-code-verifying-signal-s-security-machine]]).
 6. **Validate AI-written semantics.** Run compiler conformance tests and a mutation check before you trust a proof that rests on them ([[meta-code-proof-everybody]]).
-7. **Re-check with an independent kernel and a current toolchain.** See [[proof-trust-base]]. Run `lean4checker --fresh` in CI, and use `lake comparator --paranoid` for proofs from agents ([[lean-validating-lean-proof]]).
+7. **Re-check with an independent kernel and a current toolchain.** See [[proof-trust-base]]. Run `lake env leanchecker --fresh` in CI. Lean ships this tool from v4.28.0. Older toolchains use the separate `lean4checker` ([[lean4checker]]). Use `lake comparator --paranoid` for proofs from agents ([[lean-validating-lean-proof]]).
 8. **Run agents in a disposable worktree or container.** Lean macros run code ([[meta-facebookresearch-code-proof]], [[oss-security-lean-4-kernel-soundness-bug]]).
 9. **Keep agent memory in the repository.** MIT shares Markdown design notes, failed approaches, and work in progress across agent checkouts. CI rebuilds all proofs and prints the axioms the top theorem uses ([[arxiv-extending-concurrent-separation-logic-hardware-level-verify]]).
 10. **Share finished proofs.** Agents that could copy each other's proofs used 17% fewer tokens in Anthropic's test ([[anthropic-llms-making-formal-software-verification-feasible-much]]).

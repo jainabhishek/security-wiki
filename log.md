@@ -140,6 +140,16 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - touched: dependency-management, package-registry-security,
   github-disrupting-supply-chain-attacks-npm-github-actions, overview, index
 
+## [2026-12-22] ingest | Securing Open Source in the Age of AI (S199)
+- summary: wiki/sources/openssf-securing-open-source-age-ai-practical-guide.md
+- The publisher offers the PDF only through a form. The owner filled in the
+  form and supplied the file. All 20 pages were read. The PDF is not in the
+  repository.
+- touched: coordinated-vulnerability-disclosure, threat-modeling,
+  package-hallucination, vulnerability-management,
+  software-supply-chain-security, openssf, overview, index, and four source
+  pages that named S199 as not captured
+
 ## [2026-12-22] lint | Fixes from the fourth advisor review
 - The npm advice now says not to combine `ignore-scripts=true` with npm v12
   approvals. The npm v12 config docs were read live and are not captured.
@@ -166,12 +176,14 @@ Event types: `ingest`, `query`, `lint`, `schema`.
   `raw/github-trivy-ecosystem-supply-chain-temporarily-compromised.md:17` (20).
 - The review ran on Opus. It gave no green light.
 
-## [2026-12-22] ingest | Securing Open Source in the Age of AI (S199)
-- summary: wiki/sources/openssf-securing-open-source-age-ai-practical-guide.md
-- The publisher offers the PDF only through a form. The owner filled in the
-  form and supplied the file. All 20 pages were read. The PDF is not in the
-  repository.
-- touched: coordinated-vulnerability-disclosure, threat-modeling,
-  package-hallucination, vulnerability-management,
-  software-supply-chain-security, openssf, overview, index, and four source
-  pages that named S199 as not captured
+## [2026-12-22] lint | Fixes from the second advisor loop, round 1
+- `apiKeyHelper` does not work on machines that set `forceLoginOrgUUID`. The
+  two adjacent steps now say so.
+- The PyPI publish action now needs a commit SHA or the workflow lockfile.
+  PyPI's own example uses a ref that can move.
+- `prompt-injection-defenses` no longer credits Microsoft with a guarantee for
+  action gates. The mapping to five kinds is this wiki's own.
+- The Lean steps now use `leanchecker`, the name that ships from v4.28.0.
+- The Project Zero overlap now gives both figures: 25% in production and 60%
+  in an experiment.
+- The review ran on Opus. It gave no green light.

@@ -3,7 +3,7 @@ title: Lean
 type: entity
 subtype: product
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 tags: [formal-verification, proof-assistant, lean-4, kernel, trusted-base]
 ---
 
@@ -20,7 +20,7 @@ Lean now carries most of the AI-written proof work in the wiki. Examples are [[a
 ## Key facts
 
 - Current version: the live Lean manual covers Lean 4.37.0. The page has no release date ([[lean-language-reference]]). The two Lean books in the wiki cover 4.33.0, and the Kernel Arena runs the `official` kernel at v4.35.0 ([[lean-kernel-arena]]).
-- Trust checks, in rising strength: build the module, `#print axioms`, `lean4checker --fresh`, then `lake comparator --paranoid` with several independent kernels. The manual says no check tells you whether the theorem statement is the one you meant ([[lean-validating-lean-proof]], `docs`).
+- Trust checks, in rising strength: build the module, `#print axioms`, `leanchecker --fresh` (the manual uses the old name, `lean4checker`), then `lake comparator --paranoid` with several independent kernels. The manual says no check tells you whether the theorem statement is the one you meant ([[lean-validating-lean-proof]], `docs`).
 - Expected axioms are `propext`, `Classical.choice`, and `Quot.sound`. Any `sorryAx`, `_native` axiom, or custom axiom needs review ([[lean-validating-lean-proof]]).
 - `bv_decide` calls the CaDiCaL SAT solver and checks an LRAT certificate. It arrived in Lean 4.12.0 on 2024-10-03 and uses the `Lean.ofReduceBool` axiom, so the compiler joins the trusted base ([[lean-4-12-0-release-post]]). The manual says Lean 4.35.0 removed the `Lean.trustCompiler` machinery ([[lean-validating-lean-proof]]).
 - `leanchecker` ships in every toolchain from v4.28.0 and replays `.olean` files through the same kernel. It detects environment tampering. It is not an independent verifier ([[lean4checker]]). The `comparator` tool moved into core as `lake comparator` in v4.35.0 ([[lean-comparator]]).

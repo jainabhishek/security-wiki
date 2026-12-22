@@ -2,7 +2,7 @@
 title: Formal verification of code
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [formal-verification, proofs, assurance, ai-agents, lean]
 ---
 
@@ -57,7 +57,7 @@ For a company of 20 to 200 people, formal verification is a targeted tool. Most 
 3. **Write the specification from a source that does not depend on your code.** Use a format specification or a standard. GenProof's Redis spec used the listpack format specification, not Redis's writer ([[genproof-proofs-cheap-now-specs-next]]). Review the specification as carefully as code ([[genproof-proofs-cheap-now-specs-next]]).
 4. **Make CI fail closed.** Fail the build on `sorry`, on new axioms, and on a changed theorem statement ([[lean-validating-lean-proof]], [[genproof-proofs-cheap-now-specs-next]]). Fail on `debug.skipKernelTC` too ([[arxiv-much-can-you-trust-lean-4-hardware]]).
 5. **Write the scope next to the proof.** Record the semantics source, the tool and version, the model name, the property, and what is out of scope ([[meta-code-proof-everybody]]). Keep each `.code-proof/<lane>/` report in the pull request ([[meta-facebookresearch-code-proof]]).
-6. **Re-check proofs outside the agent and outside your build.** Run `lean4checker --fresh` in CI. Judge outside proofs with `lake comparator --paranoid` against a challenge file you wrote ([[lean-validating-lean-proof]]). See [[proof-trust-base]].
+6. **Re-check proofs outside the agent and outside your build.** Run `lake env leanchecker --fresh` in CI. Lean ships this tool from v4.28.0. Older toolchains use the separate `lean4checker` ([[lean4checker]]). Judge outside proofs with `lake comparator --paranoid` against a challenge file you wrote ([[lean-validating-lean-proof]]). See [[proof-trust-base]].
 7. **Run proof agents in a disposable worktree or container.** Lean macros and local drivers run code, and the code-proof skill has no sandbox ([[meta-facebookresearch-code-proof]]).
 8. **Guard agents against cheating.** Agents weaken goals, add invented axioms, or edit the program. Log patches, forbid edits to specifications, and audit axioms ([[anthropic-llms-making-formal-software-verification-feasible-much]], [[arxiv-ai-approach-verified-production-cryptographic-libraries]], [[deepmind-alphaproof-code-verifying-signal-s-security-machine]]).
 9. **Keep fuzzing and testing.** A proof covers one architecture, one libc, and bounded input size ([[anthropic-llms-making-formal-software-verification-feasible-much]]). Tests also check the assumptions against real builds ([[andtruth-blog-ground-truth-what-program-verification]]).
