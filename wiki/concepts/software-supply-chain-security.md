@@ -2,7 +2,7 @@
 title: Software supply chain security
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [supply-chain, build, dependencies, ci-cd, registries]
 ---
 
@@ -50,7 +50,7 @@ The list is for a software company of 20 to 200 people. The first six steps addr
 6. **Revoke all credentials at once after an incident.** Aqua reports that a non-atomic rotation may have given the Trivy attacker a second chance ([[github-trivy-ecosystem-supply-chain-temporarily-compromised]]). Test a "revoke everything for this user" step ([[github-disrupting-supply-chain-attacks-npm-github-actions]]).
 7. **Require phishing-resistant MFA and short token lifetimes.** Cover GitHub, each registry you publish to, and email. Set a maximum lifetime for personal access tokens. Remove unused OAuth apps each quarter ([[github-strengthening-supply-chain-security-preparing-next-malware]]).
 8. **Protect source with rulesets and two-person review.** Block force pushes and tag deletes. Require one approver who is not the author. Require code owner review for `.github/workflows/` ([[github-rulesets]], [[github-secure-use-reference]], [[cncf-software-supply-chain-security-best-practices-v2]]). SLSA Source L4 asks for two trusted reviewers ([[slsa-specification-v1-2]]).
-9. **Enforce lockfiles and block install scripts by default.** Run `npm ci` in CI. Commit `ignore-scripts=true` in `.npmrc` and allowlist the few packages that need scripts ([[owasp-npm-security-cheat-sheet]]). See [[dependency-management]].
+9. **Enforce lockfiles and block install scripts by default.** Run `npm ci` in CI. Before npm v12, commit `ignore-scripts=true` in `.npmrc` and allowlist the few packages that need scripts ([[owasp-npm-security-cheat-sheet]]). For npm v12, use its approval list instead. See step 3 of [[dependency-management]].
 10. **Control where builds pull packages from.** Put a caching proxy in front of registries and map scoped names to your private feed ([[github-secure-supply-chain-consumption-framework]]). Microsoft reports that its defaults stop 83% of its pipelines from reaching unapproved package endpoints ([[microsoft-securing-future-july-2026-progress-report-microsoft]]).
 11. **Make releases immutable and attested.** Turn on immutable releases. Generate attestations in the release workflow. Verify them with `gh attestation verify` in deploy steps ([[github-immutable-releases]], [[github-artifact-attestations]]). See [[signing-and-provenance]].
 12. **Generate an SBOM for every release.** Use SPDX or CycloneDX, include transitive dependencies, and sign it ([[cisa-2026-minimum-elements-software-bill-materials]]). See [[sbom]].
