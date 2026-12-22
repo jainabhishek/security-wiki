@@ -1,0 +1,21 @@
+# Page pairs that the human judged distinct on 2026-12-21.
+# Format: two slugs per line. `#` starts a comment.
+
+# An entity page and the source page for one edition of the same standard,
+# tool, or program. The entity page covers the subject across editions.
+mitre-2026-cwe-top-25-most-dangerous-software cwe-top-25
+meta-llama-cyberseceval-4 cyberseceval
+scorecard-openssf-scorecard openssf-scorecard
+owasp-top-10-agentic-applications-2026 owasp-agentic-top-10
+owasp-application-security-verification-standard-5-0 owasp-asvs
+owasp-top-10-llm-applications-2026 owasp-llm-top-10
+owasp-top-10-2025 owasp-top-10
+anthropic-expanding-project-glasswing project-glasswing
+
+# Separate documents with similar slugs or titles. Each has its own URL.
+anthropic-automated-security-reviews-claude-code anthropic-automate-security-reviews-claude-code
+microsoft-defends-against-indirect-prompt-injection-attacks microsoft-defend-against-indirect-prompt-injection-attacks
+npm-trusted-publishing-npm-packages npm-staged-publishing-npm-packages
+openai-codex-docs-sandbox-md openai-agent-approvals-security
+owasp-mcp-security-cheat-sheet owasp-ci-cd-security-cheat-sheet
+owasp-npm-security-cheat-sheet owasp-mcp-security-cheat-sheet
