@@ -35,7 +35,7 @@ OSV is a project that helps developers find known vulnerabilities in their open 
 
 ## Practical takeaways
 
-1. Run OSV-Scanner on lock files in CI to find known vulnerable dependencies.
+1. Run OSV-Scanner in CI to find known vulnerable dependencies.
 2. Use the OSV API (see the linked API page) when you need a script to check a package and version.
 3. Note that OSV records advisory IDs for malware too, as other captured sources cite `PYSEC-2026-2` and `PYSEC-2026-3` on osv.dev for the LiteLLM and telnyx incidents.
 

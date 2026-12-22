@@ -2,7 +2,7 @@
 title: Authentication (Claude Code docs)
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: Anthropic
 date: living page (read 2026-12-16)
 source_url: https://code.claude.com/docs/en/iam
@@ -35,7 +35,7 @@ The page describes the login methods for Claude Code: claude.ai accounts, the Cl
 
 - Deploy `forceLoginMethod` and `forceLoginOrgUUID` in managed settings through device management (MDM), not only server-managed settings.
 - Add `allowedProviders` (for example `["anthropic", "bedrock"]`) so a machine cannot send code to another provider.
-- Use `apiKeyHelper` with a vault for rotating keys. Do not hard-code `ANTHROPIC_API_KEY` in shell profiles.
+- For rotating keys, use `apiKeyHelper` with a vault. Use it only on machines without `forceLoginOrgUUID`, because Claude Code refuses `apiKeyHelper` sessions when that key is set. Do not hard-code `ANTHROPIC_API_KEY` in shell profiles.
 - For CI, use `claude setup-token` output in `CLAUDE_CODE_OAUTH_TOKEN`, and treat it as a long-lived secret. Remember it is not limited by `forceLoginOrgUUID`.
 - Run `claude auth status --text` to find expiring logins before unattended sessions fail.
 

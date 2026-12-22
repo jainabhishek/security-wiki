@@ -2,7 +2,7 @@
 title: Agent identity and credentials
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 tags: [ai-agents, identity, credentials, least-privilege, oidc]
 ---
 
@@ -40,7 +40,7 @@ OpenAI's white paper states the core problem: a valid credential grants access t
 6. **Use separate read and write credentials per service.** Attach the write credential only to a small, private context ([[anthropic-agent-identity-access-model]]). Request narrow OAuth scopes, and use a separate credential for each MCP server ([[owasp-mcp-security-cheat-sheet]]).
 7. **Do not forward tokens.** Do not pass an MCP access token to an upstream API. Validate the audience. Use On-Behalf-Of token exchange (RFC 8693) ([[owasp-practical-guide-secure-mcp-server-development]], [[owasp-securing-agentic-applications-v2]]). Require OAuth on any HTTP MCP server ([[arxiv-exposed-design-dynamic-security-assessment-internet-facing]]).
 8. **Lock the login path.** Deploy `forceLoginMethod` and `forceLoginOrgUUID` through device management. Add `allowedProviders` so a machine cannot send code to another provider. In Codex, pin login to one workspace and store credentials in the OS keyring ([[anthropic-authentication]], [[openai-running-codex-safely]]).
-9. **Protect the agent's own keys.** Treat `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token` as a long-lived secret. Use `apiKeyHelper` with a vault for rotating keys. Scan for AI API keys in CI and in built artifacts. Rotate on a schedule and on any leak ([[anthropic-authentication]], [[anthropic-detecting-countering-misuse-ai-september-2026]], [[owasp-secrets-management-cheat-sheet]]).
+9. **Protect the agent's own keys.** Treat `CLAUDE_CODE_OAUTH_TOKEN` from `claude setup-token` as a long-lived secret. For rotating keys, use `apiKeyHelper` with a vault. Use it only on machines without `forceLoginOrgUUID`, because Claude Code refuses `apiKeyHelper` sessions when that key is set. Scan for AI API keys in CI and in built artifacts. Rotate on a schedule and on any leak ([[anthropic-authentication]], [[anthropic-detecting-countering-misuse-ai-september-2026]], [[owasp-secrets-management-cheat-sheet]]).
 10. **Limit who can start an agent.** Keep write-access checks on. Limit `allowed_non_write_users` and `allowed_bots`, or `allow-users` and `allow-bots` for Codex ([[anthropic-claude-code-github-actions]], [[openai-codex-github-action]], [[github-s-agentic-security-principles-make-ai]]).
 11. **Plan how to stop an agent.** Stopping execution and revoking authority are separate steps. Log who started the agent and which identity it used. Put both names in the commit ([[openai-agent-security-enterprise]], [[github-s-agentic-security-principles-make-ai]]).
 12. **Set decoy secrets.** Put honeytokens where an agent should never look, and alert on any use ([[anthropic-containing-ai-agents-honeytokens]]).
@@ -69,7 +69,7 @@ OpenAI's white paper states the core problem: a valid credential grants access t
 ## Contradictions / open questions
 
 - **Secrets in AI code.** One study finds humans committed 67.6% of genuine leaked secrets in agent pull requests ([[arxiv-trust-but-verify-uncovering-security-debt-autonomous]], 2026-07-14). Another finds AI-involved code has fewer hard-coded secrets than matched human code ([[arxiv-large-scale-comprehensive-measurement-ai-generated-code]]). The datasets differ. Do not merge the two rates.
-- **Login limits have gaps.** `forceLoginOrgUUID` does not cover `claude setup-token` or `/install-github-app`, which enforce only `forceLoginMethod`. It does not check saved Console credentials at startup ([[anthropic-authentication]]). A page of the same site says the key makes Claude Code refuse sessions that use API-key variables. Read both. Test on your own machines.
+- **Login limits have gaps.** `forceLoginOrgUUID` does not cover `claude setup-token` or `/install-github-app`, which enforce only `forceLoginMethod`. It does not check saved Console credentials at startup ([[anthropic-authentication]]). The same page says that the key makes Claude Code refuse sessions that use `ANTHROPIC_API_KEY`, `ANTHROPIC_AUTH_TOKEN`, or `apiKeyHelper`. Test on your own machines.
 - **Default identity.** Claude Code runs as the developer by default. Anthropic's identity model for Slack uses the agent's own accounts ([[anthropic-securing-coding-agents-enterprise]], [[anthropic-agent-identity-access-model]]). Those are two products. No source shows a per-developer agent identity for local Claude Code.
 - **Planned features.** Just-in-time grants and an identity-aware overlay were planned, not shipped, when the Anthropic article was written ([[anthropic-agent-identity-access-model]]). Check current docs.
 - **Standards in motion.** The NIST page now carries the title "SI Agent Standards Initiative", and its text uses "SI" for "AI" ([[nist-ai-agent-standards-initiative]], updated 2026-11-09). OpenAI cites IETF drafts for agent authorization that are not final ([[openai-securing-persistent-agents-openclaw]]).

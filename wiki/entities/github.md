@@ -3,7 +3,7 @@ title: GitHub
 type: entity
 subtype: org
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [vendor, github-actions, secret-scanning, supply-chain, rulesets]
 ---
 
@@ -48,5 +48,5 @@ Most GitHub sources are product docs (`docs`). Its blog posts are `vendor-claim`
 
 - Actions lockfile: the March 2026 roadmap lists it as planned ([[github-what-s-coming-github-actions-2026-security]]). The October 2026 docs describe it as shipped ([[github-workflow-dependency-lockfiles]]). Cite the docs for current behavior.
 - The docs page shows no general-availability date for the lockfile. The date 2026-10-28 is unconfirmed ([[github-workflow-dependency-lockfiles]]).
-- `pull_request_target` enforcement: a capture note says a default block moved to 2026-12-02. That date has passed, but this page found no confirming text in the raw file read.
+- `pull_request_target` enforcement: GitHub enforces the default block from 2026-12-02 for affected repositories. An editor's note of 2026-10-21 moved the date ([[github-workflow-execution-protections-github-actions-generally-availab]]).
 - Push protection: one post reports it more than doubled catches. That figure is vendor-reported ([[github-push-protection-beyond-predefined-secret-patterns]]).

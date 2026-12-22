@@ -2,7 +2,7 @@
 title: Fuzzing
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [fuzzing, testing, oss-fuzz, sanitizers, differential-testing]
 ---
 
@@ -24,7 +24,7 @@ A fuzzer needs a harness (the function it calls) and usually a sanitizer build, 
 ## Why it matters
 
 - **NIST names fuzzing as a minimum.** The NISTIR 8397 list of developer verification activities includes fuzzing next to static analysis and a coverage gate ([[nist-guidelines-minimum-standards-developer-verification-software]]).
-- **Fuzzing finds what review misses, and the reverse.** In April to September 2026, Big Sleep (an LLM agent) had 45 actionable V8 vulnerabilities and Fuzzilli had 37. About 25% of the bugs overlapped (20 of 81). The authors conclude the methods are complementary ([[project-zero-fuzzers-ai-comparing-fuzzilli-bigsleep-javascript-engines]]).
+- **Fuzzing finds what review misses, and the reverse.** In April to September 2026, Big Sleep (an LLM agent) had 45 actionable V8 vulnerabilities and Fuzzilli had 37. About 25% of the bugs overlapped in production (20 of 81), and about 60% in a controlled experiment. The authors conclude the methods are complementary ([[project-zero-fuzzers-ai-comparing-fuzzilli-bigsleep-javascript-engines]]).
 - **Coverage does not equal safety.** Google's memory-safety report notes that the 2023 libwebp 0-day (CVE-2023-4863) sat in heavily fuzzed code, with 97.55% coverage of the relevant file ([[google-secure-design-google-s-perspective-memory-safety]]).
 - **A fuzzer needs the right setup.** In 2024, Project Zero's Big Sleep found a stack buffer underflow in SQLite. AFL ran 150 CPU-hours on the same target and found nothing, because the OSS-Fuzz harness did not enable the affected extension ([[project-zero-naptime-big-sleep-large-language-models-catch]]).
 - **Fuzzing is a baseline for AI tools.** In the DARPA AIxCC final, the authors' plain parallel-fuzzing baseline solved 34 of 63 vulnerabilities (54%). It solved 75% in C and 17% in Java ([[arxiv-sok-darpa-s-ai-cyber-challenge-competition]]).
@@ -76,7 +76,7 @@ A fuzzer needs a harness (the function it calls) and usually a sanitizer build, 
 
 ## Contradictions / open questions
 
-- **Does fuzzing keep its value next to AI review?** Project Zero reports the two methods overlap by about 25% in production and are complementary (2026-10-27, [[project-zero-fuzzers-ai-comparing-fuzzilli-bigsleep-javascript-engines]]). The same post says the count depends on the filter: with all `type:vulnerability` bugs, Fuzzilli has 178 and BigSleep 95, which reverses the 45 to 37 order. The 2024 Big Sleep post says a fuzzer built for the target would likely do as well as the agent (2024-11-01, [[project-zero-naptime-big-sleep-large-language-models-catch]]).
+- **Does fuzzing keep its value next to AI review?** Project Zero reports the two methods overlap by about 25% in production and about 60% in an experiment, and are complementary (2026-10-27, [[project-zero-fuzzers-ai-comparing-fuzzilli-bigsleep-javascript-engines]]). The same post says the count depends on the filter: with all `type:vulnerability` bugs, Fuzzilli has 178 and BigSleep 95, which reverses the 45 to 37 order. The 2024 Big Sleep post says a fuzzer built for the target would likely do as well as the agent (2024-11-01, [[project-zero-naptime-big-sleep-large-language-models-catch]]).
 - **Fuzzing in a logic-bug setting.** Anthropic reports that Claude Code in an agentic harness rediscovered 11 of 21 logic bugs with no hints. LLM-written fuzzing asserts and LLM-driven symbolic execution rediscovered none ([[anthropic-finding-logic-bugs-without-general-purpose-bug]], 2026-12-02). The benchmark is small and Anthropic ran it.
 - **"Near-zero" false positives.** Google calls OSS-Fuzz's false positive rate near-zero. Project Zero reports that its Big Sleep agent, which must write a crashing proof of concept, had 45 actionable V8 bugs against 37 for Fuzzilli. The two claims fit together: the difference is the proof requirement. Neither source gives a false positive rate for the other tool ([[google-finding-fixing-reducing-maintainer-burden-automated-patches]], [[project-zero-fuzzers-ai-comparing-fuzzilli-bigsleep-javascript-engines]]).
 - **Proofs from fuzz targets.** Anthropic reports 239 proved entry points across 123 OSS-Fuzz libraries, with stated assumptions such as single-threaded static binaries (2026-10-22, [[anthropic-llms-making-formal-software-verification-feasible-much]]). GenProof says specs derived from fuzz targets rule out crashes only and do not describe library behavior (2026-11-02, [[genproof-proofs-cheap-now-specs-next]]). GenProof does not say the proofs are wrong. It disputes their scope.

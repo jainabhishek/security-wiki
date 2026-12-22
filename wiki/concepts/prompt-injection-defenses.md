@@ -20,7 +20,7 @@ The sources group defenses into five kinds. This page orders them by how well th
 4. **Probabilistic layers.** Classifiers, spotlighting, critic agents, and prompt rules lower the odds of an attack ([[microsoft-defend-against-indirect-prompt-injection-attacks]], [[meta-llama-prompt-guard-2-model-card]]).
 5. **Model training.** Adversarial training and instruction-hierarchy training teach the model to ignore injected text ([[openai-improving-instruction-hierarchy-frontier-llms]], [[anthropic-prompt-injection-defenses-browser]]).
 
-Microsoft states the split between kinds 4 and 5, which lower the odds of an attack, and kinds 1 to 3, which can guarantee that a given attack does not work ([[microsoft-defends-against-indirect-prompt-injection-attacks]]).
+Microsoft separates probabilistic defenses, which lower the odds of an attack, from deterministic defenses, which guarantee that a particular attack fails. This wiki maps the five kinds onto that split. Kinds 1 and 2 are deterministic when code enforces them. Kind 3 is deterministic only when code makes the decision, not a person or a second model. Kinds 4 and 5 are probabilistic ([[microsoft-defends-against-indirect-prompt-injection-attacks]]).
 
 ## Why it matters
 

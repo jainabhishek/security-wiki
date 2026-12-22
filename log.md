@@ -165,3 +165,15 @@ Event types: `ingest`, `query`, `lint`, `schema`.
   `raw/openai-agent-approvals-security.md:50` (19) and `:64` (21); and
   `raw/github-trivy-ecosystem-supply-chain-temporarily-compromised.md:17` (20).
 - The review ran on Opus. It gave no green light.
+
+## [2026-12-22] lint | Fixes from the second advisor loop, round 1
+- `apiKeyHelper` does not work on machines that set `forceLoginOrgUUID`. The
+  two adjacent steps now say so.
+- The PyPI publish action now needs a commit SHA or the workflow lockfile.
+  PyPI's own example uses a ref that can move.
+- `prompt-injection-defenses` no longer credits Microsoft with a guarantee for
+  action gates. The mapping to five kinds is this wiki's own.
+- The Lean steps now use `leanchecker`, the name that ships from v4.28.0.
+- The Project Zero overlap now gives both figures: 25% in production and 60%
+  in an experiment.
+- The review ran on Opus. It gave no green light.

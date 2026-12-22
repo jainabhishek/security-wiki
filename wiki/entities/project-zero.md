@@ -3,7 +3,7 @@ title: Project Zero
 type: entity
 subtype: org
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 tags: [google, vulnerability-research, disclosure, big-sleep, fuzzing]
 ---
 
@@ -22,7 +22,7 @@ Project Zero reports bugs to vendors and publishes them after a deadline. In Nov
 - Remaining exceptions: bugs exploited in the wild, bugs already public, and vendor requests to publish ([[project-zero-policy-disclosure-2026-edition]]).
 - Project Zero says it now finds "several vulnerabilities a week" in targets that once gave a few a year ([[project-zero-policy-disclosure-2026-edition]]).
 - In 2024 the Naptime and Big Sleep work found an SQLite bug with Gemini 1.5 Pro and debugger tools. Fuzzing missed it because the OSS-Fuzz build omitted the extension ([[project-zero-naptime-big-sleep-large-language-models-catch]]).
-- Over six months (2026-04-01 to 2026-09-30), BigSleep filed 45 actionable V8 vulnerabilities and Fuzzilli filed 37. About 25% of production findings overlapped ([[project-zero-fuzzers-ai-comparing-fuzzilli-bigsleep-javascript-engines]]).
+- Over six months (2026-04-01 to 2026-09-30), BigSleep filed 45 actionable V8 vulnerabilities and Fuzzilli filed 37. About 25% of production findings overlapped, against about 60% in a controlled experiment ([[project-zero-fuzzers-ai-comparing-fuzzilli-bigsleep-javascript-engines]]).
 - In an experiment on 112 historic Fuzzilli bugs, the agent rediscovered about 62% ([[project-zero-fuzzers-ai-comparing-fuzzilli-bigsleep-javascript-engines]]).
 - A March 2026 post shows two flaws in mutational grammar fuzzing and a fix with per-worker fresh corpora ([[project-zero-effectiveness-mutational-grammar-fuzzing]]).
 - A 2026 post lists interim mitigations while a fix ships: feature flags, filtering, hotpatching, and alternate update channels ([[project-zero-fix-bug-fix]]).

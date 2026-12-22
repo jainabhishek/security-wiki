@@ -2,7 +2,7 @@
 title: Validating a Lean Proof (Lean Language Reference)
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: Lean FRO
 date: unknown
 source_url: https://lean-lang.org/doc/reference/latest/ValidatingProofs/
@@ -37,7 +37,7 @@ The page separates honest proof attempts from malicious ones. It names un-review
 
 ## Practical takeaways
 
-- Add `lean4checker --fresh` to CI for any Lean proof you rely on. Use the `lean-action` GitHub Action with `lean4checker: true`.
+- Add `lean4checker --fresh` to CI for any Lean proof you rely on. From Lean v4.28.0 the tool ships as `leanchecker` ([[lean4checker]]). Use the `lean-action` GitHub Action with `lean4checker: true`.
 - After each proof, run `#print axioms` and fail the build on `sorryAx` or on any axiom outside `propext`, `Classical.choice`, `Quot.sound` unless you reviewed it.
 - For proofs from an outside party or an AI agent, write the challenge file yourself in a trusted environment and judge the submission with `lake comparator --paranoid`.
 - Avoid `decide +native` if you need external checkers to accept the proof.
