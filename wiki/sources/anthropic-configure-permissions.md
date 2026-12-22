@@ -55,7 +55,7 @@ Managed settings let an administrator set rules that users cannot override. Proj
 4. Instead of `Bash(curl <url>*)` allow rules, deny `curl` and `wget`, allow `WebFetch(domain:<host>)`, and set the sandbox network allowlist.
 5. Write specific rules for runners: `Bash(devbox run npm test)`, not `Bash(devbox run *)`.
 6. Set `permissions.blockReadsOutsideWorkingDirectories` and `blockWritesOutsideWorkingDirectories` to `true` in managed settings.
-7. For CI, use `claude -p --setting-sources user` in repositories you did not write. `--bare` alone still applies the project `env` block. Add `disabledMcpjsonServers` for unwanted `.mcp.json` servers.
+7. For CI, use `claude -p --setting-sources user` in repositories you did not write. `--bare` alone still applies the project `env` block. `disabledMcpjsonServers` blocks only the server names that you list.
 8. Set `allowManagedPermissionRulesOnly` when only the security team should define rules.
 9. Review `.claude/settings.json` and `.mcp.json` changes in pull requests, because they carry hooks, `env`, and allow rules.
 

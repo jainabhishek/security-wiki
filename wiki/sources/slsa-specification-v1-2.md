@@ -2,7 +2,7 @@
 title: "SLSA specification v1.2"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: SLSA community (OpenSSF)
 date: 2025-11-24
 source_url: https://slsa.dev/spec/v1.2/
@@ -33,7 +33,7 @@ SLSA v1.2 (status Approved, released 2025-11-24, backwards compatible with v1.1)
 - Build L3 "Isolated" forbids reach to the signing key, cross-build influence, persistence between builds, cache poisoning, and unrecorded remote services. It does not stop a producer from running a risky build.
 - Provenance predicate: `https://slsa.dev/provenance/v1` with `buildDefinition` (`buildType`, `externalParameters`, `internalParameters`, `resolvedDependencies`) and `runDetails` (`builder.id`, `metadata`). Unrecognized `externalParameters` should fail verification.
 - Distribution: bind attestations to artifacts, publish in at least one place (source release, registry sidecar, or transparency log such as Rekor), keep them immutable.
-- Source L1 version control; L2 history and provenance; L3 enforced controls with continuity; L4 two trusted persons review changes to protected branches.
+- Source L1 version control; L2 history and provenance; L3 enforced controls with continuity; L4 two trusted persons agree to each change on a protected branch: the author plus one reviewer, or two reviewers.
 - Source VSA fields: `subject.digest`, `subject.annotations.sourceRefs`, `resourceUri`, `verifiedLevels`, `verificationResult`. Organization properties must start with `ORG_SOURCE_`.
 - Threat labels A to I: producer, modifying the source (B1 to B4), source code management, external build parameters, build process, artifact publication, distribution channel, package selection, usage.
 - SLSA does not address malicious producers (A), typosquatting (H), or default credentials (I) directly.
@@ -44,7 +44,7 @@ SLSA v1.2 (status Approved, released 2025-11-24, backwards compatible with v1.1)
 2. Ask your CI vendor for evidence of Build L3 isolation (ephemeral build environments, signing key outside build steps) before you claim L3.
 3. Publish provenance beside every release artifact, and also record it in a transparency log such as Rekor.
 4. When you consume artifacts, keep a map of trusted builder IDs to maximum Build level, check the `subject` digest and `predicateType`, and compare the source repository and `externalParameters` with your expectations.
-5. For source, protect `main` and release branches: block force pushes, block tag moves and deletes, keep history, and require two reviewers on protected branches (the Source L4 control).
+5. For source, protect `main` and release branches: block force pushes, block tag moves and deletes, keep history, and require two trusted persons for each change on a protected branch: the author plus one reviewer, or two reviewers (the Source L4 control).
 6. Remove rule exceptions for review (for example "docs only" exceptions), and deny bot accounts the right to review code.
 7. Track when each branch control started. A gap in a control resets its continuity.
 8. Use the "assessing build platforms" prompts when you evaluate a build vendor.

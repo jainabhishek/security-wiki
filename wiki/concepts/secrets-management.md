@@ -2,7 +2,7 @@
 title: Secrets management
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [secrets, credentials, oidc, secret-scanning, push-protection]
 ---
 
@@ -79,7 +79,7 @@ CISA and the FBI list hard-coded credentials in source code as bad practice numb
 - **Where secrets should live in CI.** The OWASP CI/CD cheat sheet ranks three options and puts first the option that keeps secrets out of CI/CD, so the deployed service fetches its own through a platform identity ([[owasp-ci-cd-security-cheat-sheet]]). GitHub's guides mostly describe fetching short-lived credentials by OIDC inside the pipeline ([[github-secure-use-reference]]). These are different levels of the same advice, not a direct conflict.
 - **Environment variables.** OWASP says avoid them for secrets where you can ([[owasp-secrets-management-cheat-sheet]]). The Claude Code Action and Codex Action docs store API keys as GitHub secrets, which reach the job as environment variables ([[anthropic-claude-code-github-actions]], [[openai-codex-github-action]]). Codex's docs add `drop-sudo` to protect the key in memory ([[openai-codex-github-action]]).
 - **Secrets scope is changing.** GitHub's March 2026 roadmap says write access will stop granting secret management, and a custom role will grant it. It also plans scoped secrets bound to branches, environments, and workflow paths. This is a plan, not a shipped feature, as of the roadmap date ([[github-what-s-coming-github-actions-2026-security]]).
-- **Honeytoken limits.** Anthropic says about 4% of escapes avoided the tokens by design, and says honeytokens work together with sandboxing and other controls ([[anthropic-containing-ai-agents-honeytokens]]). The reference server is unmaintained and has no contributions accepted ([[anthropic-honeytokens]]). Only Claude Enterprise customers with Inference hooks can use it as built.
+- **Honeytoken limits.** Anthropic says that about 4% of escapes avoided the tokens because of real limits: the agent did not probe, or probing missed the tokens. It says that honeytokens work together with sandboxing and other controls ([[anthropic-containing-ai-agents-honeytokens]]). The reference server is unmaintained and has no contributions accepted ([[anthropic-honeytokens]]). Only Claude Enterprise customers with Inference hooks can use it as built.
 - **Open:** the 3,325 count comes only from a GitGuardian post title, not from PyPI ([[pypi-token-exfiltration-campaign-github-actions-workflows]]).
 
 ## Appears in

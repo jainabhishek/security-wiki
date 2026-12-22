@@ -2,7 +2,7 @@
 title: Repository access control
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 tags: [branch-protection, rulesets, code-review, least-privilege, immutable-releases]
 ---
 
@@ -16,7 +16,7 @@ Repository access control is the set of rules on your source host that limit pus
 
 Rulesets stack with classic branch protection. All matching rules apply, and the most restrictive version of each rule wins. Anyone with read access can see the active rulesets ([[github-rulesets]]).
 
-SLSA v1.2 puts the same idea into levels. Its Source Track runs from Source L1 (version control) to Source L4 (two trusted persons review changes to protected branches) ([[slsa-specification-v1-2]]). SLSA v1.2 was approved on 2025-11-24 ([[slsa-announcing-slsa-v1-2]]).
+SLSA v1.2 puts the same idea into levels. Its Source Track runs from Source L1 (version control) to Source L4 (two trusted persons agree to each change on a protected branch: the author plus one reviewer, or two reviewers) ([[slsa-specification-v1-2]]). SLSA v1.2 was approved on 2025-11-24 ([[slsa-announcing-slsa-v1-2]]).
 
 This page covers people, bots, and agents that hold write rights. It does not cover secret storage ([[secrets-management]]) or the workflow settings themselves ([[ci-cd-security]]).
 

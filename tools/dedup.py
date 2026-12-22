@@ -84,6 +84,12 @@ def load_ignore() -> set[frozenset[str]]:
     return pairs
 
 
+def norm_source(value: str) -> str:
+    """Drop the fragment, trailing slash, scheme, and "www." of a URL or path."""
+    v = value.split("#", 1)[0].rstrip("/")
+    return re.sub(r"^https?://(www\.)?", "", v, flags=re.I)
+
+
 def compare(a: dict, b: dict) -> list[str]:
     """Return the reasons that page `a` and page `b` may be duplicates.
 
@@ -93,7 +99,7 @@ def compare(a: dict, b: dict) -> list[str]:
     if a["slug"] == b["slug"]:
         reasons.append("same-slug")
     for key in ("url", "path"):
-        if a[key] and a[key] == b[key] and a[key] != "external":
+        if a[key] and a[key] != "external" and norm_source(a[key]) == norm_source(b[key]):
             reasons.append(f"same-source ({key}: {a[key]})")
     ta, tb = norm_title(a["title"]), norm_title(b["title"])
     if ta and ta == tb:

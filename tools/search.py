@@ -78,7 +78,9 @@ def best_line(doc: dict, query: str, width: int = 160) -> tuple[int, str]:
     number matches the file on disk.
     """
     q_terms = set(tokenize(query))
-    lines = doc["text"].splitlines()
+    # Split on "\n" only: splitlines() also breaks on U+2028 and similar
+    # characters, and then the numbers do not match the file on disk.
+    lines = doc["text"].split("\n")
     skip = len(doc["text"]) - len(doc["body"])  # characters of frontmatter
     start_line = doc["text"][:skip].count("\n")
     best_no, best_hits = start_line + 1, 0

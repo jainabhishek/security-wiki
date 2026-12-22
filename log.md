@@ -148,3 +148,20 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - Corrected the MCP server sample (73 completed scans, not 1,899 servers), one
   version number, and one evidence label.
 - The review ran on Opus. It gave no green light.
+
+## [2026-12-22] lint | Fixes from the fifth advisor review
+- npm: keep `ignore-scripts=true` until every machine runs npm v12.
+- SLSA Source L4 needs two trusted persons, and the author can be one of them.
+- MCP in CI: `disabledMcpjsonServers` blocks known names only, so the page now
+  names `--strict-mcp-config`.
+- The honeytoken wording now matches the capture on every page.
+- Moved more per-model rates out of concept pages. `codex` gained `models:`.
+- Tools: `dedup.py` compares normalized URLs, and `search.py` counts lines by
+  newline only.
+- Known and not fixed, because `raw/` is immutable. More unquoted runs match
+  the live page word for word:
+  `raw/openai-gpt-6-cyber-advancing-frontier-aligned-cybersecurity.md:7`
+  (18 words), `:13` (23), and `:55` (20);
+  `raw/openai-agent-approvals-security.md:50` (19) and `:64` (21); and
+  `raw/github-trivy-ecosystem-supply-chain-temporarily-compromised.md:17` (20).
+- The review ran on Opus. It gave no green light.
