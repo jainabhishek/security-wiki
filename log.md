@@ -82,3 +82,20 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - Corrected the publisher of S080: ASD wrote it, and NSA co-sealed it.
 - touched: memory-safety, secure-by-design, software-supply-chain-security,
   sbom, llm-application-security, ai-red-teaming, cisa, nist, overview, index
+
+## [2026-12-21] lint | Fixes from advisor round 1
+- Evidence label is now `advisory` for the PyPI, Trivy, and Gemini CLI incident
+  sources. The pages that cite them say who measured the figures.
+- Corrected against `raw/`: the MCPTox and InjecAgent comparison, the Kani CI
+  runtimes, the Rust standard library counts, and the order of events in the
+  Anthropic evaluation incidents. The Trivy rotation claim now says "may have".
+- Quotes: 50 quoted strings that no raw file holds are on the live page.
+  `quote-checks.tsv` records each one. Attributed quotes that the live page
+  does not hold became paraphrases. Example wording stays in quotation marks.
+- Moved per-model rates out of concept pages. Listed 10 more partial captures
+  in `overview`.
+- Tools: `lint.py` gained the `evidence` check, and `model-scope` now covers
+  superseded pages. `fetch_text.py` fails on a PDF with no text and reads the
+  declared charset. `search.py` no longer crashes on a page with no body.
+- Known and not fixed, because `raw/` is immutable: a 16-word quote at
+  `raw/owasp-securing-agentic-applications-v2.md:26`.

@@ -3,7 +3,7 @@ title: Microsoft
 type: entity
 subtype: org
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [vendor, sdl, agent-security, mcp, verification]
 ---
 
@@ -46,4 +46,4 @@ Microsoft pages in this wiki are mostly `vendor-claim`. They cover AI-era SDL ch
 
 - Prompt Shields and spotlighting: a 2025-04 post lists them as a first mitigation ([[microsoft-protecting-against-indirect-prompt-injection-attacks-mcp]]). A preprint finds a spotlighting-style marker did not stop execution ([[arxiv-attacker-moves-second-stronger-adaptive-attacks-bypass]], 2025-10-10).
 - The MCP security post is dated 2026-06-26 but links an MCP release-candidate post dated 2026-07-28. The date does not fit ([[microsoft-state-mcp-security-2026]]).
-- A CVE number in a Microsoft patch Tuesday link reads CVE-2026-142748 and is unchecked ([[microsoft-note-this-month-s-patch-tuesday]]).
+- OpenAI's post on coordinated response links a Microsoft security update as CVE-2026-142748. Nobody has checked that number against Microsoft's page ([[openai-scaling-coordinated-response-critical-vulnerabilities]]).

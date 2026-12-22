@@ -2,14 +2,14 @@
 title: "Update to Gemini CLI and run-gemini-cli Trust Model (GHSA-wpqr-6v78-jr5g)"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Google (published by GitHub user bdmorgan); finders Elad Meged (Novee Security) and Dan Lisichkin (Pillar Security)
 date: 2026-04-24
 source_url: https://github.com/google-github-actions/run-gemini-cli/security/advisories/GHSA-wpqr-6v78-jr5g
 source_path: raw/google-update-gemini-cli-run-gemini-cli-trust.md
 source_id: S110
 publisher: Google (run-gemini-cli GitHub advisory)
-evidence: vendor-claim
+evidence: advisory
 edition: "@google/gemini-cli 0.39.1 and 0.40.0-preview.3; run-gemini-cli 0.1.22"
 models: []
 as_of:
@@ -26,7 +26,7 @@ tags: [gemini-cli, github-actions, folder-trust, yolo, headless, advisory]
 
 Google reports that Gemini CLI in headless mode, as in GitHub Actions, trusted the workspace folder without asking. If a workflow ran the CLI on a pull request from an outsider, a `.gemini/` directory with malicious environment variables could run code. Separately, `--yolo` mode ignored the fine-grained tool allowlist, so a prompt-injected issue or PR could reach `run_shell_command`.
 
-The fix makes headless mode require explicit trust and makes the policy engine apply tool allowlists under `--yolo`. The fix breaks some workflows, and Google says some may fail silently. This is the vendor's own advisory, so the label is `vendor-claim`.
+The fix makes headless mode require explicit trust and makes the policy engine apply tool allowlists under `--yolo`. The fix breaks some workflows, and Google says some may fail silently. This is the maintainer's own advisory, so the label is `advisory`.
 
 ## Key points
 

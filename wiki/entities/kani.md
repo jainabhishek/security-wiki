@@ -3,7 +3,7 @@ title: Kani
 type: entity
 subtype: product
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [formal-verification, rust, model-checking, kani, aws]
 ---
 
@@ -37,5 +37,5 @@ You write proof harnesses that look like property-based tests (`#[kani::proof]`)
 
 ## Contradictions / open questions
 
-- AWS's launch post counts 57 soundness issues and 20 CVEs in the Rust standard library. The later paper counts 74 soundness bugs and 18 CVEs. The periods differ ([[aws-verify-safety-rust-standard-library]], [[arxiv-lessons-learned-so-far-community-effort-verify]]).
+- AWS's launch post counts 57 soundness issues and 20 CVEs in the Rust standard library. The later paper counts over 74 soundness bugs and 18 CVEs. The periods differ ([[aws-verify-safety-rust-standard-library]], [[arxiv-verifying-rust-standard-library]]).
 - A passing Kani run covers only the harness, bounds, and models. The study of 2,005 artifacts shows this gap in practice ([[arxiv-small-harnesses-default-checks-limited-coverage-bounded]]).

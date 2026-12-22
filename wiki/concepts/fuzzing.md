@@ -2,7 +2,7 @@
 title: Fuzzing
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [fuzzing, testing, oss-fuzz, sanitizers, differential-testing]
 ---
 
@@ -44,7 +44,7 @@ A fuzzer needs a harness (the function it calls) and usually a sanitizer build, 
 9. **Validate every AI patch with more than the original crash.** Fuzz the patched build with the original harness for at least 10 minutes and run the existing tests. In Meta's study, about 60% of patches passed build plus crash-fixed, and only 5 to 11% passed the full check ([[engineering-introducing-autopatchbench-benchmark-ai-powered-security-f]]). Keep the crash reproducer as a regression test ([[google-ai-patches]]).
 10. **Build the pipeline around the fuzzers.** The AIxCC paper finds that reproducible builds, sanitizers, crash deduplication, and resource limits decided results at least as much as model choice ([[arxiv-sok-darpa-s-ai-cyber-challenge-competition]]).
 11. **Plan triage capacity before you scale up.** Anthropic reports 29,000 candidate vulnerabilities in six months, with only about 6,000 triaged by hand ([[anthropic-opt-vulnerability-finding-service-open-source-software]]). Ask each report for a reproducer ([[microsoft-3-lessons-frontier-ai-vulnerability-research]]).
-12. **For a small, critical C library, try a fuzz harness as a proof target.** Anthropic turned fuzz tests into specifications of the form "this test never crashes for any input under 64 MB". See [[formal-verification]] before you use the word "verified" ([[anthropic-llms-making-formal-software-verification-feasible-much]]).
+12. **For a small, critical C library, try a fuzz harness as a proof target.** Anthropic turned fuzz tests into specifications that say the test never crashes for any input under 64 MB. See [[formal-verification]] before you use the word "verified" ([[anthropic-llms-making-formal-software-verification-feasible-much]]).
 13. **If you maintain open-source C or C++ code, enroll in OSS-Fuzz.** Projects in OSS-Fuzz need no change to receive AI patches, and can opt out. Review each patch yourself ([[google-finding-fixing-reducing-maintainer-burden-automated-patches]]).
 
 ## Evidence

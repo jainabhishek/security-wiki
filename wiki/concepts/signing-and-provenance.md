@@ -2,7 +2,7 @@
 title: Signing and provenance
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [slsa, sigstore, provenance, attestations, signing]
 ---
 
@@ -28,7 +28,7 @@ Sigstore provides the signing and the public transparency log that GitHub, npm, 
 Signing and provenance answer two questions after a compromise: did this artifact come from the build I expect, and did someone change it later?
 
 - **The Trivy incident showed both sides.** Aqua reports that mutable tags let one force-push change what every workflow ran. Releases under GitHub immutable releases (v0.69.3, `trivy-action` 0.35.0) were not affected. The advisory shows how to check older signed releases with `cosign verify-blob`, using the Sigstore bundle and the expected workflow identity and OIDC issuer ([[github-trivy-ecosystem-supply-chain-temporarily-compromised]]).
-- **Attackers use gaps between source and artifact.** GitHub lists "blind spots between source and published artifacts" as a trait of the Shai-Hulud campaign. GitHub tells maintainers to compare published artifacts with source, or to require build attestations ([[github-strengthening-supply-chain-security-preparing-next-malware]]).
+- **Attackers use gaps between source and artifact.** GitHub lists the gap between source and published artifacts as a trait of the Shai-Hulud campaign. GitHub tells maintainers to compare published artifacts with source, or to require build attestations ([[github-strengthening-supply-chain-security-preparing-next-malware]]).
 - **Trusted publishing is not provenance.** PyPI says Trusted Publishing does not prove that code is safe. It does not cover changes before or after the build. Attestations address those ([[pypi-trusted-publishers-security-model-considerations]]).
 - **SLSA maps threats to controls.** SLSA gives examples: SolarWinds is answered by higher Build levels. Codecov is answered by provenance that shows the artifact was not built from the claimed source. A change that skips review is answered by Source L4 two-party review ([[slsa-specification-v1-2]]).
 - **Official lists cite it.** OWASP's CI/CD risk CICD-SEC-9, improper artifact integrity validation, tells teams to verify commit signatures, use in-toto, SLSA, and Sigstore, and verify hashes of third-party resources ([[owasp-top-10-ci-cd-security-risks]]). OWASP Top 10:2025 A08 asks for signatures on software and data ([[owasp-top-10-2025]]).
@@ -55,7 +55,7 @@ Signing and provenance answer two questions after a compromise: did this artifac
 - `standard`: SLSA v1.2 and NIST SP 800-204D state the levels and the requirements ([[slsa-specification-v1-2]], [[nist-sp-800-204d-strategies-integration-software-supply]]). SLSA's backward compatibility with v1.1 is the SLSA community's own statement ([[slsa-announcing-slsa-v1-2]]).
 - `docs`: GitHub, npm, and PyPI pages say how their attestation and provenance features behave ([[github-artifact-attestations]], [[github-immutable-releases]], [[npm-trusted-publishing-npm-packages]]). GitHub's page describes SLSA v1.0 ([[github-artifact-attestations]]).
 - `vendor-claim`: Google claims OSS Rebuild gives Build L3 provenance for thousands of packages, with no coverage numbers ([[google-introducing-oss-rebuild-open-source-rebuilt-last]]).
-- `vendor-measured`: the Trivy signing timeline comes from Aqua's audit logs ([[github-trivy-ecosystem-supply-chain-temporarily-compromised]]).
+- `advisory`: the Trivy signing timeline comes from Aqua's audit logs ([[github-trivy-ecosystem-supply-chain-temporarily-compromised]]).
 - No source here measures how many attacks provenance has stopped. In the Trivy case the protection came from immutable releases and SHA pins, with signatures as a way to check older releases ([[github-trivy-ecosystem-supply-chain-temporarily-compromised]]).
 
 ## Tools and standards

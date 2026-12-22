@@ -2,7 +2,7 @@
 title: "Agents Rule of Two: A Practical Approach to AI Agent Security"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Meta AI (no author named)
 date: 2025-10-31
 source_url: https://ai.meta.com/blog/practical-ai-agent-security/
@@ -54,7 +54,7 @@ Meta proposes the Agents Rule of Two as a stopgap while prompt injection stays u
 
 ## Notable claims & data
 
-- The post calls prompt injection a "fundamental, unsolved weakness in all LLMs" (Meta's wording).
+- The post calls prompt injection a basic weakness in all LLMs that nobody has solved.
 - The OWASP LLM Top 10 2026 adopts the rule as a floor for agent capability budgets.
 - No measurements. The claim that each pair stops the Email-Bot attack is an argument, not a test result.
 

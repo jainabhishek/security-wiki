@@ -2,7 +2,7 @@
 title: Dependency management
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [dependencies, lockfiles, cooldown, sca, updates]
 ---
 
@@ -59,7 +59,8 @@ Both old and new code can hurt you. A new release can be malicious. An old relea
 - `docs`: Dependabot and npm documentation says how cooldown and lockfile features behave ([[github-dependabot-version-updates]], [[github-workflow-dependency-lockfiles]]).
 - `peer-reviewed`: the USENIX Security 2025 study measured early-2024 models only. Its authors say newer models may differ ([[usenix-have-package-you-comprehensive-analysis-package-hallucinations]]).
 - `preprint`: the 2026 replication is one researcher's work, and version 4 replaced the numbers of versions 1 to 3. Cite version 4 only ([[arxiv-range-shrinks-threat-remains-re-evaluating-llm]]).
-- `vendor-claim`: PyPI's install and exposure numbers, and Microsoft's 83%, have no outside check ([[pypi-incident-report-litellm-telnyx-supply-chain-attacks]], [[microsoft-securing-future-july-2026-progress-report-microsoft]]).
+- `advisory`: PyPI's install and exposure numbers come from its own incident report, and nobody outside PyPI can check them ([[pypi-incident-report-litellm-telnyx-supply-chain-attacks]]).
+- `vendor-claim`: Microsoft's 83% has no outside check ([[microsoft-securing-future-july-2026-progress-report-microsoft]]).
 - No source measures how many malicious releases a cooldown stops. The OpenSSF guide asserts "the vast majority" without data ([[openssf-concise-guide-developing-more-secure-software]]).
 
 ## Tools and standards

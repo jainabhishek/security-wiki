@@ -1,8 +1,9 @@
 # Source list for the security wiki
 
-Status: **draft for review**, built 2026-12-16. The wiki has no pages yet.
-Approve, cut, or add sources here first. Then the ingest step captures each
-approved source into `raw/` and writes the wiki pages.
+Status: **approved** on 2026-12-16. The wiki is built from this list. The
+capture step wrote each source it could read into `raw/`. "Known gaps in the
+source set" in `wiki/overview.md` names the sources that are missing or
+captured only in part.
 
 ## What the wiki covers
 
@@ -71,7 +72,7 @@ Sections (each source appears once, under its main topic):
 `optional` = background or a near-duplicate. **IDs** (S001 and up) let you
 say "cut S045" or "promote S120 to core".
 
-## Things to know before you review
+## Notes from the review of this list
 
 **Renamed or replaced.** The list uses the current name or edition:
 
@@ -92,7 +93,7 @@ draft. SSDF v1.1 (2022) is still the final text, and both are listed.
 
 **Claims that nobody outside the vendor can check yet:**
 
-- Axiom's OpenSSL proof (dated today): the main 11-million-line proof is not
+- Axiom's OpenSSL proof (dated 2026-12-16): the main 11-million-line proof is not
   public, and the OpenSSL bugs are under private disclosure.
 - Harmonic Aristotle and genproof: vendor numbers only, with no independent
   evaluation and no paper for genproof's bug claims.

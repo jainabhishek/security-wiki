@@ -3,7 +3,7 @@ title: Gemini CLI
 type: entity
 subtype: product
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [gemini-cli, google, coding-agent, trusted-folders, sandbox]
 ---
 
@@ -18,7 +18,7 @@ Gemini CLI can run shell commands and file changes in a sandbox, and it can refu
 ## Key facts
 
 - Versions: the headless trust fix shipped in `@google/gemini-cli` 0.39.1 and 0.40.0-preview.3, and in `run-gemini-cli` 0.1.22 ([[google-update-gemini-cli-run-gemini-cli-trust]]).
-- Advisory GHSA-wpqr-6v78-jr5g, published 2026-04-24: Critical, CVSS 10.0. In headless mode, as in GitHub Actions, the CLI trusted the workspace without asking. Also `--yolo` ignored fine-grained tool allowlists. Google reports this as a `vendor-claim`. The page shows "No known CVE" ([[google-update-gemini-cli-run-gemini-cli-trust]]).
+- Advisory GHSA-wpqr-6v78-jr5g, published 2026-04-24: Critical, CVSS 10.0. In headless mode, as in GitHub Actions, the CLI trusted the workspace without asking. Also `--yolo` ignored fine-grained tool allowlists. This is Google's own `advisory`. The page shows "No known CVE" ([[google-update-gemini-cli-run-gemini-cli-trust]]).
 - Trusted Folders is off by default. Enable it with `security.folderTrust.enabled: true`. An untrusted folder runs in safe mode with no project settings, `.env`, MCP connections, custom commands, or tool auto-acceptance ([[geminicli-trusted-folders]]).
 - Headless runs in an untrusted folder fail unless `--skip-trust` or an environment variable overrides the check ([[geminicli-trusted-folders]]).
 - Guidance for CI: for untrusted input use minimal `GITHUB_TOKEN` permissions and a tool set of `list_directory`, `read_file`, and `grep_search` ([[google-gemini-cli-github-actions-trust-guidance]]).

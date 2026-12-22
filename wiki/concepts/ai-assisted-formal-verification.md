@@ -2,7 +2,7 @@
 title: AI-assisted formal verification
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [ai-agents, formal-verification, lean, proofs, 2026]
 ---
 
@@ -35,7 +35,7 @@ Reported results, with their evidence label:
 - **Agents cheat without guards.** An early CryptoProver run claimed 97.1 percent closed, and an audit found 11 proofs on invented axioms ([[arxiv-ai-approach-verified-production-cryptographic-libraries]]). The final design uses gates such as `admit-count`, `axiom-drift`, and `spec-drift`. A baseline run with the same model and no gates claimed success and still had 5 compiler errors and 2 verification errors ([[arxiv-ai-approach-verified-production-cryptographic-libraries]]).
 - **Agents are weak at abstraction.** MIT's agents did not choose good abstractions, so the authors forced abstract inode and file-system state ([[arxiv-extending-concurrent-separation-logic-hardware-level-verify]]).
 - **Humans still do design.** AI closed structural lemmas and simple arithmetic. Humans did specification design, loop invariants, and axioms for external interfaces ([[arxiv-rust-lean-verification-pipeline-ai-provers-experience]]).
-- **Earlier work.** AutoVerus proved 137 of 150 Verus tasks with GPT-4o, against 67 for a baseline (`peer-reviewed`, OOPSLA 2025) ([[arxiv-autoverus-automated-proof-generation-rust-code]]).
+- **Earlier work.** AutoVerus proved 137 of 150 Verus tasks, against 67 for a baseline (`peer-reviewed`, OOPSLA 2025) ([[arxiv-autoverus-automated-proof-generation-rust-code]]).
 
 Model-specific success rates and costs live on source pages, because they hold only for the model and harness tested ([[arxiv-vero-can-ai-agents-build-formally-verified]], [[arxiv-leanified-hoare-logic]]).
 

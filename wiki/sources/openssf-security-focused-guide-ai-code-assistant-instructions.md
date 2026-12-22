@@ -2,7 +2,7 @@
 title: Security-Focused Guide for AI Code Assistant Instructions
 type: source
 created: 2026-12-16
-updated: 2026-12-18
+updated: 2026-12-21
 author: OpenSSF Best Practices Working Group and AI/ML Working Group
 date: 2025-08-01
 source_url: https://best.openssf.org/Security-Focused-Guide-for-AI-Code-Assistant-Instructions
@@ -24,7 +24,7 @@ tags: [openssf, ai-code-assistants, instruction-files, secure-coding, claude-md,
 
 ## Summary
 
-The guide tells teams to put security rules into the instruction files that AI code assistants read (`CLAUDE.md`, Copilot instructions, Cursor rules, Cline rules, Kiro steering). It lists six main points: the developer stays responsible, normal engineering controls still apply, assume AI code has bugs, give clear security instructions, ask the AI to review its own work (Recursive Criticism and Improvement), and state concerns in detail. It then offers a long sample block that covers input handling, secrets, errors, dependencies, SBOMs, containers, CI/CD, and language-specific rules. The authors say the advice is based on expert opinion and the literature, and they ask for experiments and feedback. The guide reports no test of its own sample instructions. It also advises against the persona prompt "act as a security expert".
+The guide tells teams to put security rules into the instruction files that AI code assistants read (`CLAUDE.md`, Copilot instructions, Cursor rules, Cline rules, Kiro steering). It lists six main points: the developer stays responsible, normal engineering controls still apply, assume AI code has bugs, give clear security instructions, ask the AI to review its own work (Recursive Criticism and Improvement), and state concerns in detail. It then offers a long sample block that covers input handling, secrets, errors, dependencies, SBOMs, containers, CI/CD, and language-specific rules. The authors say the advice is based on expert opinion and the literature, and they ask for experiments and feedback. The guide reports no test of its own sample instructions. It also advises against a persona prompt that tells the AI to act as a security expert.
 
 ## Key points
 

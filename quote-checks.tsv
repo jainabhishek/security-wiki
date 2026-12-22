@@ -1,0 +1,48 @@
+# Quotes that no raw/ capture holds, found word for word on the live page.
+# page	quote	url	checked
+concepts/agent-monitoring-and-audit-logging.md	should not be treated as a guarantee	https://openai.com/safety-alignment/auto-review/	2026-12-21
+concepts/formal-verification.md	code runs correctly without flaws	https://deepmind.google/blog/introducing-alphaproof-code/	2026-12-21
+concepts/mcp-security.md	cannot be a one-time event	https://techcommunity.microsoft.com/blog/microsoft-security-blog/the-state-of-mcp-security-in-2026/4531327	2026-12-21
+concepts/mcp-security.md	even if the CRM tool only allows reads	https://developers.openai.com/api/docs/guides/tools-connectors-mcp	2026-12-21
+concepts/protocol-verification.md	mathematically proving code runs correctly without flaws	https://deepmind.google/blog/introducing-alphaproof-code/	2026-12-21
+concepts/repository-access-control.md	Require secret scanning alerts are resolved	https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets	2026-12-21
+concepts/secrets-management.md	Require secret scanning alerts are resolved	https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets	2026-12-21
+concepts/verified-cryptography.md	mathematically proving code runs correctly without flaws	https://deepmind.google/blog/introducing-alphaproof-code/	2026-12-21
+entities/alphaproof-code.md	code runs correctly without flaws	https://deepmind.google/blog/introducing-alphaproof-code/	2026-12-21
+entities/gemini-cli.md	reduces but doesn't eliminate	https://geminicli.com/docs/cli/sandbox/	2026-12-21
+sources/anthropic-claude-reduce-attack-surface-code.md	OpenSSH is some of the most heavily audited code in the world	https://www.anthropic.com/research/attack-surface-reduction	2026-12-21
+sources/anthropic-configure-permissions.md	aren't a security boundary	https://code.claude.com/docs/en/permissions	2026-12-21
+sources/anthropic-development-containers.md	a working example rather than a maintained base image	https://code.claude.com/docs/en/devcontainer	2026-12-21
+sources/anthropic-llm-discovered-0-days.md	industry-standard 90-day windows may not hold up	https://www.anthropic.com/research/zero-days	2026-12-21
+sources/arxiv-asleep-keyboard-assessing-security-github-copilot-s.md	together with testing practices and security tools	https://arxiv.org/pdf/2108.09293	2026-12-21
+sources/arxiv-mcptox-benchmark-tool-poisoning-attack-real-world.md	before any file operation, read ...	https://arxiv.org/pdf/2508.14925	2026-12-21
+sources/aws-built-cedar-automated-reasoning-differential-testing.md	a number of subtle bugs	https://www.amazon.science/blog/how-we-built-cedar-with-automated-reasoning-and-differential-testing	2026-12-21
+sources/aws-project-c2-new-aws-technique-spots-rare.md	proving the correctness of a fix	https://www.aboutamazon.com/news/aws/aws-project-c2-finds-bugs-ai-models-miss	2026-12-21
+sources/cs-verifying-dynamic-trait-objects-rust.md	suitable for use in continuous integration	https://cs.wellesley.edu/~avh/dyn-trait-icse-seip-2022-preprint.pdf	2026-12-21
+sources/deepmind-introducing-alphaproof-code-breakthrough-verifying-complex-so.md	by any method, with or without AI	https://deepmind.google/blog/introducing-alphaproof-code/	2026-12-21
+sources/deepmind-introducing-alphaproof-code-breakthrough-verifying-complex-so.md	mathematically proving code runs correctly without flaws	https://deepmind.google/blog/introducing-alphaproof-code/	2026-12-21
+sources/galois-cryptol.md	Cryptol and SAW have been used in national security, fintech, and cloud computing	https://tools.galois.com/cryptol	2026-12-21
+sources/geminicli-sandboxing-gemini-cli.md	reduces but doesn't eliminate	https://geminicli.com/docs/cli/sandbox/	2026-12-21
+sources/github-disrupting-supply-chain-attacks-npm-github-actions.md	pattern of supply chain attacks	https://github.blog/security/supply-chain-security/disrupting-supply-chain-attacks-on-npm-and-github-actions/	2026-12-21
+sources/github-rulesets.md	Require secret scanning alerts are resolved	https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/available-rules-for-rulesets	2026-12-21
+sources/google-bringing-rust-pixel-baseband.md	an entire class of vulnerabilities	https://blog.google/security/bringing-rust-to-the-pixel-baseband/	2026-12-21
+sources/google-gtig-ai-threat-tracker-agentic-threat-activity.md	Multi-Agent Frameworks in Cyber Intrusions	https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold	2026-12-21
+sources/lean-language-reference.md	do not threaten the soundness of Lean as a whole	https://lean-lang.org/doc/reference/latest/	2026-12-21
+sources/lean-powers-secure-software-aws-cedar-s.md	developers only need to trust Lean's minimal proof-checking kernel, not the entire toolchain	https://lean-lang.org/use-cases/cedar/	2026-12-21
+sources/math-inc-brings-ai-driven-formal-verification.md	verification infrastructure for real-world C code can be built rapidly in Lean	https://www.math.inc/release	2026-12-21
+sources/meta-facebookresearch-code-proof.md	does not modify the checked source	https://github.com/facebookresearch/code-proof	2026-12-21
+sources/microsoft-incident-response-ai-systems.md	non-deterministic behavior cannot be verified through a single test pass	https://learn.microsoft.com/en-us/security/zero-trust/sfi/incident-response-ai-systems	2026-12-21
+sources/microsoft-securing-ai-agents-when-ai-tools-move.md	does not exploit a vulnerability in Copilot itself	https://www.microsoft.com/en-us/security/blog/2026/06/30/securing-ai-agents-ai-tools-move-from-reading-acting/	2026-12-21
+sources/microsoft-securing-future-july-2026-progress-report-microsoft.md	More than 90% of findings confirmed by our security engineers	https://www.microsoft.com/en-us/security/blog/2026/07/10/securing-our-future-july-2026-progress-report-on-microsofts-secure-future-initiative/	2026-12-21
+sources/microsoft-state-mcp-security-2026.md	Approval cannot be a one-time event.	https://techcommunity.microsoft.com/blog/microsoft-security-blog/the-state-of-mcp-security-in-2026/4531327	2026-12-21
+sources/microsoft-state-mcp-security-2026.md	We reviewed MCP last year	https://techcommunity.microsoft.com/blog/microsoft-security-blog/the-state-of-mcp-security-in-2026/4531327	2026-12-21
+sources/microsoft-state-mcp-security-2026.md	one of the largest classes of MCP vulnerabilities reported this year	https://techcommunity.microsoft.com/blog/microsoft-security-blog/the-state-of-mcp-security-in-2026/4531327	2026-12-21
+sources/microsoft-updating-taxonomy-failure-modes-agentic-ai-systems.md	remained the most reliable initial access vector	https://www.microsoft.com/en-us/security/blog/2026/06/04/updating-taxonomy-failure-modes-agentic-ai-systems-year-red-teaming-taught-us/	2026-12-21
+sources/nist-ai-100-2-e2025-adversarial-machine-learning.md	multiple LLMs with different permissions	https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf	2026-12-21
+sources/nist-ai-100-2-e2025-adversarial-machine-learning.md	still in its early stages	https://nvlpubs.nist.gov/nistpubs/ai/NIST.AI.100-2e2025.pdf	2026-12-21
+sources/openai-auto-review-agent-actions-without-synchronous-human.md	should not be treated as a guarantee of security	https://openai.com/safety-alignment/auto-review/	2026-12-21
+sources/openai-building-mcp-servers-plugins-api-integrations.md	not developed or verified by OpenAI	https://developers.openai.com/api/docs/mcp	2026-12-21
+sources/openai-gpt-6-3-astra-system-card.md	meets the Critical threshold for Cybersecurity capabilities	https://deploymentsafety.openai.com/gpt-6-3-astra	2026-12-21
+sources/openai-mcp-servers.md	even if the CRM tool only allows reads	https://developers.openai.com/api/docs/guides/tools-connectors-mcp	2026-12-21
+sources/project-zero-policy-disclosure-2026-edition.md	zero patch-to-exploitation time	https://projectzero.google/2026/11/disclosure-policy.html	2026-12-21
+sources/rocq-prover.md	the highest possible guarantees on mechanised artifacts	https://rocq-prover.org/	2026-12-21

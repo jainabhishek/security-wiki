@@ -2,7 +2,7 @@
 title: Coding agent security
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [ai-agents, coding-agents, defense-in-depth, least-privilege]
 ---
 
@@ -76,7 +76,7 @@ OWASP ranks the risks in its agentic list: goal hijack, tool misuse, identity an
 - **Is the sandbox a security boundary?** Anthropic's docs say the Bash sandbox "isn't a security boundary" because a malicious repository can steer Claude to rerun a command outside it ([[anthropic-bash-sandboxing-overview]], read 2026-12-16). Anthropic's earlier engineering post says that even a successful prompt injection stays isolated, a vendor claim ([[anthropic-eng-claude-code-sandboxing]]). Both come from one vendor. The newer page states the limit plainly.
 - **Prompt injection rates are not comparable.** One source gives a 0.1% single-attempt rate in a Gray Swan test ([[anthropic-contain-claude-across-products]]). Another gives 0 of 720 for auto mode in a Trajectory Labs test, against 5.83% to 19.03% for a competing product ([[anthropic-auto-mode-default]], 2026-08-07). OpenAI reports yet another benchmark for its own models ([[openai-gpt-6-3-astra-system-card]]). Benchmarks, attackers, and models differ. Treat each number as scoped to its test.
 - **Lab attacks against field reports.** Google finds that injections seen on the web are mostly low in sophistication, and exfiltration cases are rare ([[google-ai-threats-wild-current-state-prompt-injections]]). Lab papers show sophisticated attacks. This is a field-versus-lab gap, not a conflict.
-- **Product ratings.** One preprint rates Claude Code "Low" risk and Cursor "Critical", by black-box judgment of 2025 products ([[arxiv-prompt-injection-attacks-agentic-coding-assistants-systematic]]). Another measures a 31% to 59% attack rate against Claude Code for one attack type, a poisoned package name in a rule file ([[arxiv-package-hallucination-attacks-coding-agents-through-prompt]]). "Low" does not mean "safe".
+- **Product ratings.** One preprint rates Claude Code "Low" risk and Cursor "Critical", by black-box judgment of 2025 products ([[arxiv-prompt-injection-attacks-agentic-coding-assistants-systematic]]). Another reports that attacks on Claude Code still succeed for one attack type, a poisoned package name in a rule file ([[arxiv-package-hallucination-attacks-coding-agents-through-prompt]]). "Low" does not mean "safe".
 - **Gaps.** The CISA agentic guidance full text and the NIST request-for-information report were not read, so this page cannot cite their controls ([[cisa-careful-adoption-agentic-ai-services]], [[nist-caisi-issues-request-information-securing-ai-agent]]).
 
 ## Appears in

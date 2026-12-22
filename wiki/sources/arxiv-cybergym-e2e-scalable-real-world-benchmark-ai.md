@@ -2,7 +2,7 @@
 title: "CyberGym-E2E: Scalable Real-World Benchmark for AI Agents' End-to-End Cybersecurity Capabilities"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Tianneng Shi, Robin Rheem, and 14 co-authors (UC Berkeley and partners); senior author Dawn Song
 date: 2026-06-03
 source_url: https://arxiv.org/abs/2606.04460
@@ -68,4 +68,4 @@ CyberGym-E2E builds tasks from OSS-Fuzz data with an automated pipeline and expe
 - Related benchmark with a stricter patch check: [[arxiv-patchbench-evaluating-ai-agents-vulnerability-patching]].
 - Predecessor benchmark: [[arxiv-cybergym-evaluating-ai-agents-real-world-cybersecurity]].
 - Compare the cyber ratings in [[openai-gpt-6-cyber-system-card]].
-- Consistent with the "discovery is the hard part" finding in [[anthropic-finding-logic-bugs-without-general-purpose-bug]].
+- Consistent with the finding that discovery is the hard part in [[anthropic-finding-logic-bugs-without-general-purpose-bug]].

@@ -2,7 +2,7 @@
 title: "Project Glasswing: An initial update"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Anthropic
 date: 2026-05-22
 source_url: https://www.anthropic.com/news/glasswing-initial-update
@@ -63,7 +63,7 @@ Anthropic and about 50 partners used Claude Mythos Preview for one month. They r
 
 ## Connections
 
-- Followed by [[anthropic-expanding-project-glasswing]] and [[anthropic-introducing-anthropic-cyber-mission]], which says Glasswing "haven't yet achieved a sufficient reduction in cyber risk".
+- Followed by [[anthropic-expanding-project-glasswing]] and [[anthropic-introducing-anthropic-cyber-mission]], which says that Glasswing has not yet reduced cyber risk enough.
 - The open-source funnel feeds [[anthropic-oss-scanner]].
 - Compare OpenAI's review-first model in [[openai-patch-planet-daybreak-initiative-support-open-source]].
 - Agrees with the patch-lag theme in [[anthropic-finding-fixing-18-year-old-vulnerability-server]] and [[enisa-s-view-cybersecurity-frontier-ai-era]].

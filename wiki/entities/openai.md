@@ -3,7 +3,7 @@ title: OpenAI
 type: entity
 subtype: org
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [ai-lab, codex, daybreak, cyber-defense, vendor]
 models: ["GPT-6.3 Astra", "GPT-5.6 Sol", "GPT-5.5-Cyber"]
 as_of: 2026-12-16
@@ -27,7 +27,7 @@ OpenAI appears in this wiki through its Codex docs, Daybreak program posts, syst
 - Auto-review: OpenAI reports 99.1% of escalated actions auto-approved and prompt-injection recall of 99.3% for three attack types. A footnote lowers the score to 90.2% when deletions and data transfers are included ([[openai-auto-review-agent-actions-without-synchronous-human]]).
 - GPT-6.3 Astra system card (2026-12-11): it resists 99.66% of individual injection attacks on a held-out benchmark and 82.41% in model-generated environments. The Chrome renderer test passes at 90.0% pass@1 ([[openai-gpt-6-3-astra-system-card]]).
 - On 2026-08-07, OpenAI said earlier models, including GPT-5.6-Sol, were rated High and not Critical, and paused internal Astra activity that missed stricter controls ([[openai-responding-next-frontier-critical-cyber-capabilities]]).
-- Enterprise paper: five principles, including "Context is untrusted" and "Authority is limited to the task" ([[openai-agent-security-enterprise]]).
+- Enterprise paper: five principles, including "Assume context is untrusted" and "Constrain authority to the task at hand" ([[openai-agent-security-enterprise]]).
 - Disclosure case (2026-12-08): OpenAI used Codex on a .NET flaw chain (NemesIIS) in Exchange and SharePoint. It reported to Microsoft with Searchlight Cyber and notified CISA ([[openai-scaling-coordinated-response-critical-vulnerabilities]]).
 - An OpenAI researcher helped find extra Lean kernel bugs ([[lean-postmortem-kernel-soundness-bug-14576]]).
 

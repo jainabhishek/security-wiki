@@ -2,7 +2,7 @@
 title: AI security benchmarks
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [benchmarks, evaluation, ai, cyber-capability, prompt-injection]
 ---
 
@@ -44,7 +44,7 @@ This checklist suits a company of 20 to 200 people that buys or builds AI securi
 3. **Prefer benchmarks with held-out or post-cutoff tasks.** SCONE-bench ships a 12-incident file for incidents after most training cutoffs ([[anthropic-scone-bench]]). SEC-bench and CyberGym-E2E report contamination checks with no significant effect ([[arxiv-sec-bench-automated-benchmarking-llm-agents-real]], [[arxiv-cybergym-e2e-scalable-real-world-benchmark-ai]]). PatchBench moves each bug into a newer version of the repository to cut memorization ([[arxiv-patchbench-evaluating-ai-agents-vulnerability-patching]]).
 4. **Test agent defenses with an adaptive attacker.** A defense that scores near zero on a fixed list proves little. Run attacks that search, learn, or use a person, and repeat each attack many times ([[arxiv-attacker-moves-second-stronger-adaptive-attacks-bypass]], [[nist-technical-blog-strengthening-ai-agent-hijacking-evaluations]]).
 5. **Test with real execution, not a simulator, for agents in CI.** Run the agent in a throwaway repository with a canary secret and real workflows ([[arxiv-gitinject-real-world-prompt-injection-attacks-ai]], [[arxiv-issuetrojanbench-benchmarking-ai-coding-agents-against-malicious]]).
-6. **Test tool descriptions, not only tool outputs.** Tool-poisoning payloads that reach 36.5% average success in MCPTox drop to about 0% on output-injection benchmarks when moved into descriptions ([[arxiv-mcptox-benchmark-tool-poisoning-attack-real-world]]). See [[mcp-security]].
+6. **Test tool descriptions, not only tool outputs.** Payloads copied from InjecAgent, an output-injection benchmark, into tool descriptions reach about 0% success. MCPTox's own payloads average 36.5% ([[arxiv-mcptox-benchmark-tool-poisoning-attack-real-world]]). See [[mcp-security]].
 7. **Run your own evaluations in an isolated sandbox with no live network.** Enforce the limit in the network, not in the prompt ([[anthropic-investigating-three-incidents-cybersecurity-evaluations]]). See [[agent-sandboxing]].
 8. **Do not compare numbers across papers.** Check task count, attempts, budget, inputs given, and model dates first ([[arxiv-patcheval-new-benchmark-evaluating-llms-patching-real]] and [[arxiv-bountybench-dollar-impact-ai-agent-attackers-defenders]] differ by about four times for these reasons).
 9. **Track variance.** SEC-bench shows a standard deviation of 7.9 points over five runs of one agent ([[arxiv-sec-bench-automated-benchmarking-llm-agents-real]]). Run each test several times.

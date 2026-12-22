@@ -2,7 +2,7 @@
 title: "Codex Cloud (Legacy): internet access"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: OpenAI
 date: undated
 source_url: https://developers.openai.com/codex/cloud/internet-access
@@ -52,7 +52,7 @@ In Codex Cloud (Legacy), the agent phase has no internet access by default. Setu
 ## Notable claims & data
 
 - The example run took 7 minutes 3 seconds (as printed in the page's screenshot text).
-- The page says the preset list "will be kept up to date" from feedback. The list printed on 2026-12-16 has 71 entries.
+- The page says that OpenAI will update the preset list from feedback. The list printed on 2026-12-16 has 71 entries.
 - The URL redirects to `learn.chatgpt.com/docs/cloud/internet-access`.
 
 ## Connections

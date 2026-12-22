@@ -2,7 +2,7 @@
 title: About rulesets (GitHub Docs)
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: GitHub
 date: living docs (read 2026-12-16)
 source_url: https://docs.github.com/en/repositories/configuring-branches-and-merges-in-your-repository/managing-rulesets/about-rulesets
@@ -29,7 +29,7 @@ The rules cover who can push, create, or delete refs; signed commits; required p
 - Limits: 75 rulesets per repository and 75 organization-wide rulesets. Required reviewers: up to 15 teams with 0 to 10 approvals each. File path and extension lists: 200 entries.
 - "Restrict deletions" and "Block force pushes" are on by default.
 - Pull request rule options: approvals count, dismiss stale approvals, require approval of the most recent reviewable push, code owner review, conversation resolution, allowed merge types.
-- GitHub notes that dismissing stale reviews is safer than "approval from someone other than the last pusher" if you worry about pull request hijacking.
+- GitHub notes that dismissing stale reviews is safer than the rule that requires approval from someone other than the last pusher, if you worry about pull request hijacking.
 - Unattributed Copilot pull requests need one extra approval by default (public preview). It has no effect when the ruleset requires zero approvals.
 - "Require secret scanning alerts are resolved" blocks merge for provider, custom, and generic patterns. It does not support AI-detected secrets. Public preview.
 - Required status checks can accept a status only from a named GitHub App.

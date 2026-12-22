@@ -2,7 +2,7 @@
 title: "Postmortem for Kernel Soundness Bug #14576"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Leonardo de Moura
 date: 2026-08-01
 source_url: https://leodemoura.github.io/blog/2026-8-1-postmortem-for-kernel-soundness-bug-14576/
@@ -58,7 +58,7 @@ De Moura describes the Lean kernel bug from the maintainer's side. A repository 
 
 ## Contradictions / open questions
 
-- Independent checking: the oss-security advisory ([[oss-security-lean-4-kernel-soundness-bug]]) says the forged proof also passed Nanoda and "independently rechecking Lean declarations was not sufficient". The postmortem says only a week-old Nanoda accepted it because of a separate bug, and independent checking still works with current versions of both.
+- Independent checking: the oss-security advisory ([[oss-security-lean-4-kernel-soundness-bug]]) says the forged proof also passed Nanoda and that an independent recheck of the Lean declarations was not enough. The postmortem says only a week-old Nanoda accepted it because of a separate bug, and independent checking still works with current versions of both.
 - Root cause: the advisory describes an unchecked `.proj` structure name plus an engineered expression-hash collision. The postmortem describes phantom parameters skipping type checking in nested inductive elimination. The pages do not say whether the two descriptions cover one defect or two aspects of it.
 - Release status: the advisory (2026-08-02) says no stable release held the fix; the postmortem (2026-08-01) says new patch releases are out.
 

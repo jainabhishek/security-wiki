@@ -2,7 +2,7 @@
 title: "AI threats in the wild: The current state of prompt injections on the web"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Thomas Brunner, Yu-Han Liu, Moni Pande
 date: 2026-04-23
 source_url: https://blog.google/security/prompt-injections-web/
@@ -56,7 +56,7 @@ Google's threat teams searched Common Crawl (2 to 3 billion pages per monthly sn
 
 - Google reports a relative 32% increase in malicious-category detections between November 2025 and February 2026. No absolute counts are given.
 - Common Crawl snapshots hold 2 to 3 billion pages each.
-- Google reports low sophistication, so the "attackers have not yet productionized the research" statement is Google's reading of its own scan.
+- Google reports low sophistication, so the statement that attackers have not yet put the research into large-scale use is Google's reading of its own scan.
 
 ## Connections
 

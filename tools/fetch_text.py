@@ -23,6 +23,7 @@ It never runs anything it downloads.
 from __future__ import annotations
 
 import argparse
+import codecs
 import hashlib
 import html
 import re
@@ -39,6 +40,7 @@ SKIP = {"script", "style", "nav", "footer", "svg", "noscript", "template"}
 BLOCK = {"p", "div", "section", "article", "main", "br", "tr", "table",
          "blockquote", "pre", "figure", "figcaption", "header", "dd", "dt"}
 HEAD = {"h1": "#", "h2": "##", "h3": "###", "h4": "####", "h5": "#####", "h6": "######"}
+PDF_MARKER_RE = re.compile(r"^(\[pages .*\]|=+ page \d+ =+)$", re.M)
 PDFTEXT = Path(__file__).resolve().parent / "pdftext.swift"
 
 
@@ -107,9 +109,28 @@ class TextParser(HTMLParser):
         return t.strip()
 
 
-def html_to_text(raw: bytes) -> tuple[str, str]:
+def decode(raw: bytes, ctype: str = "") -> str:
+    """Decode HTML with its declared charset, else UTF-8. Warn on bad bytes."""
+    m = (re.search(r"charset=[\"']?([\w.:-]+)", ctype, re.I)
+         or re.search(r"<meta[^>]+charset=[\"']?([\w.:-]+)",
+                      raw[:4096].decode("latin-1"), re.I))
+    charset = m.group(1) if m else "utf-8"
+    try:
+        codecs.lookup(charset)
+    except LookupError:
+        print(f"warning: unknown charset {charset!r}; used utf-8", file=sys.stderr)
+        charset = "utf-8"
+    text = raw.decode(charset, "replace")
+    bad = text.count("\ufffd")
+    if bad:
+        print(f"warning: {bad} character(s) did not decode as {charset}",
+              file=sys.stderr)
+    return text
+
+
+def html_to_text(raw: bytes, ctype: str = "") -> tuple[str, str]:
     p = TextParser()
-    p.feed(raw.decode("utf-8", "replace"))
+    p.feed(decode(raw, ctype))
     return html.unescape(p.title).strip(), p.text()
 
 
@@ -162,10 +183,16 @@ def main() -> int:
             return 1
         title, text = "", pdf_to_text(path)
     else:
-        title, text = html_to_text(body)
+        title, text = html_to_text(body, ctype)
     print(f"title: {title}\nchars: {len(text)}\n---")
     print(text[: a.max_chars] if a.max_chars else text)
-    return 0 if text.strip() else 1
+    # pdftext.swift prints page markers even when a PDF has no text, so the
+    # emptiness test must ignore them.
+    content = PDF_MARKER_RE.sub("", text) if is_pdf else text
+    if not content.strip():
+        print("error: no text found", file=sys.stderr)
+        return 1
+    return 0
 
 
 if __name__ == "__main__":

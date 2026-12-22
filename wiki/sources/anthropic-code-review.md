@@ -2,7 +2,7 @@
 title: Code Review (Claude Code docs)
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Anthropic
 date: living docs (read 2026-12-16)
 source_url: https://code.claude.com/docs/en/code-review
@@ -40,7 +40,7 @@ Teams tune a review with `CLAUDE.md` (project context) and `REVIEW.md` (review-o
 ## Practical takeaways
 
 - Protect the default branch before you rely on `REVIEW.md`. Without protection, a review ignores includes, severity changes, path exclusions, and Nit caps.
-- Keep `REVIEW.md` rules that matter for security in the root file. Examples from the docs: "database queries are scoped to the caller's tenant", "log lines do not include email addresses, user IDs, or request bodies", "new API routes have an integration test".
+- Keep `REVIEW.md` rules that matter for security in the root file. The docs give example rules on three subjects: tenant scope in database queries, personal data in log lines, and integration tests for new API routes.
 - Set a monthly spend limit at `claude.ai/admin-settings/usage` for the Claude Code Review service before you enable many repositories.
 - Run a pilot first. Enable two or three repositories at "Once after PR creation", then read "Avg $/run" at `claude.ai/analytics/code-review`.
 - Treat the review as one layer. Keep human review and required checks in branch rules. A review does not approve or block a merge unless a Claude Approvals policy file uses it.

@@ -2,7 +2,7 @@
 title: Rust verification
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [rust, formal-verification, verus, kani, aeneas]
 ---
 
@@ -37,7 +37,7 @@ Proofs also fail quietly. A study of 2,005 bounded-model-checking artifacts foun
 
 1. **Count your `unsafe` code and require a `// SAFETY:` comment on each block.** Name a reviewer who knows `unsafe` Rust. The standard library campaign found wrong `SAFETY` comments, missing `unsafe` annotations, and wrong panic documentation ([[arxiv-verifying-rust-standard-library]], [[arxiv-lessons-learned-so-far-community-effort-verify]], [[google-rust-android-move-fast-fix-things]]).
 2. **Run Miri in CI next to any proof tool.** Kani does not check aliasing rules or data races. Miri does, on concrete inputs ([[arxiv-verifying-rust-standard-library]]).
-3. **Add Kani harnesses for functions that contain `unsafe` code or parse untrusted input.** Start with `cargo kani`. Use `kani::any()` for inputs and `kani::assume()` for preconditions ([[arxiv-kani-model-checker-rust]], [[kani-rust-verifier]]). Expect 2 to 70 minutes of CI time ([[arxiv-kani-model-checker-rust]]).
+3. **Add Kani harnesses for functions that contain `unsafe` code or parse untrusted input.** Start with `cargo kani`. Use `kani::any()` for inputs and `kani::assume()` for preconditions ([[arxiv-kani-model-checker-rust]], [[kani-rust-verifier]]). Reported CI runtimes run from under 1 minute to about 69 minutes, most under 25 minutes ([[arxiv-kani-model-checker-rust]]).
 4. **Pin the Kani version in CI.** Kani ships monthly and follows Rust nightlies ([[kani-rust-verifier]]). The CBMC engine under Kani also changes defaults between versions: CBMC 6 turned on UB checks by default ([[cbmc-bounded-model-checking-software]]). A team that stays on CBMC 5.95.1 misses the new defaults ([[arxiv-small-harnesses-default-checks-limited-coverage-bounded]]).
 5. **Record the scope of every Kani result.** Write down the unwinding bounds, input types, stubs, and properties checked ([[arxiv-lessons-learned-so-far-community-effort-verify]], [[cs-verifying-dynamic-trait-objects-rust]]). Treat "out of resources" as "not proved" ([[kani-rust-verifier]]).
 6. **Test each harness for vacuity.** Check that the assertions can fail (mutation testing) and that the assumptions still allow some input ([[arxiv-small-harnesses-default-checks-limited-coverage-bounded]]).

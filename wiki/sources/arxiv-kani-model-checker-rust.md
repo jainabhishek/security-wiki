@@ -2,7 +2,7 @@
 title: "Kani: A Model Checker for Rust"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Rémi Delmas, Zyad Hassan, Qinheping Hu, Rahul Kumar, Felipe R. Monteiro, Thanh Nguyen, Adrián Palacios, Celina Val, Michael Tautschnig, Justus Adam, Daniel Schwartz-Narbonne, Carolyn Zech
 date: 2026-07-01
 source_url: https://arxiv.org/abs/2607.01504
@@ -38,7 +38,7 @@ The evaluation covers Firecracker, s2n-quic, Cedar, Hifitime, and the Rust stand
 ## Practical takeaways
 
 - Start with `cargo kani` on code that contains `unsafe` or must not panic. Default checks need no annotations.
-- Write harnesses as unit tests with `kani::any()` and `kani::assume()`. Add them to CI. Expect 2 to 70 minutes of CI time.
+- Write harnesses as unit tests with `kani::any()` and `kani::assume()`. Add them to CI. Reported CI runtimes run from under 1 minute to about 69 minutes, most under 25 minutes.
 - Use `#[cfg_attr(kani, kani::proof)]` with Bolero to run the same harness as a fuzz test and a proof.
 - Add function contracts to the central functions. Use `stub_verified` to stop re-checking loops in each caller.
 - Stub clocks and other outside inputs with nondeterministic values to check time-dependent code.

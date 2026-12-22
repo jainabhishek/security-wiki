@@ -2,7 +2,7 @@
 title: Prompt injection defenses
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [prompt-injection, defenses, agent-design, guardrails]
 ---
 
@@ -20,7 +20,7 @@ The sources group defenses into five kinds. This page orders them by how well th
 4. **Probabilistic layers.** Classifiers, spotlighting, critic agents, and prompt rules lower the odds of an attack ([[microsoft-defend-against-indirect-prompt-injection-attacks]], [[meta-llama-prompt-guard-2-model-card]]).
 5. **Model training.** Adversarial training and instruction-hierarchy training teach the model to ignore injected text ([[openai-improving-instruction-hierarchy-frontier-llms]], [[anthropic-prompt-injection-defenses-browser]]).
 
-Microsoft states the split between kinds 4 and 5, which "lower attack odds", and kinds 1 to 3, which can "guarantee a given attack cannot work" ([[microsoft-defends-against-indirect-prompt-injection-attacks]]).
+Microsoft states the split between kinds 4 and 5, which lower the odds of an attack, and kinds 1 to 3, which can guarantee that a given attack does not work ([[microsoft-defends-against-indirect-prompt-injection-attacks]]).
 
 ## Why it matters
 

@@ -2,7 +2,7 @@
 title: "Concise Guide for Evaluating Open Source Software"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: OpenSSF Best Practices Working Group
 date: 2025-03-28
 source_url: https://best.openssf.org/Concise-Guide-for-Evaluating-Open-Source-Software
@@ -38,7 +38,7 @@ The guide is a checklist in eight groups: initial assessment, maintenance and su
 ## Practical takeaways
 
 1. Add a dependency review step to pull requests that change a manifest. Use the guide as the review checklist.
-2. Require two answers before approval: "can we avoid it?" and "is this the real project?"
+2. Require two answers before approval: whether you can avoid the dependency, and whether it is the real project.
 3. Check each candidate on deps.dev for its Scorecard score, last release date, and known vulnerabilities.
 4. Install new packages first in a throwaway container with no secrets and no network access to internal systems.
 5. Read the install scripts (`postinstall` and similar) of new packages.

@@ -2,7 +2,7 @@
 title: "Agents are your newest insiders. Security must move at their speed."
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Nadim Abdo
 date: 2026-10-19
 source_url: https://www.microsoft.com/en-us/security/blog/2026/10/19/agents-are-your-newest-insiders-security-must-move-at-their-speed/
@@ -53,7 +53,7 @@ The post argues that agents carry insider risk because they hold access, can be 
 ## Notable claims & data
 
 - 35 additional local agent types, 60 supported in total. Microsoft reports hundreds of thousands of agents running internally.
-- Nadella quote: the best system is one designed so that "we trust the model least".
+- The post cites Nadella: the best system is the one designed to trust the model least.
 - Time scope: Dynamic Permissions, Dynamic Agent Risk, and Dynamic Conditional Access are described as introduced in October 2026. Microsoft Perception was later announced as generally available.
 
 ## Connections

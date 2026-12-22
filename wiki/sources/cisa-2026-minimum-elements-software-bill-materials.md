@@ -2,7 +2,7 @@
 title: 2026 Minimum Elements for a Software Bill of Materials (SBOM)
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: CISA and 17 partner agencies
 date: 2026-07-29
 source_url: https://www.cisa.gov/sites/default/files/2026-07/2026_cisa_sbom_minimum_elements_508c.pdf
@@ -58,7 +58,7 @@ CISA and 17 partner agencies published version 2.1 on 2026-07-29. It replaces th
 
 ## Notable claims & data
 
-- The document says it "does not create new requirements". Legal duties come from other texts, for example the EU Cyber Resilience Act (Regulation (EU) 2024/2847), which the document cites as requiring an SBOM in technical documentation.
+- The document says that it creates no new requirements. Legal duties come from other texts, for example the EU Cyber Resilience Act (Regulation (EU) 2024/2847), which the document cites as requiring an SBOM in technical documentation.
 - The manifest lists the co-authors as "CISA and partners". The PDF names NSA, FBI, and 15 foreign agencies.
 - Element definitions come from the body text. Appendix A (the table) may differ in wording.
 

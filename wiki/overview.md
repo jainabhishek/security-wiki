@@ -155,5 +155,18 @@ Some sources were captured only in part:
   abstracts only.
 - S135, NIST AI 800-5 on AI agent security: abstract only, because the PDF
   returned HTTP 404 on 2026-12-21.
+- Manuals and project sites, captured from the front page or one chapter only:
+  [[lean-language-reference]] (S297),
+  [[lean-functional-programming-lean]] (S300),
+  [[lean-theorem-proving-lean-4]] (S299),
+  [[verus-tutorial-reference]] (S303),
+  [[hacl-evercrypt-manual]] (S306),
+  [[frama-c-documentation]] (S345),
+  [[fstar-lang-f]] (S341),
+  [[proverif]] (S347),
+  [[galois-saw-software-analysis-workbench]] (S319),
+  [[scorecard-openssf-scorecard]] (S087).
+- Other captures can also be partial. The `Captured:` or `Pages read:` line at
+  the top of each `raw/` file says what the agent read.
 
 `sources.md` lists every approved source.

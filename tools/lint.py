@@ -16,8 +16,10 @@ Checks:
     no-citation        non-source pages that link to no source page
     source-file        source pages whose source_path is missing from raw/
     uncited-raw        raw files that no source page names in source_path
-    model-scope        pages with `models:` but no `as_of:`, and legacy pages
-                       with no `superseded_by:`
+    evidence           source pages whose `evidence:` is not a label that
+                       CLAUDE.md defines
+    model-scope        pages with `models:` but no `as_of:`, and legacy or
+                       superseded pages with no `superseded_by:`
     duplicates         possible duplicate pages (same logic as tools/dedup.py)
 
 Not checked here: contradictions, stale claims, missing concept pages, and data
@@ -31,15 +33,18 @@ import sys
 
 from dedup import all_pairs
 from search import find_orphans
-from wikilib import INDEX_FILE, ROOT, extract_links, load_raw, load_wiki
+from wikilib import INDEX_FILE, ROOT, extract_links, filled, load_raw, load_wiki
 
 REQUIRED_FIELDS = ("title", "type", "created", "updated", "tags")
+EVIDENCE_LABELS = {"standard", "peer-reviewed", "preprint", "vendor-measured",
+                   "vendor-claim", "docs", "advisory", "community-guide"}
+RETIRED = ("legacy", "superseded")
 
 
 def check_frontmatter(pages):
     found = []
     for p in pages:
-        missing = [f for f in REQUIRED_FIELDS if not p["fm"].get(f)]
+        missing = [f for f in REQUIRED_FIELDS if not filled(p["fm"].get(f))]
         if missing:
             found.append(f"{p['rel']}: missing {', '.join(missing)}")
     return f"{len(pages)} wiki page(s)", found
@@ -96,19 +101,26 @@ def check_uncited_raw(raw, source_pages):
     return f"{len(raw)} raw file(s)", [d["rel"] for d in raw if d["rel"] not in cited]
 
 
-def check_model_scope(pages):
-    def filled(v):
-        # Frontmatter values are strings; "[]" and "" mean "not set".
-        return bool(v) and v.strip() not in ("[]", '""', "''")
+def check_evidence(source_pages):
+    found = []
+    for p in source_pages:
+        label = p["fm"].get("evidence", "")
+        if label not in EVIDENCE_LABELS:
+            found.append(f"{p['rel']}: evidence {label!r} is not a defined label")
+    return f"{len(source_pages)} source page(s)", found
 
-    scoped = [p for p in pages if filled(p["fm"].get("models", "")) or p["fm"].get("status") == "legacy"]
+
+def check_model_scope(pages):
+    scoped = [p for p in pages
+              if filled(p["fm"].get("models")) or p["fm"].get("status") in RETIRED]
     found = []
     for p in scoped:
-        if filled(p["fm"].get("models", "")) and not filled(p["fm"].get("as_of", "")):
+        if filled(p["fm"].get("models")) and not filled(p["fm"].get("as_of")):
             found.append(f"{p['rel']}: has models: but no as_of:")
-        if p["fm"].get("status") == "legacy" and not p["fm"].get("superseded_by"):
-            found.append(f"{p['rel']}: status legacy but no superseded_by:")
-    return f"{len(scoped)} model-scoped or legacy page(s)", found
+        status = p["fm"].get("status")
+        if status in RETIRED and not filled(p["fm"].get("superseded_by")):
+            found.append(f"{p['rel']}: status {status} but no superseded_by:")
+    return f"{len(scoped)} model-scoped or retired page(s)", found
 
 
 def check_duplicates():
@@ -137,6 +149,7 @@ def main() -> int:
         ("no-citation", check_no_citation(pages, source_slugs)),
         ("source-file", check_source_file(source_pages)),
         ("uncited-raw", check_uncited_raw(raw, source_pages)),
+        ("evidence", check_evidence(source_pages)),
         ("model-scope", check_model_scope(pages)),
         ("duplicates", check_duplicates()),
     ]

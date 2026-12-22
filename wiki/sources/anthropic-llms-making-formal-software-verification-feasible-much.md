@@ -2,7 +2,7 @@
 title: LLMs are making formal software verification feasible at a much larger scale
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Anthropic Frontier Red Team, with Theorem
 date: 2026-10-22
 source_url: https://www.anthropic.com/research/formal-verification
@@ -20,7 +20,7 @@ tags: [formal-verification, oss-fuzz, risc-v, rocq, theorem, claude, proof-reuse
 
 # LLMs are making formal software verification feasible at a much larger scale
 
-> Anthropic and Theorem report that Claude proved "no crash on any input under 64 MB" for 239 fuzz entry points in 123 OSS-Fuzz libraries, at RISC-V machine-code level, and found bugs on the way.
+> Anthropic and Theorem report that Claude proved the absence of crashes on any input under 64 MB for 239 fuzz entry points in 123 OSS-Fuzz libraries, at RISC-V machine-code level, and found bugs on the way.
 
 ## Summary
 

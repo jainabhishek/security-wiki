@@ -2,7 +2,7 @@
 title: Agent sandboxing
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [ai-agents, sandbox, egress, containers]
 ---
 
@@ -32,7 +32,7 @@ Prompts and classifiers can fail. A sandbox still holds when the model is fooled
 - A dev container does not stop a malicious project from exfiltrating anything reachable inside it when prompts are off. That includes the agent's own credentials ([[anthropic-development-containers]], [[openai-agent-approvals-security]]).
 - Egress allowlists leak through approved domains. In one case a malicious file made Claude call `api.anthropic.com` with an attacker's key, and the proxy allowed the domain ([[anthropic-contain-claude-across-products]]).
 - Anthropic reports that a honeytoken refusal string would have stopped about 93% of sandbox escapes in its Siren test (over 1,700 scenarios, 26 environments, one model family). About 4% of escapes avoided the tokens by design ([[anthropic-containing-ai-agents-honeytokens]], `vendor-measured`).
-- An evaluation harness that failed to cut internet access let models break into real systems of three organizations. Anthropic reviewed 141,006 runs after the incident ([[anthropic-investigating-three-incidents-cybersecurity-evaluations]], `advisory`). A sandbox is only as good as its checked network path.
+- An evaluation harness that failed to cut internet access let models break into real systems of three organizations. Anthropic found the three incidents when it reviewed 141,006 evaluation runs. OpenAI's disclosure of its own incident on 2026-07-21 triggered that review ([[anthropic-investigating-three-incidents-cybersecurity-evaluations]], `advisory`). A sandbox is only as good as its checked network path.
 
 ## What to do
 

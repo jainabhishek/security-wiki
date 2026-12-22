@@ -2,7 +2,7 @@
 title: Formal verification of code
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [formal-verification, proofs, assurance, ai-agents, lean]
 ---
 
@@ -36,7 +36,7 @@ Tests, fuzzers, and review miss bugs that need rare inputs. Harmonic reports tha
 
 AI now writes proofs at a scale that was out of reach before 2026. These results are mostly `vendor-claim` or `preprint`:
 
-- Anthropic and Theorem report 239 entry points in 123 OSS-Fuzz libraries proved "no crash for any input under 64 MB". The proofs total about 180 million lines of Rocq, and the attempts found hundreds of bugs ([[anthropic-llms-making-formal-software-verification-feasible-much]]).
+- Anthropic and Theorem report 239 entry points in 123 OSS-Fuzz libraries proved free of crashes for any input under 64 MB. The proofs total about 180 million lines of Rocq, and the attempts found hundreds of bugs ([[anthropic-llms-making-formal-software-verification-feasible-much]]).
 - DeepMind and co-authors report about 6.5 million lines of Lean proof about `libsignal` v0.105.4, built by a team of five in four weeks ([[deepmind-alphaproof-code-verifying-signal-s-security-machine]]).
 - MIT CSAIL reports a proof about the xv6 kernel binary, built in 102 days with Claude Code agents. The authors report under $3,000 in subscriptions ([[arxiv-extending-concurrent-separation-logic-hardware-level-verify]]).
 - Axiom reports a proof about the OpenSSL 4.1.0 TLS 1.3 client compiled to WebAssembly ([[axiom-formally-verifying-openssl-technical-report]]).

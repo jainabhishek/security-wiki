@@ -86,6 +86,8 @@ def best_line(doc: dict, query: str, width: int = 160) -> tuple[int, str]:
         hits = len(q_terms & set(tokenize(lines[i])))
         if hits > best_hits:
             best_no, best_hits = i + 1, hits
+    # A page with frontmatter and no body has no line at best_no.
+    best_no = min(best_no, max(len(lines), 1))
     text = re.sub(r"\s+", " ", lines[best_no - 1] if lines else "").strip()
     if len(text) > width:
         low = text.lower()

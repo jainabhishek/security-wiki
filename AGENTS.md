@@ -62,6 +62,9 @@ back-reference sweep.
   about an entity that appears in a source should link both ways.
 - **Cite sources inline.** Any non-obvious claim on an entity/concept/synthesis
   page should cite the real source page it came from.
+- **Quote only what you can point to.** Put words in quotation marks only when
+  they are in the `raw/` capture, or when `quote-checks.tsv` records the live
+  page and the date you found them there. Otherwise paraphrase.
 - **Atomic pages.** One entity or one concept per page. If a page is growing two
   distinct topics, split it.
 - Prefer **updating** an existing page over creating a near-duplicate. Run
@@ -226,7 +229,8 @@ problems it found, so "0 found" means "checked and found none". The checks:
 | `no-citation` | non-source pages that link to no source page |
 | `source-file` | source pages whose `source_path` is missing from `raw/` |
 | `uncited-raw` | raw files that no source page names in `source_path` |
-| `model-scope` | `models:` with no `as_of:`; `status: legacy` with no `superseded_by:` |
+| `evidence` | source pages whose `evidence:` is not a label from the "Evidence labels" table |
+| `model-scope` | `models:` with no `as_of:`; `status: legacy` or `superseded` with no `superseded_by:` |
 | `duplicates` | possible duplicate pages, from `tools/dedup.py --all` |
 
 For each duplicate pair, propose a merge and let the human decide, as in

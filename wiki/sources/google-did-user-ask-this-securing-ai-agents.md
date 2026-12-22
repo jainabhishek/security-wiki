@@ -2,7 +2,7 @@
 title: "Did the user ask for this? Securing AI agents against intent hijacking with Semantic governance policies"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Ritika Nigam, Deepti Sehrawat, Pranav Bhagwat
 date: 2026-11-23
 source_url: https://developers.googleblog.com/did-the-user-ask-for-this-securing-ai-agents-against-intent-hijacking-with-semantic-governance-policies/
@@ -63,4 +63,4 @@ Google describes Semantic governance policies, a gate in Agent Gateway. Before a
 
 - Implements the "intent matching" idea behind Agent User Control in [[google-saif-components-generative-ai-systems]].
 - Uses the benchmark that [[arxiv-mcptox-benchmark-tool-poisoning-attack-real-world]] contrasts with (AgentDojo tests tool-output injection).
-- The "adaptive attacks are much stronger" point matches [[microsoft-defend-against-indirect-prompt-injection-attacks]] and the Microsoft taxonomy [[microsoft-taxonomy-failure-modes-agentic-ai-systems-v2]] on goal hijacking.
+- The point that adaptive attacks are much stronger matches [[microsoft-defend-against-indirect-prompt-injection-attacks]] and the Microsoft taxonomy [[microsoft-taxonomy-failure-modes-agentic-ai-systems-v2]] on goal hijacking.

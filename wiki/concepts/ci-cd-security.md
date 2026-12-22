@@ -2,7 +2,7 @@
 title: CI/CD security
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [ci-cd, github-actions, supply-chain, pull-request-target, runners]
 ---
 
@@ -54,7 +54,8 @@ The steps run from the highest payoff to the lowest. Most are settings, not new 
 - **standard:** NIST SP 800-204D (2024-02) gives numbered CI requirements, for example PULL-PUSH-REQ-3 ([[nist-sp-800-204d-strategies-integration-software-supply]]). SLSA v1.2 (approved 2025-11-24) defines Build and Source levels ([[slsa-specification-v1-2]]).
 - **community-guide:** The OWASP CI/CD cheat sheet and the OWASP Top 10 CI/CD Risks are community guidance. The Top 10 CI/CD page is a Lab project, not a flagship project ([[owasp-top-10-ci-cd-security-risks]]). The CNCF white paper v2 (2024-11-08) is also community guidance ([[cncf-software-supply-chain-security-best-practices-v2]]).
 - **docs:** The GitHub settings above (rulesets, execution protections, lockfile, immutable releases, attestations) come from GitHub documentation. They say how the product behaves. They do not say how well it works.
-- **vendor-measured:** The Trivy timeline comes from Aqua's own audit logs ([[github-trivy-ecosystem-supply-chain-temporarily-compromised]]). The GitHub Security Lab posts date from 2021 and use working examples ([[github-keeping-github-actions-workflows-secure-part-2]]).
+- **advisory:** The Trivy timeline comes from Aqua's own audit logs, and outsiders cannot check it ([[github-trivy-ecosystem-supply-chain-temporarily-compromised]]).
+- **vendor-measured:** The GitHub Security Lab posts date from 2021 and use working examples ([[github-keeping-github-actions-workflows-secure-part-2]]).
 - **vendor-claim:** The GitHub Actions roadmap (2026-03-26) is a plan, not a shipped feature set ([[github-what-s-coming-github-actions-2026-security]]). The egress firewall claim (immutable even with root in the runner) is GitHub's own claim.
 - **preprint:** GitInject and the agent pull request study are not peer reviewed. GitInject tested early-2026 models and says disclosure to providers is complete, so some results may have changed ([[arxiv-gitinject-real-world-prompt-injection-attacks-ai]]).
 - No source here gives a measured drop in incidents from any single control. GitHub itself says no single capability stops these attacks ([[github-disrupting-supply-chain-attacks-npm-github-actions]]).

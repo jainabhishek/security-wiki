@@ -2,7 +2,7 @@
 title: "GTIG AI Threat Tracker: Agentic Threat Activity Crosses a Significant Threshold"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Aurora Blum, Kelli Vanderlee, Jess Xia, David Mainor (Google Threat Intelligence Group and Mandiant)
 date: 2026-11-16
 source_url: https://cloud.google.com/blog/topics/threat-intelligence/agentic-threat-activity-crosses-a-significant-threshold
@@ -61,7 +61,7 @@ For a software company, two findings stand out. The time from patch to working e
 
 ## Notable claims & data
 
-- GTIG reports it "identified threat actors using LLM frameworks to fully automate vulnerability discovery and exploitation without a human in the loop for the first time".
+- GTIG reports, as a first, threat actors who use LLM frameworks to automate vulnerability discovery and exploitation fully, with no human in the loop.
 - Zero-day exploits: 8 per month in 2025, 11 per month in 2026, 22 in August 2026.
 - LLM Mixer prices: USD 0.10 to USD 25 per million tokens.
 - GTIG reports Gemini 4 Carbon uses classifiers, activation probes, and trajectory monitors against cyber misuse. The report gives no measurements; treat as a vendor claim.

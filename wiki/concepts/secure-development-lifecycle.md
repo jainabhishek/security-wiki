@@ -2,7 +2,7 @@
 title: Secure development lifecycle
 type: concept
 created: 2026-12-16
-updated: 2026-12-18
+updated: 2026-12-21
 tags: [sdlc, ssdf, governance, process, devsecops]
 ---
 
@@ -34,7 +34,7 @@ A company that sells software has to show how it builds it. Buyers, regulators, 
 - The UK Software Security Code of Practice lists 14 principles in four themes. Principle 1.1 asks a vendor to follow a secure development framework. The code says it reflects the SSDF and the EU Cyber Resilience Act ([[gov-software-security-code-practice]]).
 - NIST SP 800-204D names SOLORIGATE (SolarWinds) and Log4Shell as its examples of supply chain failure, and it maps pipeline controls to SSDF tasks ([[nist-sp-800-204d-strategies-integration-software-supply]]).
 - Code volume now strains the process. Anthropic reports that its engineers ship on average 8x as much code per quarter as in 2021 to 2025, and that Claude writes about 80% of the code it merges (`vendor-claim`) ([[anthropic-securing-ai-native-sdlc]]).
-- ENISA says frontier AI shortens the time from vulnerability discovery to exploitation. It lists "a need for a stronger secure SDLC" as one of seven structural challenges (`standard`) ([[enisa-s-view-cybersecurity-frontier-ai-era]]).
+- ENISA says frontier AI shortens the time from vulnerability discovery to exploitation. It lists the need for a stronger secure SDLC as one of seven structural challenges (`standard`) ([[enisa-s-view-cybersecurity-frontier-ai-era]]).
 - Practices decay without upkeep. Microsoft reports that in 2023 its SDL added 6 requirements, retired 6, and majorly updated 19 (`vendor-claim`) ([[microsoft-evolving-microsoft-security-development-lifecycle-continuous]]).
 
 ## What to do

@@ -42,19 +42,35 @@ def parse_frontmatter(text: str) -> dict[str, str]:
 
     This is not a YAML parser. It reads the flat keys that the templates use
     (title, type, source_path, ...) and keeps list values as their literal
-    text, for example "[a, b]".
+    text, for example "[a, b]". A block list ("- a" lines under a key) becomes
+    the same text, "[a, b]", so a caller sees one form for both styles.
     """
     m = FRONTMATTER_RE.match(text)
     if not m:
         return {}
     fields: dict[str, str] = {}
+    blocks: dict[str, list[str]] = {}
+    last = ""
     for line in m.group(1).splitlines():
+        item = line.strip()
+        if item.startswith("- ") and last and not fields[last]:
+            blocks.setdefault(last, []).append(item[2:].strip().strip("\"'"))
+            continue
         if not line or line[0] in " \t#-":
             continue
         key, sep, value = line.partition(":")
         if sep:
-            fields[key.strip()] = value.strip().strip("\"'")
+            last = key.strip()
+            fields[last] = value.strip().strip("\"'")
+    for key, items in blocks.items():
+        fields[key] = "[" + ", ".join(items) + "]"
     return fields
+
+
+def filled(value: str | None) -> bool:
+    """True if a frontmatter value is set; "", "[]", and a comment are not."""
+    v = re.sub(r"(^|\s)#.*$", "", value or "").strip()
+    return v not in ("", "[]", '""', "''")
 
 
 def strip_code(text: str) -> str:

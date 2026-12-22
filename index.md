@@ -176,9 +176,9 @@ that were approved but not captured are listed in [[overview]] under "Known gaps
 - [[github-disrupting-supply-chain-attacks-npm-github-actions]] — Disrupting supply chain attacks on npm and GitHub Actions (GitHub Blog, 2026-07-28) · `docs`
 - [[cisa-2026-minimum-elements-software-bill-materials]] — 2026 Minimum Elements for a Software Bill of Materials (SBOM) (CISA and partners, 2026-07) · `standard`
 - [[google-gtig-ai-threat-tracker-adversaries-leverage-ai]] — GTIG AI Threat Tracker: Adversaries Leverage AI for Vulnerability Exploitation, Augmented Operations, and Initial Access (Google Threat Intelligence Group, 2026-05-11) · `vendor-claim`
-- [[pypi-incident-report-litellm-telnyx-supply-chain-attacks]] — Incident Report: LiteLLM/Telnyx supply-chain attacks, with guidance (PyPI Blog, 2026-04-02) · `vendor-claim`
+- [[pypi-incident-report-litellm-telnyx-supply-chain-attacks]] — Incident Report: LiteLLM/Telnyx supply-chain attacks, with guidance (PyPI Blog, 2026-04-02) · `advisory`
 - [[github-what-s-coming-github-actions-2026-security]] — What's coming to our GitHub Actions 2026 security roadmap (GitHub Blog, 2026-03-26) · `vendor-claim`
-- [[github-trivy-ecosystem-supply-chain-temporarily-compromised]] — Trivy ecosystem supply chain temporarily compromised (GHSA-69fq-xp46-6x23, CVE-2026-33634) (Aqua Security (GitHub Security Advisory), 2026-03) · `vendor-measured`
+- [[github-trivy-ecosystem-supply-chain-temporarily-compromised]] — Trivy ecosystem supply chain temporarily compromised (GHSA-69fq-xp46-6x23, CVE-2026-33634) (Aqua Security (GitHub Security Advisory), 2026-03) · `advisory`
 - [[github-strengthening-supply-chain-security-preparing-next-malware]] — Strengthening supply chain security: Preparing for the next malware campaign (GitHub Blog, 2025-12-23) · `vendor-claim`
 - [[cyclonedx-specification]] — CycloneDX specification (v1.7, ECMA-424 2nd edition) (OWASP CycloneDX / Ecma TC54, 2025-12 (Ecma edition); v1.7.2 tagged 2026-09-17) · `standard`
 - [[slsa-specification-v1-2]] — SLSA specification v1.2 (OpenSSF (SLSA), 2025-11-24) · `standard`
@@ -233,7 +233,7 @@ that were approved but not captured are listed in [[overview]] under "Known gaps
 - [[microsoft-updating-taxonomy-failure-modes-agentic-ai-systems]] — Updating the taxonomy of failure modes in agentic AI systems: What a year of red teaming taught us (Microsoft AI Red Team (Security Blog), 2026-06-04) · `vendor-claim`
 - [[anthropic-contain-claude-across-products]] — How we contain Claude across products (Anthropic Engineering, 2026-05-25) · `vendor-measured`
 - [[openai-auto-review-agent-actions-without-synchronous-human]] — Auto-review of agent actions without synchronous human oversight (OpenAI, 2026-04-30) · `vendor-measured`
-- [[google-update-gemini-cli-run-gemini-cli-trust]] — Update to Gemini CLI and run-gemini-cli Trust Model (GHSA-wpqr-6v78-jr5g) (Google (run-gemini-cli GitHub advisory), 2026-04-24) · `vendor-claim`
+- [[google-update-gemini-cli-run-gemini-cli-trust]] — Update to Gemini CLI and run-gemini-cli Trust Model (GHSA-wpqr-6v78-jr5g) (Google (run-gemini-cli GitHub advisory), 2026-04-24) · `advisory`
 - [[cisa-careful-adoption-agentic-ai-services]] — Careful Adoption of Agentic AI Services (joint guidance: CISA, NSA, ASD ACSC, and partners) (CISA, 2026-04) · `standard`
 - [[owasp-practical-guide-secure-mcp-server-development]] — A Practical Guide for Secure MCP Server Development (OWASP GenAI Security Project, 2026-02-17) · `community-guide`
 - [[owasp-top-10-agentic-applications-2026]] — OWASP Top 10 for Agentic Applications 2026 (ASI01-ASI10) (OWASP GenAI Security Project, 2025-12-09) · `standard`
@@ -552,27 +552,27 @@ that were approved but not captured are listed in [[overview]] under "Known gaps
 
 ### 11. Captured before the build
 
-- [[anthropic-agent-identity-access-model]] — Agent identity in Claude Tag: a new access model for autonomous, team-wide AI (Anthropic, ) · `docs`
-- [[anthropic-auto-mode-default]] — Auto mode is now the default in Claude Code for Pro, Max, and Team plans (Anthropic, ) · `vendor-measured`
-- [[anthropic-auto-mode-production]] — Running auto mode in production (Anthropic, ) · `vendor-claim`
-- [[anthropic-cybersecurity-triage-agents]] — How Anthropic's cybersecurity team built a threat detection platform with Claude Code (Anthropic, ) · `vendor-claim`
-- [[anthropic-eng-claude-code-auto-mode]] — How we built Claude Code auto mode: a safer way to skip permissions (Anthropic, ) · `vendor-measured`
-- [[anthropic-eng-claude-code-sandboxing]] — Beyond permission prompts: making Claude Code more secure and autonomous (Anthropic, ) · `docs`
-- [[anthropic-llms-secure-source-code]] — Using LLMs to secure source code (Anthropic, ) · `vendor-claim`
-- [[anthropic-prompt-injection-defenses-browser]] — Mitigating the risk of prompt injections in browser use (Anthropic, ) · `vendor-measured`
-- [[anthropic-securing-ai-native-sdlc]] — How Anthropic secures its AI-native software development lifecycle (Anthropic, ) · `vendor-claim`
-- [[anthropic-securing-coding-agents-enterprise]] — The enterprise guide to securing coding agents (Anthropic, ) · `vendor-claim`
-- [[openai-agent-link-safety]] — Keeping your data safe when an AI agent clicks a link (OpenAI, ) · `docs`
-- [[openai-agent-security-enterprise]] — Agent security in the enterprise (OpenAI, ) · `vendor-claim`
-- [[openai-codex-code-review-rules]] — Custom Code Review rules for Codex (OpenAI, ) · `vendor-measured`
-- [[openai-codex-security-review-sdlc]] — Building security review into your SDLC with Codex Security (OpenAI, ) · `docs`
-- [[openai-codex-windows-sandbox]] — Building a safe, effective sandbox to enable Codex on Windows (OpenAI, ) · `docs`
-- [[openai-designing-agents-resist-prompt-injection]] — Designing AI agents to resist prompt injection (OpenAI, ) · `vendor-claim`
-- [[openai-hardening-atlas-prompt-injection]] — Continuously hardening ChatGPT Atlas against prompt injection attacks (OpenAI, ) · `vendor-claim`
-- [[openai-inside-the-codex-sandbox]] — Inside the Codex sandbox (OpenAI, ) · `docs`
-- [[openai-running-codex-safely]] — Running Codex safely at OpenAI (OpenAI, ) · `docs`
-- [[openai-securing-persistent-agents-openclaw]] — Securing persistent agents like OpenClaw at OpenAI (OpenAI, ) · `vendor-claim`
-- [[openai-understanding-prompt-injections]] — Understanding prompt injections: a frontier security challenge (OpenAI, ) · `vendor-claim`
+- [[anthropic-agent-identity-access-model]] — Agent identity in Claude Tag: a new access model for autonomous, team-wide AI (Anthropic, 2026-06-24) · `docs`
+- [[anthropic-auto-mode-default]] — Auto mode is now the default in Claude Code for Pro, Max, and Team plans (Anthropic, 2026-08-07) · `vendor-measured`
+- [[anthropic-auto-mode-production]] — Running auto mode in production (Anthropic, 2026-08-07) · `vendor-claim`
+- [[anthropic-cybersecurity-triage-agents]] — How Anthropic's cybersecurity team built a threat detection platform with Claude Code (Anthropic, 2026-05-12) · `vendor-claim`
+- [[anthropic-eng-claude-code-auto-mode]] — How we built Claude Code auto mode: a safer way to skip permissions (Anthropic, 2026-03-25) · `vendor-measured`
+- [[anthropic-eng-claude-code-sandboxing]] — Beyond permission prompts: making Claude Code more secure and autonomous (Anthropic, 2025-10-20) · `docs`
+- [[anthropic-llms-secure-source-code]] — Using LLMs to secure source code (Anthropic, 2026-05-27) · `vendor-claim`
+- [[anthropic-prompt-injection-defenses-browser]] — Mitigating the risk of prompt injections in browser use (Anthropic, 2025-11-24) · `vendor-measured`
+- [[anthropic-securing-ai-native-sdlc]] — How Anthropic secures its AI-native software development lifecycle (Anthropic, 2026-07-21) · `vendor-claim`
+- [[anthropic-securing-coding-agents-enterprise]] — The enterprise guide to securing coding agents (Anthropic, 2026-11-23) · `vendor-claim`
+- [[openai-agent-link-safety]] — Keeping your data safe when an AI agent clicks a link (OpenAI, 2026-01-28) · `docs`
+- [[openai-agent-security-enterprise]] — Agent security in the enterprise (OpenAI, 2026-08) · `vendor-claim`
+- [[openai-codex-code-review-rules]] — Custom Code Review rules for Codex (OpenAI, 2026-07-20) · `vendor-measured`
+- [[openai-codex-security-review-sdlc]] — Building security review into your SDLC with Codex Security (OpenAI, 2026-11-23) · `docs`
+- [[openai-codex-windows-sandbox]] — Building a safe, effective sandbox to enable Codex on Windows (OpenAI, 2026-05-13) · `docs`
+- [[openai-designing-agents-resist-prompt-injection]] — Designing AI agents to resist prompt injection (OpenAI, 2026-03-11) · `vendor-claim`
+- [[openai-hardening-atlas-prompt-injection]] — Continuously hardening ChatGPT Atlas against prompt injection attacks (OpenAI, 2025-12-22) · `vendor-claim`
+- [[openai-inside-the-codex-sandbox]] — Inside the Codex sandbox (OpenAI, 2026-11-18) · `docs`
+- [[openai-running-codex-safely]] — Running Codex safely at OpenAI (OpenAI, 2026-05-08) · `docs`
+- [[openai-securing-persistent-agents-openclaw]] — Securing persistent agents like OpenClaw at OpenAI (OpenAI, 2026-11-12) · `vendor-claim`
+- [[openai-understanding-prompt-injections]] — Understanding prompt injections: a frontier security challenge (OpenAI, 2025-11-07) · `vendor-claim`
 
 ## Synthesis
 

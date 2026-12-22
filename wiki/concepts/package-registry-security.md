@@ -2,7 +2,7 @@
 title: Package registry security
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [npm, pypi, trusted-publishing, registries, maintainers]
 ---
 
@@ -55,7 +55,8 @@ Registries are where one stolen credential becomes many victims.
 
 - `docs`: npm and PyPI documentation states the behavior of trusted publishing and staged publishing. It does not report how many attacks they stop ([[npm-trusted-publishing-npm-packages]], [[npm-staged-publishing-npm-packages]], [[pypi-trusted-publishers-security-model-considerations]]).
 - `advisory`: the 2025 PyPI incident post is a registry incident report ([[pypi-token-exfiltration-campaign-github-actions-workflows]]). Anthropic's evaluation incident report has the same label in its source page ([[anthropic-investigating-three-incidents-cybersecurity-evaluations]]).
-- `vendor-claim`: PyPI's timing and install numbers for the 2026 incident, and GitHub's account of Shai-Hulud, cannot be checked outside the vendor ([[pypi-incident-report-litellm-telnyx-supply-chain-attacks]], [[github-strengthening-supply-chain-security-preparing-next-malware]]).
+- `advisory`: PyPI's timing and install numbers for the 2026 incident come from its own report, and outsiders cannot check them ([[pypi-incident-report-litellm-telnyx-supply-chain-attacks]]).
+- `vendor-claim`: GitHub's account of Shai-Hulud cannot be checked outside GitHub ([[github-strengthening-supply-chain-security-preparing-next-malware]]).
 - `community-guide`: the OpenSSF principles are version 0.1. The maturity levels may change ([[openssf-principles-package-repository-security]]).
 - `preprint`: the agent-related attack numbers come from lab studies ([[arxiv-package-hallucination-attacks-coding-agents-through-prompt]]).
 - PyPI states plainly what Trusted Publishing leaves open: it does not prove code is safe, OIDC tokens are sensitive, and a weak workflow is a stolen credential ([[pypi-trusted-publishers-security-model-considerations]]).
@@ -82,7 +83,7 @@ Registries are where one stolen credential becomes many victims.
 - **Shipped or planned.** GitHub's post of 2025-12-23 announces staged publishing as upcoming ([[github-strengthening-supply-chain-security-preparing-next-malware]]). npm's docs now describe it as a feature (npm CLI 11.15.0 or later, page edited 2026-11-10) ([[npm-staged-publishing-npm-packages]]). The docs state that batch actions are rolling out gradually ([[npm-staged-publishing-npm-packages]]).
 - **Date-based defaults.** npm's trusted publishing page sets different defaults for configurations created before 2026-05-20, before 2026-09-03, and after. Page last edited 2026-10-06. Check your own configuration date ([[npm-trusted-publishing-npm-packages]]).
 - **Counts.** GitGuardian's post title cites 3,325 stolen secrets. PyPI's post gives no count ([[pypi-token-exfiltration-campaign-github-actions-workflows]]).
-- **Hosting limits.** npm trusted publishing works on GitHub-hosted runners, GitLab.com shared runners, and CircleCI cloud ([[npm-trusted-publishing-npm-packages]]). GitHub's December 2025 post said "more providers than GitHub Actions and GitLab" were planned ([[github-strengthening-supply-chain-security-preparing-next-malware]]). CircleCI support arrived April 2026 ([[github-disrupting-supply-chain-attacks-npm-github-actions]]).
+- **Hosting limits.** npm trusted publishing works on GitHub-hosted runners, GitLab.com shared runners, and CircleCI cloud ([[npm-trusted-publishing-npm-packages]]). GitHub's December 2025 post said that support for providers other than GitHub Actions and GitLab was planned ([[github-strengthening-supply-chain-security-preparing-next-malware]]). CircleCI support arrived April 2026 ([[github-disrupting-supply-chain-attacks-npm-github-actions]]).
 - **Stolen tokens still useful.** PyPI says Trusted Publishing lowers the risk but does not remove token theft ([[pypi-token-exfiltration-campaign-github-actions-workflows]]). GitHub says attackers can hold stolen tokens for weeks or months ([[github-strengthening-supply-chain-security-preparing-next-malware]]). Nobody has measured how often trusted publishing blocks an attack.
 - **Incident cause.** PyPI says the `litellm` token leaked from an exploited Trivy dependency ([[pypi-incident-report-litellm-telnyx-supply-chain-attacks]]). Google's threat group describes a cluster that claimed compromises of Trivy-linked repositories and `litellm` ([[google-gtig-ai-threat-tracker-adversaries-leverage-ai]]). The Aqua advisory does not mention PyPI ([[github-trivy-ecosystem-supply-chain-temporarily-compromised]]).
 - **Not covered.** No source here covers crates.io, Maven Central, RubyGems, or NuGet publishing in detail. This page covers npm and PyPI only.

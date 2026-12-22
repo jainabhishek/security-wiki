@@ -16,7 +16,7 @@ An LLM application is software that calls a model and acts on its output. Exampl
 
 The OWASP Top 10 for LLM Applications 2026 covers the model as one component inside an application. When the model acts with tools and memory, the OWASP Top 10 for Agentic Applications applies instead ([[owasp-top-10-llm-applications-2026]], [[owasp-top-10-agentic-applications-2026]]). This page follows that split. Agents that work on your own code are in [[coding-agent-security]].
 
-The OWASP 2026 project leads give one design message: "build the system around the model so that nothing important breaks when the model is fooled" (paraphrased from their letter) ([[owasp-top-10-llm-applications-2026]]).
+The OWASP 2026 project leads give one design message in their letter: build the system around the model, so that nothing important breaks when someone fools the model ([[owasp-top-10-llm-applications-2026]]).
 
 OWASP LLM Top 10 2026, in order ([[owasp-top-10-llm-applications-2026]]):
 

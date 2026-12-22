@@ -2,7 +2,7 @@
 title: "defending-code-reference-harness (Anthropic)"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Anthropic
 date: 2026-08-06
 source_url: https://github.com/anthropics/defending-code-reference-harness
@@ -59,7 +59,7 @@ The repository holds Claude Code skills (`/threat-model`, `/vuln-scan`, `/triage
 
 ## Notable claims & data
 
-- Anthropic reports "a near-100% true-positive rate (the team's own measure)" when a partner team added live traffic logs to source review. No method is shown (`vendor-claim`).
+- Anthropic reports a true-positive rate near 100%, by the team's own measure, when a partner team added live traffic logs to source review. No method is shown (`vendor-claim`).
 - Anthropic reports one team's first scan touched about 3% of API endpoints.
 - The README says the repository "is not maintained and is not accepting contributions". Treat it as a design reference, not as a supported tool.
 - The Vertex path is described as "currently untested", and Azure as not wired.

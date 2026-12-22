@@ -3,7 +3,7 @@ title: AWS
 type: entity
 subtype: org
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [vendor, formal-verification, cedar, lean, rust]
 ---
 
@@ -50,7 +50,7 @@ AWS publishes both peer-reviewed papers and vendor posts. Its proof claims name 
 
 ## Contradictions / open questions
 
-- Rust standard library counts: the AWS post says 57 soundness issues and 20 CVEs. A 2026 paper says 74 and 18. The periods differ ([[aws-verify-safety-rust-standard-library]]).
+- Rust standard library counts: the AWS post says 57 soundness issues and 20 CVEs. A 2026 paper says over 74 and 18. The periods differ ([[aws-verify-safety-rust-standard-library]], [[arxiv-verifying-rust-standard-library]]).
 - Cedar differential-test timing: 5 and 7 microseconds in the Lean page, medians 6 and 10 in the FSE paper ([[aws-lean-verified-software-development]]).
 - "Verified with SAW" needs scope, because AWS-LC moved part of its proofs to other tools ([[aws-lc-verification-specs-proofs-aws-libcrypto]]).
 - Project C2 uses "proof" with no Lean version, property, or assumptions stated ([[aws-project-c2-new-aws-technique-spots-rare]]).

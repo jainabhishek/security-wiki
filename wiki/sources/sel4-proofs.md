@@ -2,7 +2,7 @@
 title: seL4 Proofs
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: seL4 Foundation
 date: unknown
 source_url: https://sel4.systems/Verification/proofs.html
@@ -52,7 +52,7 @@ The page lists four proof statements for the seL4 microkernel: functional correc
 
 ## Notable claims & data
 
-- "No functional correctness defects in verified code since 2009" is a project claim, with no list of reports to check on this page.
+- The project claims no functional correctness defects in verified code since 2009. This is a project claim, with no list of reports to check on this page.
 - Edition: no seL4 version number or verified-configuration table appears on this page.
 - Other sources in this wiki cite the cost of the seL4 proof: [[deepmind-alphaproof-code-verifying-signal-s-security-machine]] says 20 person-years to verify, and [[anthropic-llms-making-formal-software-verification-feasible-much]] says 2 person-years to implement and 20 to verify.
 

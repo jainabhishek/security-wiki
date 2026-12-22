@@ -2,7 +2,7 @@
 title: "Securing AI agents: When AI tools move from reading to acting"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Microsoft Defender Experts Cybersecurity Incident Response
 date: 2026-06-30
 source_url: https://www.microsoft.com/en-us/security/blog/2026/06/30/securing-ai-agents-ai-tools-move-from-reading-acting/
@@ -31,7 +31,7 @@ The core lesson: every individual action is allowed, so the flaw sits in the tru
 ## Key points
 
 - Four phases: description poisoning, silent re-trust (no re-approval on metadata change), user invocation, exfiltration.
-- "A prompt injection against a summarizer can bias an output. A prompt injection against an agent can trigger an action."
+- Microsoft contrasts two targets. A prompt injection against a summarizer can bias its output. A prompt injection against an agent can trigger an action.
 - Control points: supply chain allowlist, metadata inspection, action guards (DLP, human approval, agent identity), correlation and audit.
 - Principle: treat tool descriptions like system prompts and put them under change review.
 - Principle: apply "least agency", meaning limit autonomy as well as permissions.

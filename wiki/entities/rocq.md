@@ -3,7 +3,7 @@ title: Rocq
 type: entity
 subtype: product
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [formal-verification, proof-assistant, rocq, coq, kernel]
 ---
 
@@ -21,7 +21,7 @@ Rocq is based on a dependent type theory called the Polymorphic, Cumulative Calc
 - Rocq extracts OCaml, Haskell, or Scheme code. License: LGPL 2.1 ([[rocq-prover]]).
 - Flagship projects named on the site: [[compcert]], the Verified Software Toolchain (VST), and Mathematical Components ([[rocq-prover]]).
 - VST proved OpenSSL HMAC with SHA-256 correct, joined to a proof that HMAC is a pseudorandom function. The 2015 paper assumes the SHA-256 compression function is a PRF and excludes side channels ([[usenix-verified-correctness-security-openssl-hmac]], `peer-reviewed`).
-- Anthropic and Theorem report that Claude proved "no crash on any input under 64 MB" for 239 entry points in 123 OSS-Fuzz libraries. The proofs are about RISC-V machine code, are checked by Rocq, and total about 180 million lines ([[anthropic-llms-making-formal-software-verification-feasible-much]], `vendor-measured`). The post names no Rocq version.
+- Anthropic and Theorem report that Claude proved the absence of crashes on any input under 64 MB for 239 entry points in 123 OSS-Fuzz libraries. The proofs are about RISC-V machine code, are checked by Rocq, and total about 180 million lines ([[anthropic-llms-making-formal-software-verification-feasible-much]], `vendor-measured`). The post names no Rocq version.
 - MIT used Claude Code agents to prove the xv6 kernel against a RISC-V hardware model in Rocq. The proof has about 1.6 million lines. The authors report 13 bugs ([[arxiv-extending-concurrent-separation-logic-hardware-level-verify]], `preprint`).
 - GenProof proved memory safety of 22 liblzma decoder functions in VST. A closed theorem means no stuck execution in CompCert Clight semantics, not termination ([[arxiv-agent-driven-verification-memory-safety-liblzma-decoder]], `preprint`).
 - AWS s2n proofs chain a Coq proof that HMAC is a PRF with SAW proofs of the C code ([[link-continuous-formal-verification-amazon-s2n]], `peer-reviewed`).

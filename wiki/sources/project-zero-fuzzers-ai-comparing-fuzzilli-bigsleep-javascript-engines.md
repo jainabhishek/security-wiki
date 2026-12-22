@@ -2,7 +2,7 @@
 title: "Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Samuel Groß
 date: 2026-10-27
 source_url: https://projectzero.google/2026/10/fuzzing-v-AI.html
@@ -58,7 +58,7 @@ Samuel Groß compares Fuzzilli (a JavaScript engine fuzzer) with BigSleep (an LL
 
 - "45 versus 37" counts only actionable `Type-Vuln` bugs. Raw `type:vulnerability` counts favor Fuzzilli (178 versus 95). The ranking depends on the filter.
 - The post states that the comparison method tends to underestimate overlap, and that its experiment is biased against BigSleep (wrong or single commit).
-- The post says "LLMs only very recently became capable of finding bugs in software like V8 at all". This is the authors' view.
+- The post says that LLMs became able to find bugs in software like V8 only very recently. This is the authors' view.
 
 ## Connections
 

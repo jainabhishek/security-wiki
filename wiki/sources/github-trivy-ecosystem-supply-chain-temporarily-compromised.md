@@ -2,14 +2,14 @@
 title: "Trivy ecosystem supply chain temporarily compromised (GHSA-69fq-xp46-6x23, CVE-2026-33634)"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Aqua Security (advisory published by itaysk)
 date: 2026-03-21
 source_url: https://github.com/aquasecurity/trivy/security/advisories/GHSA-69fq-xp46-6x23
 source_path: raw/github-trivy-ecosystem-supply-chain-temporarily-compromised.md
 source_id: S058
 publisher: Aqua Security (GitHub Security Advisory)
-evidence: vendor-measured
+evidence: advisory
 edition: Trivy v0.69.4 to v0.69.6; trivy-action before 0.35.0; setup-trivy before 0.2.6
 models: []
 as_of:
@@ -24,7 +24,7 @@ tags: [supply-chain, incident, github-actions, trivy, tag-hijacking, credential-
 
 ## Summary
 
-Aqua Security reports that on 2026-03-19 an attacker with stolen credentials released a malicious Trivy v0.69.4, force-pushed 76 of 77 tags in `trivy-action`, and replaced all 7 tags in `setup-trivy`. On 2026-03-22 the attacker also pushed malicious Docker Hub images v0.69.5 and v0.69.6. The advisory gives exposure windows (3 to 12 hours), lists who is and is not affected, explains the root cause, and tells users how to check and clean up. The advisory has severity Critical, CVE-2026-33634, and CWE-506 (Embedded Malicious Code). The timeline comes from Aqua's own audit logs, so the label is `vendor-measured`.
+Aqua Security reports that on 2026-03-19 an attacker with stolen credentials released a malicious Trivy v0.69.4, force-pushed 76 of 77 tags in `trivy-action`, and replaced all 7 tags in `setup-trivy`. On 2026-03-22 the attacker also pushed malicious Docker Hub images v0.69.5 and v0.69.6. The advisory gives exposure windows (3 to 12 hours), lists who is and is not affected, explains the root cause, and tells users how to check and clean up. The advisory has severity Critical, CVE-2026-33634, and CWE-506 (Embedded Malicious Code). This is the maintainer's own advisory, so the label is `advisory`. The timeline comes from Aqua's own audit logs, and outsiders cannot check it.
 
 ## Key points
 
@@ -39,7 +39,7 @@ Aqua Security reports that on 2026-03-19 an attacker with stolen credentials rel
 
 1. Pin every third-party action to a full commit SHA, and pin container images by digest.
 2. Turn on immutable releases for the repositories where you publish releases or actions.
-3. When you rotate credentials after an incident, revoke all of them at the same time. Staggered rotation gave the attacker a second chance here.
+3. When you rotate credentials after an incident, revoke all of them at the same time. The non-atomic rotation may have given the attacker a second chance here.
 4. Search your organization for repositories that match known attacker patterns (here, `tpcp-docs-*`) and review workflow logs inside the exposure window.
 5. Verify signed release artifacts with `cosign verify-blob` against the expected workflow identity and OIDC issuer.
 6. Give CI jobs only short-lived, narrow credentials, so a stealer on a runner finds little.

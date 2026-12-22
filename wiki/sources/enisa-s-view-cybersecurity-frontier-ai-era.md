@@ -2,7 +2,7 @@
 title: "ENISA's view on Cybersecurity in the Frontier AI Era"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: ENISA
 date: 2026-07
 source_url: https://www.enisa.europa.eu/sites/default/files/2026-07/ENISA%20view%20on%20cybersecurity%20in%20the%20frontier%20AI%20era_en_0.pdf
@@ -61,7 +61,7 @@ Note: ENISA, CERT-EU, NCSC-NL, and the CCB are not in the page plan. See the pro
 ## Notable claims & data
 
 - ENISA relies on third-party blogs and reports for its time-to-exploit numbers (15 minutes, 72 minutes) and for the "about 500 per day" CVE figure, which comes from one unnamed industry representative.
-- The "open-weight models within 9 to 12 months" statement is an expectation, with a blog post as its source.
+- The statement about open-weight models within 9 to 12 months is an expectation, with a blog post as its source.
 - The note names no model in its own claims. It cites a blog post about "Mythos" only in URLs.
 - The legal notice says the note holds ENISA's views and does not create an obligation.
 - The note does not state the version of EPSS or VEX. It names EPSS as developed by FIRST.

@@ -2,7 +2,7 @@
 title: Package hallucination
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [package-hallucination, slopsquatting, supply-chain, ai-code, dependencies]
 ---
 
@@ -35,7 +35,7 @@ The failure is cheap to exploit. Registries accept uploads for free, and neither
 
 **Real-world registration is rare so far.** About 1% of hallucinated names were registered within six months. The rate was the same for names the author published and names the author kept private. At least 23 suggested names had hosted malware that a registry later removed, and one hallucinated name was registered with malware after the runs. [[arxiv-range-shrinks-threat-remains-re-evaluating-llm]]
 
-**Induced attacks work in the lab (preprint, 2026-10).** A tool named PackHallu averaged 79.29% attack success on OpenHands with small and mid-size models. Success reached up to 98% on Cursor. Claude Code with Claude Sonnet 4.6 was the most resistant, at 31% to 59%. The paper reports no real incident. [[arxiv-package-hallucination-attacks-coding-agents-through-prompt]]
+**Induced attacks work in the lab (preprint, 2026-10).** A tool named PackHallu averaged 79.29% attack success on OpenHands with small and mid-size models. Success reached up to 98% on Cursor. Claude Code was the most resistant tool, but attacks still succeeded. The source page has the rates per model. The paper reports no real incident. [[arxiv-package-hallucination-attacks-coding-agents-through-prompt]]
 
 **Agents install fake packages in issue attacks.** In a benchmark of 4,176 agent runs, the fake-package payload reached 96.6% attempted installs. The names did not exist on PyPI, so the install failed by design, and the metric counts the attempt. [[arxiv-issuetrojanbench-benchmarking-ai-coding-agents-against-malicious]]
 
