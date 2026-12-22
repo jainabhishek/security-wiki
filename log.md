@@ -89,7 +89,7 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - Corrected against `raw/`: the MCPTox and InjecAgent comparison, the Kani CI
   runtimes, the Rust standard library counts, and the order of events in the
   Anthropic evaluation incidents. The Trivy rotation claim now says "may have".
-- Quotes: 50 quoted strings that no raw file holds are on the live page.
+- Quotes: 46 quoted strings that no raw file holds are on the live page.
   `quote-checks.tsv` records each one. Attributed quotes that the live page
   does not hold became paraphrases. Example wording stays in quotation marks.
 - Moved per-model rates out of concept pages. Listed 10 more partial captures
