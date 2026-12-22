@@ -2,7 +2,7 @@
 title: Security-Focused Guide for AI Code Assistant Instructions
 type: source
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 author: OpenSSF Best Practices Working Group and AI/ML Working Group
 date: 2025-08-01
 source_url: https://best.openssf.org/Security-Focused-Guide-for-AI-Code-Assistant-Instructions
@@ -60,4 +60,4 @@ The guide tells teams to put security rules into the instruction files that AI c
 
 ## Connections
 
-Cites [[usenix-have-package-you-comprehensive-analysis-package-hallucinations]] and [[arxiv-baxbench-can-llms-generate-correct-secure-backends]]. Complements [[ncsc-vibe-coding-spectrum-approach-ai-assisted-software]] (oversight levels) and the OpenSSF and CNCF guide "Securing Open Source in the Age of AI" (S199, not captured) (OpenSSF and CNCF guide for open source).
+Cites [[usenix-have-package-you-comprehensive-analysis-package-hallucinations]] and [[arxiv-baxbench-can-llms-generate-correct-secure-backends]]. Complements [[ncsc-vibe-coding-spectrum-approach-ai-assisted-software]] (oversight levels) and [[openssf-securing-open-source-age-ai-practical-guide]].

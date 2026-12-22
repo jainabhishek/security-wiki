@@ -2,7 +2,7 @@
 title: "Vibe check: AI may replace SaaS (but not for a while)"
 type: source
 created: 2026-12-16
-updated: 2026-12-18
+updated: 2026-12-22
 author: Dave Chismon (UK NCSC, CTO for Architecture)
 date: 2026-03-24
 source_url: https://www.ncsc.gov.uk/blogs/vibe-check-ai-may-replace-saas-but-not-for-a-while
@@ -59,4 +59,4 @@ The post is an opinion piece, not formal guidance. The author expects vibe codin
 
 - Extends the NCSC line in [[ncsc-vibe-coding-spectrum-approach-ai-assisted-software]].
 - Names the risk measured in [[arxiv-range-shrinks-threat-remains-re-evaluating-llm]].
-- Related to the OpenSSF and CNCF guide "Securing Open Source in the Age of AI" (S199, not captured).
+- Related to [[openssf-securing-open-source-age-ai-practical-guide]].

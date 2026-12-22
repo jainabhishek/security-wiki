@@ -330,6 +330,7 @@ that were approved but not captured are listed in [[overview]] under "Known gaps
 
 - [[ncsc-vibe-coding-spectrum-approach-ai-assisted-software]] — The 'vibe coding spectrum' approach to AI-assisted software development (UK NCSC, 2026-06-18) · `standard`
 - [[usenix-have-package-you-comprehensive-analysis-package-hallucinations]] — We Have a Package for You! A Comprehensive Analysis of Package Hallucinations by Code Generating LLMs (USENIX Security 2025 (Spracklen et al., UTSA), 2025-08-13) · `peer-reviewed`
+- [[openssf-securing-open-source-age-ai-practical-guide]] — Securing Open Source in the Age of AI: A Practical Guide (OpenSSF and CNCF, 2026-05-15) · `community-guide`
 - [[openssf-security-focused-guide-ai-code-assistant-instructions]] — Security-Focused Guide for AI Code Assistant Instructions (OpenSSF Best Practices and AI/ML WGs, 2025-08-01) · `community-guide`
 - [[arxiv-baxbench-can-llms-generate-correct-secure-backends]] — BaxBench: Can LLMs Generate Correct and Secure Backends? (ICML 2025 / arXiv (ETH Zurich, LogicStar), 2025-02-17) · `peer-reviewed`
 - [[anthropic-catch-security-issues-as-claude-writes-code]] — Catch security issues as Claude writes code (security-guidance plugin) (Anthropic (code.claude.com), living (read 2026-12-16)) · `docs`

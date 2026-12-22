@@ -139,3 +139,13 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - The owner approved this source as S411. It closes the gap from round 2.
 - touched: dependency-management, package-registry-security,
   github-disrupting-supply-chain-attacks-npm-github-actions, overview, index
+
+## [2026-12-22] ingest | Securing Open Source in the Age of AI (S199)
+- summary: wiki/sources/openssf-securing-open-source-age-ai-practical-guide.md
+- The publisher offers the PDF only through a form. The owner filled in the
+  form and supplied the file. All 20 pages were read. The PDF is not in the
+  repository.
+- touched: coordinated-vulnerability-disclosure, threat-modeling,
+  package-hallucination, vulnerability-management,
+  software-supply-chain-security, openssf, overview, index, and four source
+  pages that named S199 as not captured

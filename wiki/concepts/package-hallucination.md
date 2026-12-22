@@ -2,7 +2,7 @@
 title: Package hallucination
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [package-hallucination, slopsquatting, supply-chain, ai-code, dependencies]
 ---
 
@@ -53,7 +53,7 @@ These steps suit a company of 20 to 200 people. The first four give the most pro
 8. **Run the agent's install step in a sandbox.** Give it no secrets and limited network access, so a malicious package cannot reach credentials. ([[arxiv-package-hallucination-attacks-coding-agents-through-prompt]], [[openssf-concise-guide-evaluating-open-source-software]])
 9. **Add a security section to the agent's instruction file.** Include "use the official package manager", "pin versions", and "do not use packages that may not exist". This is a nudge only. Enforce the same rules in CI. ([[openssf-security-focused-guide-ai-code-assistant-instructions]])
 10. **Do not use a generic injection classifier to vet rule files.** In the PackHallu test, five detectors either missed many poisoned files or flagged many good ones. ([[arxiv-package-hallucination-attacks-coding-agents-through-prompt]])
-11. **Review dependency changes in agent-written fixes.** Check each new dependency in an AI-written patch for existence and identity. ([[openssf-finding-fixing-software-vulnerabilities-ai-guide-developers]])
+11. **Review dependency changes in agent-written fixes.** Check each new dependency in an AI-written patch for existence and identity. ([[openssf-finding-fixing-software-vulnerabilities-ai-guide-developers]]) Check the version too, because models also suggest old, vulnerable versions ([[openssf-securing-open-source-age-ai-practical-guide]]).
 12. **Do not assume a newer model fixes the problem.** Re-test your own tools on a small prompt set. Lower temperature where you control it, because the rate rises sharply above temperature 1. ([[arxiv-range-shrinks-threat-remains-re-evaluating-llm]], [[usenix-have-package-you-comprehensive-analysis-package-hallucinations]])
 
 ## Evidence
@@ -108,4 +108,5 @@ These steps suit a company of 20 to 200 people. The first four give the most pro
 - [[openssf-concise-guide-evaluating-open-source-software]]
 - [[openssf-security-focused-guide-ai-code-assistant-instructions]]
 - [[openssf-finding-fixing-software-vulnerabilities-ai-guide-developers]]
+- [[openssf-securing-open-source-age-ai-practical-guide]]
 - [[ncsc-vibe-check-ai-may-replace-saas]]

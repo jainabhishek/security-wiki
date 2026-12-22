@@ -3,7 +3,7 @@ title: OpenSSF
 type: entity
 subtype: org
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 tags: [open-source, supply-chain, slsa, scorecard, community-guide]
 ---
 
@@ -26,6 +26,7 @@ OpenSSF guides are working-group documents. This wiki labels them `community-gui
 - The Baseline badge OSPS-AC-01.01 requires MFA to read or modify sensitive resources in the main repository ([[openssf-secure-oss-project-guide-openssf-baseline-badge]]).
 - The AI guide for developers says to sandbox agents by capability, keep `~/.aws`, `~/.ssh`, and `.env` out of reach, and enforce human gates outside the AI ([[openssf-finding-fixing-software-vulnerabilities-ai-guide-developers]]).
 - The AI assistant instruction guide lists lines to put in instruction files, such as pinned versions, GitHub Actions pinned to a commit SHA, and SBOMs in SPDX or CycloneDX ([[openssf-security-focused-guide-ai-code-assistant-instructions]]).
+- The OpenSSF and CNCF guide of May 2026 tells projects to publish a security policy, reporting guidelines, an AI policy, and a threat model. It asks researchers for a private proof of concept, a proposed patch, and a test case ([[openssf-securing-open-source-age-ai-practical-guide]]).
 
 ## Relationships
 
@@ -42,6 +43,7 @@ OpenSSF guides are working-group documents. This wiki labels them `community-gui
 - [[openssf-finding-fixing-software-vulnerabilities-ai-guide-developers]]
 - [[openssf-security-focused-guide-ai-code-assistant-instructions]]
 - [[openssf-what-dependency-firewall]]
+- [[openssf-securing-open-source-age-ai-practical-guide]]
 - [[openssf-principles-package-repository-security]]
 - [[openssf-secure-oss-project-guide-openssf-baseline-badge]]
 - [[github-secure-supply-chain-consumption-framework]]
@@ -52,5 +54,4 @@ OpenSSF guides are working-group documents. This wiki labels them `community-gui
 
 - Scorecard home page lists 18 checks. A statistic about "84% of codebases" on the home page is a 2021 Synopsys figure, not OpenSSF data ([[scorecard-openssf-scorecard]]).
 - SLSA v1.2: the Source VSA field `verifiedLevels` names levels `SLSA_SOURCE_LEVEL_0` to `3`, but the Source Track defines L1 to L4. The pages read do not resolve this ([[slsa-specification-v1-2]]).
-- The OpenSSF/CNCF paper "Securing Open Source in the Age of AI" was not captured (form-gated), so this page does not cover it.
 - Cooldown evidence: the Concise Guide gives no data for its claim. Dependabot ships a 3-day default cooldown for version updates ([[openssf-concise-guide-developing-more-secure-software]]).
