@@ -26,7 +26,7 @@ OpenSSF guides are working-group documents. This wiki labels them `community-gui
 - The Baseline badge OSPS-AC-01.01 requires MFA to read or modify sensitive resources in the main repository ([[openssf-secure-oss-project-guide-openssf-baseline-badge]]).
 - The AI guide for developers says to sandbox agents by capability, keep `~/.aws`, `~/.ssh`, and `.env` out of reach, and enforce human gates outside the AI ([[openssf-finding-fixing-software-vulnerabilities-ai-guide-developers]]).
 - The AI assistant instruction guide lists lines to put in instruction files, such as pinned versions, GitHub Actions pinned to a commit SHA, and SBOMs in SPDX or CycloneDX ([[openssf-security-focused-guide-ai-code-assistant-instructions]]).
-- The OpenSSF and CNCF guide of May 2026 tells projects to publish a security policy, reporting guidelines, an AI policy, and a threat model. It asks researchers for a private proof of concept, a proposed patch, and a test case ([[openssf-securing-open-source-age-ai-practical-guide]]).
+- The OpenSSF and CNCF guide of May 2026 tells projects to publish a security policy, reporting guidelines, and a threat model, and to consider an AI policy. It asks researchers for a private proof of concept, a test case, and a proposed patch where possible ([[openssf-securing-open-source-age-ai-practical-guide]]).
 
 ## Relationships
 
