@@ -221,3 +221,11 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - Smaller fixes on the source page: "consider" an AI policy, "can take" 1 to 8
   hours, three audiences, the origin of the date, and links in both directions.
 - The review ran on Opus. It gave no green light.
+
+## [2026-12-22] lint | Clarify the S199 disclosure advice
+- Advisor round 2 (Opus) gave a green light with 4 optional nits. PR #2 merged
+  without them. These edits cover the nits.
+- The disclosure steps now say to leave AI-made material out if a project
+  refuses it. A person can still reproduce and report the bug.
+- The source page adds the risk of shared model infrastructure, the unread
+  guidance for finders, and the publisher's own date field.
