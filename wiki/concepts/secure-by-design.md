@@ -2,7 +2,7 @@
 title: Secure by design
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [secure-by-design, safe-defaults, memory-safety, cisa, google]
 ---
 
@@ -85,10 +85,11 @@ This checklist suits a software company of 20 to 200 people. It starts with the 
 - **Date of the CISA guide.** The manifest says "updated guide, 2025". The source page supports only the 2023-10-25 revision ([[cisa-secure-design-shifting-balance-cybersecurity-risk-principles]]). Report as a source-page note, not a fact.
 - **Stale ranks.** Google's papers cite older CWE "Stubborn Weaknesses" ranks. Do not compare them with the 2026 Top 25 ([[google-secure-design-google]]).
 - **Old data.** The Zoncolan results (1,100 serious issues in 2018) are from 2019 and Meta's own ([[engineering-zoncolan-static-analysis-prevent-security-issues]]).
-- **Gap.** The CISA and NSA memory-safe languages guide was not captured (download blocked). The wiki holds no source that tests secure-by-default frameworks outside the vendors that built them.
+- **Gap.** The wiki holds no source that tests secure-by-default frameworks outside the vendors that built them.
 
 ## Appears in
 
+- [[cisa-memory-safe-languages-reducing-vulnerabilities-modern-software]]
 - [[anthropic-claude-reduce-attack-surface-code]]
 - [[arxiv-built-cedar-verification-guided-approach]]
 - [[blogs-evolving-windows-vulnerability-management-meet-speed-ai]]

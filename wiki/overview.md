@@ -2,7 +2,7 @@
 title: Overview — securing a codebase in 2026
 type: overview
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [overview, thesis]
 ---
 
@@ -14,7 +14,7 @@ pipeline, its secrets and access controls, the AI agents that read and change
 the code, and the ways to find and prove bugs. Network and cloud
 infrastructure, model training, and compliance certification are out of scope.
 
-The wiki holds about 420 source pages, 44 concept pages, and the entity pages
+The wiki holds 428 source pages, 44 concept pages, and the entity pages
 for organizations, standards, products, and proof tools. Start with the
 concept pages below. Each concept page ends with a numbered "What to do" list
 for a company of this size, and each step cites its source.
@@ -141,12 +141,6 @@ Each point names its evidence label (see `CLAUDE.md`).
 
 These sources were approved but not captured, so no page cites them:
 
-- S045, CISA and NSA memory-safe languages guide (download blocked).
-- S080, NSA AI/ML supply chain risks guide (download blocked).
-- S135, NIST request for information on AI agent security (no report text
-  found).
-- S189, CISA AI data security information sheet (download blocked).
-- S191, joint guidance "Deploying AI Systems Securely" (download blocked).
 - S199, OpenSSF and CNCF "Securing Open Source in the Age of AI" (behind a
   form).
 - S351, ACM paper "Formal Methods in Industry: A Critical Evaluation of Their
@@ -159,5 +153,7 @@ Some sources were captured only in part:
 - S111, CISA agentic AI guidance: captured from its landing page only.
 - S040, S096, and S097, NIST special publications: captured from their
   abstracts only.
+- S135, NIST AI 800-5 on AI agent security: abstract only, because the PDF
+  returned HTTP 404 on 2026-12-21.
 
 `sources.md` lists every approved source.

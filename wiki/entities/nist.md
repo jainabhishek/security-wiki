@@ -3,7 +3,7 @@ title: NIST
 type: entity
 subtype: org
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [us-government, ssdf, ai-security, supply-chain, standards]
 ---
 
@@ -44,6 +44,7 @@ NIST publications are labelled `standard` in this wiki. NIST gives some AI pages
 - [[nist-ai-100-2-e2025-adversarial-machine-learning]]
 - [[nist-ai-agent-standards-initiative]]
 - [[nist-caisi-issues-request-information-securing-ai-agent]]
+- [[nist-summary-analysis-responses-request-information-regarding-security]]
 - [[nist-technical-blog-strengthening-ai-agent-hijacking-evaluations]]
 - [[nist-ai-risk-management-framework]]
 - [[nist-ai-rmf-generative-ai-profile]]
@@ -52,5 +53,5 @@ NIST publications are labelled `standard` in this wiki. NIST gives some AI pages
 
 - SSDF status: NIST's project page (updated 2026-10-06) still lists Rev. 1 as a draft ([[nist-secure-software-development-framework]]). Cite v1.1 as the current final version.
 - The NIST page for the Generative AI Profile (AI 600-1) shows "Updated April 8, 2026", but its PDF content dates from July 2024 ([[nist-ai-rmf-generative-ai-profile]]).
-- The CAISI request for information page gives only a publication record. This wiki holds no report text from it ([[nist-caisi-issues-request-information-securing-ai-agent]]).
+- NIST published a summary of the CAISI responses as AI 800-5 (2026-05-18). This wiki holds only its abstract, because the PDF returned HTTP 404 on 2026-12-21 ([[nist-summary-analysis-responses-request-information-regarding-security]]).
 - SP 800-204, 800-161r1, and 800-204C were captured as abstracts only. Do not cite them for detail.

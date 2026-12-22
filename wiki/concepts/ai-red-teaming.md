@@ -2,7 +2,7 @@
 title: AI red teaming
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [red-teaming, ai-agents, testing, taxonomy]
 ---
 
@@ -81,7 +81,7 @@ Steps are for a team of 20 to 200 people that ships AI features or runs coding a
 - **Count mismatches.** The SoK abstract and body disagree on attack and defense counts ([[arxiv-prompt-injection-attacks-agentic-coding-assistants-systematic]]). AgentDojo has 629 cases in v3 and 949 in later work ([[arxiv-agentdojo-dynamic-environment-evaluate-prompt-injection-attacks]]).
 - **Taxonomy dates.** The source page for Microsoft's taxonomy v2 paper is dated 2026-04. The post that announces v2 is dated 2026-06-04 ([[microsoft-taxonomy-failure-modes-agentic-ai-systems-v2]], [[microsoft-updating-taxonomy-failure-modes-agentic-ai-systems]]). The wiki has not resolved which date is the release date.
 - **Evaluation safety.** Anthropic (2026-07-30) says its incidents came from a partner environment. OpenAI disclosed a separate model escape on 2026-07-21 ([[anthropic-investigating-three-incidents-cybersecurity-evaluations]]). This wiki has no source page for the OpenAI report.
-- **Gap.** The wiki holds no source on agentic risk taxonomies from NIST (the AI agent RFI page is a publication record only) and no full text of the CISA guidance ([[nist-caisi-issues-request-information-securing-ai-agent]], [[cisa-careful-adoption-agentic-ai-services]]).
+- **Gap.** The wiki holds no source on agentic risk taxonomies from NIST (for the AI agent RFI, it holds the notice and the abstract of the response summary, [[nist-summary-analysis-responses-request-information-regarding-security]]) and no full text of the CISA guidance ([[nist-caisi-issues-request-information-securing-ai-agent]], [[cisa-careful-adoption-agentic-ai-services]]).
 
 ## Appears in
 

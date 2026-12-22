@@ -162,6 +162,7 @@ that were approved but not captured are listed in [[overview]] under "Known gaps
 - [[project-zero-fuzzers-ai-comparing-fuzzilli-bigsleep-javascript-engines]] — Fuzzers vs. AI: Comparing Fuzzilli and BigSleep on JavaScript Engines (Google Project Zero (Samuel Gross), 2026-10-27) · `vendor-measured`
 - [[google-finding-fixing-reducing-maintainer-burden-automated-patches]] — From Finding to Fixing: Reducing maintainer burden with automated patches (Google (Security Blog), 2026-07-29) · `vendor-claim`
 - [[google-rust-android-move-fast-fix-things]] — Rust in Android: move fast and fix things (Google (Security Blog), 2025-11-13) · `vendor-measured`
+- [[cisa-memory-safe-languages-reducing-vulnerabilities-modern-software]] — Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development (CISA (with NSA), 2025-06) · `standard`
 - [[google-secure-design-google-s-perspective-memory-safety]] — Secure by Design: Google's Perspective on Memory Safety (Google Research (Alex Rebert, Christoph Kern), 2024) · `vendor-measured`
 - [[google-bringing-rust-pixel-baseband]] — Bringing Rust to the Pixel Baseband (Google (Android Security), 2026-04-10) · `vendor-claim`
 - [[project-zero-effectiveness-mutational-grammar-fuzzing]] — On the Effectiveness of Mutational Grammar Fuzzing (Google Project Zero (Ivan Fratric), 2026-03-05) · `vendor-measured`
@@ -199,6 +200,7 @@ that were approved but not captured are listed in [[overview]] under "Known gaps
 - [[github-push-protection-beyond-predefined-secret-patterns]] — Push protection beyond predefined secret patterns (GitHub Changelog, 2026-10-28) · `vendor-claim`
 - [[github-workflow-execution-protections-github-actions-generally-availab]] — Workflow execution protections in GitHub Actions generally available (GitHub Changelog, 2026-09-17) · `docs`
 - [[openssf-what-dependency-firewall]] — What Is a Dependency Firewall? (OpenSSF, 2026-07-28) · `community-guide`
+- [[nsa-ai-ml-supply-chain-risks-mitigations]] — Artificial intelligence and machine learning: Supply chain risks and mitigations (ASD (co-sealed by NSA and partners), 2026-03) · `standard`
 - [[pypi-token-exfiltration-campaign-github-actions-workflows]] — Token Exfiltration Campaign via GitHub Actions Workflows (PyPI Blog, 2025-09-16) · `advisory`
 - [[cncf-software-supply-chain-security-best-practices-v2]] — Software Supply Chain Security Best Practices v2 (CNCF TAG Security, 2024-11 (approx.)) · `community-guide`
 - [[openssf-principles-package-repository-security]] — Principles for Package Repository Security (OpenSSF Securing Software Repos WG, 2024-02) · `community-guide`
@@ -256,6 +258,7 @@ that were approved but not captured are listed in [[overview]] under "Known gaps
 - [[microsoft-agents-newest-insiders-security-must-move-their]] — Agents are your newest insiders. Security must move at their speed. (Microsoft Security Blog (Nadim Abdo), 2026-10-19) · `vendor-claim`
 - [[anthropic-honeytokens]] — honeytokens (reference implementation) (Anthropic (github.com/anthropics), 2026-09-29 (last push)) · `docs`
 - [[github-security-validation-third-party-coding-agents]] — Security validation for third-party coding agents (GitHub Changelog, 2026-06-09) · `docs`
+- [[nist-summary-analysis-responses-request-information-regarding-security]] — Summary Analysis of Responses to the Request for Information Regarding Security Considerations for AI Agents (NIST (CAISI), 2026-05-18) · `standard`
 - [[microsoft-red-teaming-network-agents-understanding-what-breaks]] — Red-teaming a network of agents: Understanding what breaks when AI agents interact at scale (Microsoft Research blog, 2026-04-30) · `vendor-measured`
 - [[microsoft-taxonomy-failure-modes-agentic-ai-systems-v2]] — Taxonomy of Failure Modes in Agentic AI Systems v2.0 (Microsoft AI Red Team, 2026-04 (per search result)) · `vendor-claim`
 - [[github-s-agentic-security-principles-make-ai]] — How GitHub's agentic security principles make our AI agents as secure as possible (GitHub Blog, 2025-11-25) · `vendor-claim`
@@ -312,7 +315,9 @@ that were approved but not captured are listed in [[overview]] under "Known gaps
 - [[meta-llama-prompt-guard-2-model-card]] — Llama Prompt Guard 2 model card (86M) (Meta (GitHub, PurpleLlama), n/a (undated)) · `docs`
 - [[openai-guardrails-human-review]] — Guardrails and human review (OpenAI Agents SDK) (OpenAI API docs, undated (live docs)) · `docs`
 - [[etsi-en-304-223-v2-1-1]] — ETSI EN 304 223 V2.1.1, Baseline Cyber Security Requirements for AI Models and Systems (ETSI, 2025-12) · `standard`
+- [[cisa-ai-data-security-best-practices-securing-data]] — AI Data Security: Best Practices for Securing Data Used to Train & Operate AI Systems (CISA, NSA, FBI, partners, 2025-05-22) · `standard`
 - [[gov-code-practice-cyber-security-ai]] — Code of Practice for the Cyber Security of AI (UK DSIT / NCSC, 2025-01-31) · `standard`
+- [[cisa-joint-guidance-deploying-ai-systems-securely]] — Deploying AI Systems Securely (CISA, NSA, FBI, partners, 2024-04-15) · `standard`
 - [[anthropic-claude-haiku-5-5-system-card]] — Claude Haiku 5.5 System Card (Anthropic, unknown (date not read)) · `vendor-measured`
 - [[microsoft-fides]] — microsoft/fides (tutorial code) (Microsoft (GitHub), n/a (repo)) · `docs`
 - [[openai-safety-best-practices]] — Safety best practices (OpenAI API) (OpenAI API docs, undated (live docs)) · `docs`

@@ -2,7 +2,7 @@
 title: Product Security Bad Practices (Version 2)
 type: source
 created: 2026-12-16
-updated: 2026-12-18
+updated: 2026-12-21
 author: CISA and the FBI
 date: 2025-01-17
 source_url: https://www.cisa.gov/resources-tools/resources/product-security-bad-practices
@@ -65,7 +65,7 @@ CISA and the FBI wrote this list for software makers, and mainly for products us
 
 ## Connections
 
-- The CISA and NSA guide "Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development" (S045, not captured) gives the longer memory-safety guidance behind item 1.
+- The CISA and NSA guide [[cisa-memory-safe-languages-reducing-vulnerabilities-modern-software]] gives the longer memory-safety guidance behind item 1.
 - [[cisa-secure-design-shifting-balance-cybersecurity-risk-principles]] states the principles that this list puts into practice.
 - [[mitre-2026-cwe-top-25-most-dangerous-software]] ranks CWE-78, CWE-89, and CWE-119-family weaknesses that items 1 to 3 target.
 - [[gov-software-security-code-practice]] has similar vendor duties (disclosure process, support notice).

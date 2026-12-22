@@ -2,7 +2,7 @@
 title: Memory safety
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [memory-safety, rust, c-cpp, secure-by-design, unsafe-code]
 ---
 
@@ -32,7 +32,7 @@ Rust has an escape hatch, `unsafe`. Code in `unsafe` blocks is not checked by th
 
 1. **Write a memory-safety roadmap.** List your C and C++ components, including open-source dependencies. Pick one small parsing or network component as a pilot. Set a date after which new code uses a memory-safe language. CISA says the roadmap should prioritize network-facing code and sensitive functions such as cryptography ([[cisa-case-memory-safe-roadmaps]], [[cisa-product-security-bad-practices]]).
 2. **Make a memory-safe language the default for new components.** Allow an exception only with a written reason ([[engineering-rust-scale-added-layer-security-whatsapp]], [[cisa-product-security-bad-practices]]).
-3. **Replace the code that handles untrusted input first.** This means file formats, network protocols, and media code. Do not rewrite stable C or C++ in one move ([[google-secure-design-google-s-perspective-memory-safety]]). WhatsApp rewrote its media-file checker in Rust, and Google replaced the DNS response parser in Pixel 10 modem firmware ([[engineering-rust-scale-added-layer-security-whatsapp]], [[google-bringing-rust-pixel-baseband]]).
+3. **Replace the code that handles untrusted input first.** This means file formats, network protocols, and media code. Do not rewrite stable C or C++ in one move ([[google-secure-design-google-s-perspective-memory-safety]]). WhatsApp rewrote its media-file checker in Rust, and Google replaced the DNS response parser in Pixel 10 modem firmware ([[engineering-rust-scale-added-layer-security-whatsapp]], [[google-bringing-rust-pixel-baseband]]). NSA and CISA name network-facing services, file parsers, codecs, and cryptographic operations as high-risk parts ([[cisa-memory-safe-languages-reducing-vulnerabilities-modern-software]], p.9).
 4. **Run old and new code side by side.** Compare outputs, and fuzz old against new, before you retire the old code ([[engineering-rust-scale-added-layer-security-whatsapp]], [[cisa-case-memory-safe-roadmaps]]).
 5. **Keep the C function signature at the boundary.** In the Pixel work, callers did not change, and the Rust side checked its inputs and returned an integer error code. Put a safety comment on each `unsafe` block ([[google-bringing-rust-pixel-baseband]]).
 6. **Harden the C and C++ that stays.** Build with sanitizers in CI, fuzz in pull-request checks, turn on compiler hardening flags, and sandbox fragile parsing libraries ([[google-secure-design-google-s-perspective-memory-safety]]). Keep a hardened allocator on. Android's Scudo turned a Rust near-miss into a non-exploitable crash ([[google-rust-android-move-fast-fix-things]]). Consider clang `-fbounds-safety`, which an AI agent can add at scale ([[deepmind-introducing-codemender-ai-agent-code-security]]).
@@ -76,7 +76,7 @@ Rust has an escape hatch, `unsafe`. Code in `unsafe` blocks is not checked by th
 - **Rust standard-library bug counts.** AWS's 2024-11-20 post counts 57 soundness issues and 20 CVEs in three years ([[aws-verify-safety-rust-standard-library]]). The 2026 paper counts over 74 soundness bugs and 18 CVEs as of March 2026 ([[arxiv-verifying-rust-standard-library]]). The periods differ. The raw capture of the paper confirms the 74 and 18.
 - **Kani harness counts.** The standard-library paper says Autoharness produced 16,748 harnesses, of which 11,970 verified and 4,778 failed. The Kani ASE '26 paper says the campaign "verifies 16,748 harnesses" ([[arxiv-verifying-rust-standard-library]], [[arxiv-kani-model-checker-rust]]). Use the first paper's split.
 - **Memory safety is not all.** Android's share of memory bugs is below 20%, so most Android bugs lie elsewhere ([[google-rust-android-move-fast-fix-things]]). Anthropic's Frontier Red Team argues that logic bugs need other methods ([[anthropic-finding-logic-bugs-without-general-purpose-bug]]).
-- **Gap in the wiki.** The CISA and NSA "Memory Safe Languages" guide (2023) could not be captured: its source host returned errors. The wiki has no page for it.
+- **When to start.** CISA's bad-practices list says not to start a new product line in a memory-unsafe language when a safe one exists ([[cisa-product-security-bad-practices]]). The NSA and CISA guide of June 2025 says starting adoption is not currently practical in all circumstances ([[cisa-memory-safe-languages-reducing-vulnerabilities-modern-software]]). The first text covers new product lines, and the second covers adoption in general.
 
 ## Appears in
 
@@ -114,6 +114,7 @@ Rust has an escape hatch, `unsafe`. Code in `unsafe` blocks is not checked by th
 - [[cbmc-bounded-model-checking-software]]
 - [[chromium-chrome-security-2026-q3-update]]
 - [[cisa-case-memory-safe-roadmaps]]
+- [[cisa-memory-safe-languages-reducing-vulnerabilities-modern-software]]
 - [[cisa-product-security-bad-practices]]
 - [[cisa-secure-demand-guide-software-customers-can-drive]]
 - [[cisa-secure-design-shifting-balance-cybersecurity-risk-principles]]

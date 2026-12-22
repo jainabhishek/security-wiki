@@ -2,7 +2,7 @@
 title: "Secure by Design: Google's Perspective on Memory Safety"
 type: source
 created: 2026-12-16
-updated: 2026-12-18
+updated: 2026-12-21
 author: Alex Rebert, Christoph Kern
 date: 2024-03-04
 source_url: https://research.google/pubs/secure-by-design-googles-perspective-on-memory-safety/
@@ -61,6 +61,6 @@ Alex Rebert and Christoph Kern argue that high-assurance memory safety needs lan
 ## Connections
 
 - [[google-rust-android-move-fast-fix-things]] gives the later Android Rust data.
-- The CISA and NSA guide "Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development" (S045, not captured) and [[cisa-product-security-bad-practices]] set government expectations on memory safety.
+- The CISA and NSA guide [[cisa-memory-safe-languages-reducing-vulnerabilities-modern-software]] and [[cisa-product-security-bad-practices]] set government expectations on memory safety.
 - [[google-secure-design-google]] is the companion whitepaper from the same authors' team.
 - [[mitre-2026-cwe-top-25-most-dangerous-software]] still ranks five memory-safety weaknesses.

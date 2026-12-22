@@ -67,3 +67,18 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - The 14 duplicate pairs wait for the human. 8 pair an entity page with the
   source page for one edition of the same standard or program. 6 pair
   distinct documents with similar slugs or titles.
+
+## [2026-12-21] lint | Human judged the 14 duplicate pairs distinct
+- The human approved all 14 pairs as distinct pages. `dedup-ignore.txt` lists
+  them with the reason. `duplicates` now finds 0.
+
+## [2026-12-21] ingest | Five of the six missing sources
+- summary: S045, S080, S189, and S191 in full; S135 as an abstract only.
+- `media.defense.gov` refuses automated requests, so the captures use copies
+  that other official publishers host: GovInfo (S045), NCSC-NZ (S080), and
+  the FBI's IC3 (S189, S191). Each capture header names the copy.
+- S135: the DOI redirects to a PDF that returned HTTP 404.
+- S199 is still missing. Its publisher offers it only through a form.
+- Corrected the publisher of S080: ASD wrote it, and NSA co-sealed it.
+- touched: memory-safety, secure-by-design, software-supply-chain-security,
+  sbom, llm-application-security, ai-red-teaming, cisa, nist, overview, index

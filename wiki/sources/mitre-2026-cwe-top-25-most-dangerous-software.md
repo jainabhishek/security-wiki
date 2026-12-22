@@ -2,7 +2,7 @@
 title: 2026 CWE Top 25 Most Dangerous Software Weaknesses
 type: source
 created: 2026-12-16
-updated: 2026-12-18
+updated: 2026-12-21
 author: MITRE CWE program
 date: 2026-12
 source_url: https://cwe.mitre.org/top25/archive/2026/2026_cwe_top25.html
@@ -58,5 +58,5 @@ MITRE publishes the CWE Top 25 each year. The 2026 page ranks 25 weakness types 
 ## Connections
 
 - [[owasp-top-10-2025]] groups many of the same CWEs into 10 categories. OWASP explains that it uses categories because "not all CWEs exist in all programming languages" (see that page).
-- The CISA and NSA guide "Memory Safe Languages: Reducing Vulnerabilities in Modern Software Development" (S045, not captured) and [[google-rust-android-move-fast-fix-things]] address the memory-safety weaknesses in ranks 9, 12, 16, 19, and 20.
+- The CISA and NSA guide [[cisa-memory-safe-languages-reducing-vulnerabilities-modern-software]] and [[google-rust-android-move-fast-fix-things]] address the memory-safety weaknesses in ranks 9, 12, 16, 19, and 20.
 - [[owasp-application-security-verification-standard-5-0]] holds the requirements that prevent many of these weaknesses.
