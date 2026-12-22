@@ -2,7 +2,7 @@
 title: Package registry security
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [npm, pypi, trusted-publishing, registries, maintainers]
 ---
 
@@ -48,7 +48,7 @@ Registries are where one stolen credential becomes many victims.
 12. **As a consumer, use read-only tokens for private installs.** Do not use publish tokens in CI install steps ([[npm-trusted-publishing-npm-packages]]). Use scoped names for internal packages and map the scope to your private registry ([[owasp-npm-security-cheat-sheet]]).
 13. **As a consumer, add a cooldown and a package check.** See [[dependency-management]] steps 2 and 3. A dependency firewall can check for known malware, package age, typosquatting, and install-script behavior before install ([[openssf-what-dependency-firewall]]).
 14. **If you run an internal registry or mirror, use the OpenSSF tracks as a gap list.** Check MFA, scoped tokens, a malware report path, and OIDC publishing ([[openssf-principles-package-repository-security]]).
-15. **Upgrade to npm v12.** GitHub announced that it disables install scripts, and git and URL dependencies, by default. First, list packages that need install scripts. Replace git and URL dependencies with registry versions ([[github-disrupting-supply-chain-attacks-npm-github-actions]]).
+15. **Upgrade to npm v12.** It blocks the lifecycle scripts of dependencies, and git and remote URL dependencies, by default. After the first install, approve only the scripts you need with `npm install-scripts approve`, then run `npm rebuild`. Replace git and URL dependencies with registry versions ([[npm-cli-v12-0-0-release-notes]]).
 16. **Keep registry credentials out of agent sessions.** Restrict who can publish from an agent session ([[anthropic-claude-fable-5-2-claude-mythos-5]]). Treat install of an AI-suggested package as a gated action ([[arxiv-issuetrojanbench-benchmarking-ai-coding-agents-against-malicious]]).
 
 ## Evidence

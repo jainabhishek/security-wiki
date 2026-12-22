@@ -2,7 +2,7 @@
 title: Overview — securing a codebase in 2026
 type: overview
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [overview, thesis]
 ---
 
@@ -14,10 +14,11 @@ pipeline, its secrets and access controls, the AI agents that read and change
 the code, and the ways to find and prove bugs. Network and cloud
 infrastructure, model training, and compliance certification are out of scope.
 
-The wiki holds 428 source pages, 44 concept pages, and the entity pages
+The wiki holds 429 source pages, 44 concept pages, and the entity pages
 for organizations, standards, products, and proof tools. Start with the
 concept pages below. Each concept page ends with a numbered "What to do" list
-for a company of this size, and each step cites its source.
+for a company of this size. Most steps cite a source, and a few are the wiki's
+own advice.
 
 ## The thesis in six points
 

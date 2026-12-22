@@ -192,6 +192,7 @@ that were approved but not captured are listed in [[overview]] under "Known gaps
 - [[owasp-secrets-management-cheat-sheet]] — Secrets Management Cheat Sheet (OWASP Cheat Sheet Series, living) · `community-guide`
 - [[github-secure-use-reference]] — Secure use reference (GitHub Actions) (GitHub Docs, living) · `docs`
 - [[github-push-protection]] — Push protection (about) (GitHub Docs, living) · `docs`
+- [[npm-cli-v12-0-0-release-notes]] — npm CLI v12.0.0 release notes (npm (GitHub), 2026-07-08) · `docs`
 - [[npm-trusted-publishing-npm-packages]] — Trusted publishing for npm packages (npm Docs, living) · `docs`
 - [[pypi-trusted-publishers-security-model-considerations]] — Trusted Publishers: security model and considerations (PyPI Docs, living) · `docs`
 - [[google-osv-open-source-vulnerabilities]] — OSV - Open Source Vulnerabilities (Introduction to OSV) (OSV (Google open source project, osv.dev), undated) · `docs`

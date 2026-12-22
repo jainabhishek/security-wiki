@@ -409,6 +409,7 @@ S407	google-ai-vulnerability-reward-program-rules	optional	10	Google Bug Hunters
 S408	first-common-vulnerability-scoring-system-v4-0	optional	10	FIRST	n/a (not shown on page)	standard	https://www.first.org/cvss/v4-0/	Common Vulnerability Scoring System v4.0	curl 200
 S409	first-psirt-services-framework-1-1	optional	10	FIRST	n/a (not shown on page)	standard	https://www.first.org/standards/frameworks/psirts/	PSIRT Services Framework 1.1	curl 200
 S410	first-exploit-prediction-scoring-system	optional	10	FIRST	n/a (not shown on page)	standard	https://www.first.org/epss/	Exploit Prediction Scoring System (EPSS)	curl 200
+S411	npm-cli-v12-0-0-release-notes	useful	3	npm (GitHub)	2026-07-08	docs	https://github.com/npm/cli/releases/tag/v12.0.0	npm CLI v12.0.0 release notes	read 2026-12-22
 H01	anthropic-agent-identity-access-model	core	11	Anthropic			https://claude.com/resources/articles/agent-identity-access-model	Agent identity in Claude Tag: a new access model for autonomous, team-wide AI — Anthropic (claude.com articles)	already captured in raw/
 H02	anthropic-auto-mode-default	core	11	Anthropic			https://claude.com/resources/articles/auto-mode-default-in-claude-code	Auto mode is now the default in Claude Code for Pro, Max, and Team plans — Anthropic (claude.com articles)	already captured in raw/
 H03	anthropic-auto-mode-production	core	11	Anthropic			https://claude.com/resources/articles/auto-mode-in-production	Running auto mode in production — Anthropic (claude.com articles)	already captured in raw/

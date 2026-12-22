@@ -41,12 +41,13 @@ the sentence where it is wrong.
 
 ## Counts
 
-410 sources: 141 core, 200 useful, 69 optional.
+411 sources: 141 core, 201 useful, 69 optional. The owner added S411 on
+2026-12-22, after the first review of the list.
 
 | Group | Sources |
 | --- | --- |
 | Proof tools (Lean and others) | 80 |
-| OWASP / OpenSSF / GitHub | 59 |
+| OWASP / OpenSSF / GitHub (with npm) | 60 |
 | Anthropic | 50 |
 | Standards and government | 47 |
 | Google | 45 |
@@ -58,7 +59,7 @@ Sections (each source appears once, under its main topic):
 
 1. Secure development lifecycle and secure coding (41)
 2. Memory safety and fuzzing (10)
-3. Software supply chain, CI/CD, and secrets (48)
+3. Software supply chain, CI/CD, and secrets (49)
 4. Coding-agent and MCP security (58)
 5. Prompt injection and LLM application security (40)
 6. Risks of AI-written code (14)
@@ -193,7 +194,7 @@ date column says "living" or "undated", with the date the agent read them.
 
 ## 3. Software supply chain, CI/CD, and secrets
 
-48 sources: 23 core, 21 useful, 4 optional.
+49 sources: 23 core, 22 useful, 4 optional.
 
 | ID | Priority | Source | Publisher | Date | Kind | Why include | Notes |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -245,6 +246,7 @@ date column says "living" or "undated", with the date the agent read them.
 | S097 | optional | [SP 800-204C, Implementation of DevSecOps for a Microservices-based Application with Service Mesh](https://csrc.nist.gov/pubs/sp/800/204/c/final) | NIST | 2022-03 | standard | Companion to SP 800-204D with DevSecOps pipeline controls. | also: sdlc |
 | S098 | optional | [NPM Security Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/NPM_Security_Cheat_Sheet.html) | OWASP Cheat Sheet Series | living | guide | It covers npm-specific controls such as install scripts, lockfiles, and tokens. | also: supply-chain |
 | S099 | optional | [Vulnerable Dependency Management Cheat Sheet](https://cheatsheetseries.owasp.org/cheatsheets/Vulnerable_Dependency_Management_Cheat_Sheet.html) | OWASP Cheat Sheet Series | living | guide | It gives a process for triaging and fixing vulnerable dependencies. |  |
+| S411 | useful | [npm CLI v12.0.0 release notes](https://github.com/npm/cli/releases/tag/v12.0.0) | npm (GitHub) | 2026-07-08 | docs | It states the install-time defaults of npm v12: no dependency lifecycle scripts, and no git or remote URL dependencies. | added 2026-12-22; also: dependencies |
 
 ## 4. Coding-agent and MCP security
 

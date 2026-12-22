@@ -133,3 +133,9 @@ Event types: `ingest`, `query`, `lint`, `schema`.
   domains. The missing one is `rubygems.org`.
 - Round 2 and round 3 ran on Opus, because Codex had no credits. GPT Astra has
   not finished a review. The loop ended after 3 rounds with no green light.
+
+## [2026-12-22] ingest | npm CLI v12.0.0 release notes
+- summary: wiki/sources/npm-cli-v12-0-0-release-notes.md
+- The owner approved this source as S411. It closes the gap from round 2.
+- touched: dependency-management, package-registry-security,
+  github-disrupting-supply-chain-attacks-npm-github-actions, overview, index

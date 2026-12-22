@@ -2,7 +2,7 @@
 title: Disrupting supply chain attacks on npm and GitHub Actions
 type: source
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 author: Greg Ose, Zachary Steindler
 date: 2026-07-28
 source_url: https://github.blog/security/supply-chain-security/disrupting-supply-chain-attacks-on-npm-and-github-actions/
@@ -57,7 +57,7 @@ GitHub describes attacks that start with a compromised maintainer account or a v
 ## Notable claims & data
 
 - The post names a "pattern of supply chain attacks" but gives no counts or incident names. Another source in the wiki may fill that gap.
-- The post gives no release date for npm v12. Later npm docs name version 12.2.0 ([[npm-trusted-publishing-npm-packages]]), so v12 is released. Check the npm release notes for the exact defaults.
+- The post gives no release date for npm v12. npm released v12.0.0 on 2026-07-08 with these defaults ([[npm-cli-v12-0-0-release-notes]]).
 
 ## Connections
 

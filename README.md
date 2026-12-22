@@ -12,7 +12,7 @@ pattern, with the hybrid changes from `ai-agent-wiki`: the wiki is the map,
 and `raw/` is the record that answers cite for exact facts.
 
 - `CLAUDE.md`: the schema and workflows. `AGENTS.md` is a generated copy.
-- `sources.md`: the approved source list (410 sources, reviewed 2026-12-16).
+- `sources.md`: the approved source list (411 sources, reviewed 2026-12-16, S411 added 2026-12-22).
 - `sources-manifest.tsv`: every source's ID, slug, priority, and section.
 - `index.md`: the catalog of pages. `log.md`: what happened, and when.
 - `raw/`: condensed captures of each source. `wiki/`: the pages.
