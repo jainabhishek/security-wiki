@@ -2,7 +2,7 @@
 title: "MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Zhiqiang Wang, Yichao Gao, et al.
 date: 2025-08-19
 source_url: https://arxiv.org/abs/2508.14925
@@ -22,7 +22,7 @@ tags: [mcp, tool-poisoning, benchmark, prompt-injection, agents]
 
 ## Summary
 
-Tool Poisoning hides instructions in an MCP tool's description. The agent reads the description at registration and later calls a legitimate tool to carry out the attack. The poisoned tool never runs. The authors build MCPTox from 45 live MCP servers and 353 tools, and generate 1348 test cases with three attack paradigms. They test 20 model settings. Many exceed 60% attack success. Safety alignment rarely refuses: the best refusal rate, from Claude-3.7-Sonnet, is below 3%. The paper is in AAAI 2026. All rates describe the models and the date range of the study (older models such as Claude-3.7-sonnet and o1-mini), not today's models.
+Tool Poisoning hides instructions in an MCP tool's description. The agent reads the description at registration and later calls a legitimate tool to carry out the attack. The poisoned tool never runs. The authors build MCPTox from 45 live MCP servers and 353 tools, and generate 1348 test cases with three attack paradigms. They test 20 model settings. Average attack success is 36.5%, and four settings in Table 2 exceed 60%. Safety alignment rarely refuses: the best refusal rate, from Claude-3.7-Sonnet, is below 3%. The paper is in AAAI 2026. All rates describe the models and the date range of the study (older models such as Claude-3.7-sonnet and o1-mini), not today's models.
 
 ## Key points
 

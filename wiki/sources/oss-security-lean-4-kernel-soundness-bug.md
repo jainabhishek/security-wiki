@@ -2,7 +2,7 @@
 title: "oss-security: Lean 4 kernel soundness bug, forging proofs via nested inductive projections"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: Jonathan Brossard
 date: 2026-08-02
 source_url: https://www.openwall.com/lists/oss-security/2026/08/02/1
@@ -38,7 +38,7 @@ Jonathan Brossard posted this advisory on 2026-08-02. It describes a kernel bug 
 
 ## Practical takeaways
 
-- If you rely on a Lean proof as evidence, record the Lean version and the checker used. For a proof checked before 2026-07-29, re-check it with `--trust=0` on a kernel with the fix.
+- If you rely on a Lean proof as evidence, record the Lean version and the checker used. For a proof checked with Lean v4.31.0 or earlier, or with a nightly before `nightly-2026-07-29`, re-check it with `--trust=0` on a kernel with the fix.
 - Treat Lean dependencies as code that runs at build time. Do not build or import untrusted Lean projects on a machine that holds secrets or signs proofs.
 - Do not count a second checker as full independence if it shares the same design flaw. Nanoda accepted the forged proof.
 - Add a `SECURITY.md` and private vulnerability reporting to any project whose output others rely on. The advisory notes that Lean had neither.

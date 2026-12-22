@@ -136,7 +136,11 @@ def check_duplicates():
 def main() -> int:
     pages = load_wiki()
     raw = load_raw()
-    index_text = INDEX_FILE.read_text(encoding="utf-8") if INDEX_FILE.exists() else ""
+    if not pages or not raw or not INDEX_FILE.exists():
+        # An empty wiki would pass every check, so refuse to report on one.
+        sys.exit(f"error: nothing to lint: {len(pages)} wiki page(s), "
+                 f"{len(raw)} raw file(s), index.md exists: {INDEX_FILE.exists()}")
+    index_text = INDEX_FILE.read_text(encoding="utf-8")
     slugs = {p["slug"].lower() for p in pages}
     source_pages = [p for p in pages if p["fm"].get("type") == "source"]
     source_slugs = {p["slug"].lower() for p in source_pages}

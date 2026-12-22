@@ -3,7 +3,7 @@ title: Dependabot
 type: entity
 subtype: product
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [github, dependencies, supply-chain, automation]
 ---
 
@@ -49,6 +49,6 @@ Dependabot opens two kinds of pull request. Security updates fix dependencies wi
 
 ## Contradictions / open questions
 
-- Cooldown length: GitHub's default is 3 days for version updates, and it exempts security updates ([[github-dependabot-version-updates]], living docs read 2026-12-16). OpenSSF suggests a minimum package age of 24 to 72 hours ([[openssf-what-dependency-firewall]]). The Secure Supply Chain Consumption Framework aims to patch exploited open-source vulnerabilities in under 72 hours ([[github-secure-supply-chain-consumption-framework]]). The sources treat these as different update types, and they are consistent.
+- Cooldown length: GitHub's default is 3 days for version updates, and it exempts security updates ([[github-dependabot-version-updates]], living docs read 2026-12-16). OpenSSF suggests a minimum package age of 24 to 72 hours ([[openssf-what-dependency-firewall]]). The Secure Supply Chain Consumption Framework aims to patch vulnerable open-source components in under 72 hours ([[github-secure-supply-chain-consumption-framework]]). The sources treat these as different update types, and they are consistent.
 - Lockfile status: GitHub listed the workflow dependency lockfile as roadmap on 2026-03-26 ([[github-what-s-coming-github-actions-2026-security]]). The docs read on 2026-12-16 describe it as available ([[github-workflow-dependency-lockfiles]]). The docs show no general availability date.
 - The sources give no current Dependabot version, because it is a hosted service.

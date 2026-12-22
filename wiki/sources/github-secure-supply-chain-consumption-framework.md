@@ -2,7 +2,7 @@
 title: "Secure Supply Chain Consumption Framework (S2C2F)"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 author: OpenSSF Supply Chain Integrity WG, S2C2F project (led by Microsoft staff)
 date: unknown
 source_url: https://github.com/ossf/s2c2f
@@ -39,7 +39,7 @@ S2C2F covers how an organization takes in open source: ingest, scan, inventory, 
 - Lock your package source configuration in the repo and use lock files (ENF-1).
 - Keep an automated inventory of dependencies, or generate SBOMs (INV-1), and write a short OSS incident plan (INV-2).
 - Turn on automated update pull requests and show vulnerability results in pull requests (UPD-2, UPD-3).
-- Set a patch target of 72 hours for exploited dependency vulnerabilities.
+- Set a patch target of 72 hours for vulnerable dependencies.
 - Do Level 4 (rebuild) only for your most critical dependencies.
 
 ## Entities

@@ -97,5 +97,21 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - Tools: `lint.py` gained the `evidence` check, and `model-scope` now covers
   superseded pages. `fetch_text.py` fails on a PDF with no text and reads the
   declared charset. `search.py` no longer crashes on a page with no body.
-- Known and not fixed, because `raw/` is immutable: a 16-word quote at
-  `raw/owasp-securing-agentic-applications-v2.md:26`.
+- Known and not fixed, because `raw/` is immutable: quotes of 15 words or
+  more at `raw/owasp-securing-agentic-applications-v2.md:26` (16 words),
+  `raw/andtruth-blog-ground-truth-what-program-verification.md:35` (20),
+  `raw/openai-auto-review.md:7` (16),
+  `raw/first-common-vulnerability-scoring-system-v4-0.md:34` (15),
+  `raw/aws-amazon-investing-lean-focused-research-organization.md:27` (15),
+  and `raw/meta-facebookresearch-code-proof.md:29` (15).
+
+## [2026-12-21] lint | Fixes from advisor round 2
+- The Lean re-check rule now depends on the Lean version, not on the date.
+- npm v12 is released. The pages no longer say that it is not shipped.
+- The S2C2F 72-hour aim covers all vulnerable open-source components, not
+  only exploited ones.
+- The Trivy cause in `software-supply-chain-security` now says "may have".
+  The page no longer says that six steps stop the attacks.
+- Tools: `lint.py` exits 1 on an empty wiki, `fetch_text.py` exits 1 when a
+  skipped tag never closes, and `search.py` matches whole title words.
+- Gap: the npm v12.0.0 release notes are not in the source list.

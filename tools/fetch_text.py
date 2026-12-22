@@ -131,6 +131,9 @@ def decode(raw: bytes, ctype: str = "") -> str:
 def html_to_text(raw: bytes, ctype: str = "") -> tuple[str, str]:
     p = TextParser()
     p.feed(decode(raw, ctype))
+    if p.skip:
+        sys.exit("error: a skipped tag (script, nav, footer, ...) never closes, "
+                 "so the text after it is lost; read the page another way")
     return html.unescape(p.title).strip(), p.text()
 
 

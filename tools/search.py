@@ -61,7 +61,7 @@ def bm25_search(query: str, docs: list[dict], limit: int) -> list[tuple[float, d
             idf = math.log(1 + (n - df[term] + 0.5) / (df[term] + 0.5))
             tf = counts[term]
             score += idf * (tf * (K1 + 1)) / (tf + K1 * (1 - B + B * dl / avgdl))
-        slug_title = (d["slug"] + " " + d["title"]).lower()
+        slug_title = set(tokenize(d["slug"] + " " + d["title"]))
         score += TITLE_BOOST * sum(1 for t in q_terms if t in slug_title)
         if score > 0:
             scored.append((score, d))

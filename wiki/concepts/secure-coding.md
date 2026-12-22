@@ -2,7 +2,7 @@
 title: Secure coding
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [secure-coding, owasp, asvs, cwe, ai-generated-code]
 ---
 
@@ -47,7 +47,7 @@ This checklist suits a software company of 20 to 200 people. It covers code you 
 8. **Use current cryptography.** Use TLS 1.2 or higher, Argon2, scrypt, yescrypt, or PBKDF2-HMAC-SHA-512 for passwords, and authenticated encryption. Avoid MD5, SHA1, and CBC. OWASP asks high-risk systems to be ready for post-quantum cryptography by the end of 2030 ([[owasp-top-10-2025]]). Session tokens need at least 128 bits of entropy ([[owasp-secure-code-review-cheat-sheet]]).
 9. **Fix your CI workflows too.** Move every `${{ github.event.* }}` value in a `run:` step into an `env:` variable first. Set `persist-credentials: false` on `actions/checkout`. Give each workflow the least `permissions:` ([[github-keeping-github-actions-workflows-secure-part-2]], [[github-secure-use-reference]]).
 10. **Turn rules into CI checks.** Enable CodeQL. Fail the build on string-built SQL and OS commands. Run secret scanning ([[cisa-product-security-bad-practices]], [[nist-guidelines-minimum-standards-developer-verification-software]]). Static analysis alone cannot find authentication, access control, or crypto-use problems, so keep human review ([[nist-guidelines-minimum-standards-developer-verification-software]]).
-11. **Use memory-safe languages for new code that parses untrusted input.** See [[memory-safety]] and [[secure-by-design]].
+11. **Use memory-safe languages for new code that parses untrusted input.** The pages that hold the sources are [[memory-safety]] and [[secure-by-design]].
 12. **Put your rules in the instruction files your AI assistants read.** Use `CLAUDE.md`, Copilot instructions, or Cursor rules. State rules such as parameterized queries only, authentication middleware on API endpoints, and no hardcoded secrets ([[anthropic-security-first-protecting-codebase]], [[openssf-security-focused-guide-ai-code-assistant-instructions]]). Copy only the lines that apply, because irrelevant lines can cause incorrect code ([[openssf-security-focused-guide-ai-code-assistant-instructions]]).
 13. **Do not rely on the instruction file as the control.** Enforce the rule in CI or a hook. The guides give no evidence that prose rules constrain an agent ([[anthropic-security-first-protecting-codebase]]). BaxBench found a generic security reminder helped reasoning models and not other models ([[arxiv-baxbench-can-llms-generate-correct-secure-backends]]).
 14. **Scan AI-written code before it merges.** GitHub runs CodeQL, an advisory check of new dependencies, and secret scanning on code from third-party coding agents by default ([[github-security-validation-third-party-coding-agents]]). Meta's CodeShield runs static analysis on model output before it reaches a user or a build ([[meta-codeshield-purple-llama]]).

@@ -2,7 +2,7 @@
 title: Proof trust base
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [trust-base, proof-checker, lean, kernel, axioms]
 ---
 
@@ -46,7 +46,7 @@ AI agents make cheating a daily risk. An early run of CryptoProver, with rules o
 ## What to do
 
 1. **Record the toolchain with every proof claim.** Write the Lean version, the checker and its version, the property, and the assumptions ([[lean-postmortem-kernel-soundness-bug-14576]]). Pin `lean-toolchain` in the repository ([[lean-verifying-imperative-programs-mvcgen]], [[meta-facebookresearch-code-proof]]).
-2. **Move to a Lean release with the kernel fix and re-check old proofs.** Re-check any proof made before 2026-07-29 with `--trust=0` on a fixed kernel ([[oss-security-lean-4-kernel-soundness-bug]]). Re-run Comparator-style checks on older artifacts ([[lean-postmortem-kernel-soundness-bug-14576]]).
+2. **Move to a Lean release with the kernel fix and re-check old proofs.** Re-check any proof that was checked with Lean v4.31.0 or earlier, or with a nightly before `nightly-2026-07-29`, whatever its date. Use `--trust=0` on a fixed kernel ([[oss-security-lean-4-kernel-soundness-bug]]). Re-run Comparator-style checks on older artifacts ([[lean-postmortem-kernel-soundness-bug-14576]]).
 3. **Run the four validation levels in rising strength.** (a) `lake build`, (b) `#print axioms`, (c) `lean4checker --fresh`, (d) `lake comparator --paranoid` ([[lean-validating-lean-proof]]). Add `lean4checker --fresh` to CI through the `lean-action` GitHub Action with `lean4checker: true` ([[lean-validating-lean-proof]]).
 4. **Fail on unexpected axioms.** Accept only `propext`, `Classical.choice`, and `Quot.sound`. Fail on `sorryAx` and on any custom or `_native` axiom unless you reviewed it ([[lean-validating-lean-proof]]). Fail on `debug.skipKernelTC` ([[arxiv-much-can-you-trust-lean-4-hardware]]).
 5. **Use an independent kernel for proofs you did not write.** Write the challenge file yourself in a trusted environment. Judge the submission with `lake comparator --paranoid`, which runs several kernels ([[lean-validating-lean-proof]]). Anneal supports replay on `nanoda` and `con-ron` for Lean v4.35.0 or later, as an opt-in flag ([[google-anneal-formal-verifier-rust-built-lean-4]]).

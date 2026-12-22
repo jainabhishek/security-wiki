@@ -62,7 +62,8 @@ Each point names its evidence label (see `CLAUDE.md`).
    [[mcp-security]].
 
 4. **AI now finds and fixes bugs at scale, and disclosure clocks are
-   shrinking.** Anthropic reports that outside firms assessed 1,752 Project
+   shrinking.** Anthropic reports that six outside firms, or Anthropic in a
+   few cases, assessed 1,752 Project
    Glasswing findings: 90.6% were true positives and 62.4% were high or
    critical ([[anthropic-project-glasswing-initial-update]],
    `vendor-measured`). Google Project Zero moves from a 90-day window to 60

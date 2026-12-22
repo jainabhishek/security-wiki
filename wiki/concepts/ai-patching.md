@@ -66,7 +66,7 @@ This checklist suits a company of 20 to 200 people.
 9. **Treat AI patch tools as untrusted code.** Pin the GitHub Action by commit SHA and set `persist-credentials: false` ([[openai-codex-security-github-action-readme]]). Cap cost per scan; the OpenAI examples use an estimated $5 limit ([[openai-github-openai-codex-security]]).
 10. **Respect the project's AI policy when you send patches upstream.** CodeMender in OSS-Fuzz skips projects that restrict AI code, and a project can opt out with the `disable_remediation` setting ([[google-ai-patches]], [[google-finding-fixing-reducing-maintainer-burden-automated-patches]]). Send a patch with tests, and say AI wrote it ([[anthropic-defending-code-reference-harness]], [[openssf-finding-fixing-software-vulnerabilities-ai-guide-developers]]).
 11. **Plan a fast path for emergency fixes.** Decide in advance how you ship a fix in hours: feature flags, filtering, alternate update channels, or hotpatching. Each has trade-offs ([[project-zero-fix-bug-fix]]). Release all supported versions together ([[openssf-finding-fixing-software-vulnerabilities-ai-guide-developers]]).
-12. **Track your own accept rate.** Count patches proposed, accepted, reverted, and later shown wrong. No source gives a baseline for a company-size codebase.
+12. **Track your own accept rate.** Count patches proposed, accepted, reverted, and later shown wrong. No source gives a baseline for a company-size codebase, so this step is the wiki's own advice.
 
 ## Evidence
 

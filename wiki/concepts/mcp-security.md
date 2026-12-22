@@ -2,7 +2,7 @@
 title: MCP security
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [mcp, tool-poisoning, agent-tools, oauth, supply-chain]
 ---
 
@@ -36,7 +36,7 @@ MCP is how agents reach email, tickets, databases, and code hosts. The reach of 
 **Measurements of the attack**
 
 - **Models follow poisoned descriptions.** MCPTox built 1348 test cases on 45 live MCP servers and 353 tools. It tested 20 model settings. Average attack success was 36.5%. The highest single setting reached 72.8%. The best refusal rate was below 3%. The study ran on 2025-era models and was published at AAAI 2026 ([[arxiv-mcptox-benchmark-tool-poisoning-attack-real-world]], `peer-reviewed`). Per-model rates are on the source page.
-- **Output filters do not transfer.** Payloads from tool-output injection benchmarks reach about 0% when moved into tool descriptions. Tool poisoning needs its own tests ([[arxiv-mcptox-benchmark-tool-poisoning-attack-real-world]]).
+- **Output-injection payloads do not transfer.** Payloads from tool-output injection benchmarks reach about 0% when moved into tool descriptions. Tool poisoning needs its own tests ([[arxiv-mcptox-benchmark-tool-poisoning-attack-real-world]]).
 - **Public servers carry flaws.** A scan of 1,899 open-source MCP servers (data as of 2025-06-01) found general vulnerabilities in 7.2%. Credential exposure was the most common at 3.6%. A tool poisoning scan found 5.5% in a sample of 73 completed scans ([[arxiv-model-context-protocol-first-glance-studying-security]], `preprint`).
 - **Exposed servers lack authentication.** A one-author study probed 414 live internet-facing servers in July 2026. It found that 91.8% (380 of 414) lacked OAuth. It counted 687 tool instances that advertise shell execution with no access control. It filed 68 GitHub Security Advisories. In three days, 41.6% of the confirmed servers (193 of 464) disappeared ([[arxiv-exposed-design-dynamic-security-assessment-internet-facing]], `preprint`).
 

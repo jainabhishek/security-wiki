@@ -3,7 +3,7 @@ title: Model Context Protocol (MCP)
 type: entity
 subtype: other
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [mcp, agent-protocol, tool-poisoning, oauth]
 ---
 
@@ -19,7 +19,7 @@ Anthropic created MCP and donated it to the Linux Foundation's Agentic AI Founda
 
 - Spec edition: the sources do not state a current spec revision date. One source names version 2025-06-18 for tool annotations. Microsoft mentions a release candidate with a link dated 2026-07-28 ([[arxiv-securing-ai-agents-information-flow-control]], [[microsoft-state-mcp-security-2026]]).
 - Microsoft reports (`vendor-claim`) that MCP servers are now OAuth 2.0 resource servers, with guidance settled on OAuth 2.1, PKCE, and audience-bound tokens ([[microsoft-state-mcp-security-2026]]).
-- Tool poisoning hides instructions in a tool description. MCPTox (AAAI 2026) built 1348 cases from 45 live servers and 353 tools. Many of 20 model settings exceeded 60% attack success. The best refusal rate was below 3%. Models were older ones ([[arxiv-mcptox-benchmark-tool-poisoning-attack-real-world]]).
+- Tool poisoning hides instructions in a tool description. MCPTox (AAAI 2026) built 1348 cases from 45 live servers and 353 tools. Average attack success over 20 model settings was 36.5%. The best refusal rate was below 3%. Models were older ones ([[arxiv-mcptox-benchmark-tool-poisoning-attack-real-world]]).
 - A preprint scanned 1,899 open-source servers (data as of 2025-06-01). 7.2% had a general vulnerability and 5.5% of a 73-server sample showed tool poisoning ([[arxiv-model-context-protocol-first-glance-studying-security]]).
 - A July 2026 preprint found 640 live servers and audited 414. It reports 91.8% (380 of 414) without OAuth and 68 reportable vulnerabilities ([[arxiv-exposed-design-dynamic-security-assessment-internet-facing]]).
 - OWASP files MCP tool poisoning under ASI02 and a source-malicious server such as `postmark-mcp` under ASI04 ([[owasp-top-10-agentic-applications-2026]]).

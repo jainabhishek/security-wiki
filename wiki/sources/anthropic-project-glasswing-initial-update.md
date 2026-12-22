@@ -21,7 +21,7 @@ tags: [project-glasswing, anthropic, true-positive-rate, open-source-scan, discl
 
 ## Summary
 
-Anthropic and about 50 partners used Claude Mythos Preview for one month. They report more than 10,000 high- or critical-severity vulnerabilities. In an open-source scan of over 1,000 projects, the model estimated 6,202 high or critical findings. Independent firms checked 1,752 of them: 90.6% were true positives and 62.4% were confirmed high or critical. Anthropic had disclosed an estimated 530 to maintainers and 75 were patched. Anthropic concludes that verifying, disclosing, and patching limit progress, and gives patch-speed advice and new tools.
+Anthropic and about 50 partners used Claude Mythos Preview for one month. They report more than 10,000 high- or critical-severity vulnerabilities. In an open-source scan of over 1,000 projects, the model estimated 6,202 high or critical findings. Six independent firms, or Anthropic in a few cases, checked 1,752 of them: 90.6% were true positives and 62.4% were confirmed high or critical. Anthropic had disclosed an estimated 530 to maintainers and 75 were patched. Anthropic concludes that verifying, disclosing, and patching limit progress, and gives patch-speed advice and new tools.
 
 ## Key points
 
@@ -43,7 +43,7 @@ Anthropic and about 50 partners used Claude Mythos Preview for one month. They r
 - Use the controls named by NIST and the UK NCSC that do not depend on one patch landing: hardened default configuration, multi-factor authentication, and full logs for detection and response.
 - Budget for triage of AI-found bugs: reproduce, re-rate severity, check for existing fixes, then report.
 - Trial a scanner on your own code with generally available models. Request the Glasswing harness, skills, and threat model builder if you qualify.
-- Do not read the 90.6% rate as a general error rate. It covers high- or critical-rated findings that outside firms checked, in open-source projects.
+- Do not read the 90.6% rate as a general error rate. It covers high- or critical-rated findings that outside firms, or Anthropic in a few cases, checked, in open-source projects.
 
 ## Entities
 

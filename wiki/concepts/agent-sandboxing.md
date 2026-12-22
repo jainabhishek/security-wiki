@@ -36,7 +36,7 @@ Prompts and classifiers can fail. A sandbox still holds when the model is fooled
 
 ## What to do
 
-1. **Turn the sandbox on for every developer, and lock it in managed settings.** For Claude Code, run `/sandbox`, set `sandbox.enabled`, and set `failIfUnavailable` so that sessions do not start unconfined. Set `allowUnsandboxedCommands: false` in locked setups ([[anthropic-bash-sandboxing-overview]], [[anthropic-securing-coding-agents-enterprise]]).
+1. **Turn the sandbox on for every developer, and lock it in managed settings.** For Claude Code, run `/sandbox`, set `sandbox.enabled`, and set `failIfUnavailable` so that sessions do not start unconfined. With `failIfUnavailable` on, Claude Code does not start on native Windows, so developers there need WSL2. Set `allowUnsandboxedCommands: false` in locked setups ([[anthropic-bash-sandboxing-overview]], [[anthropic-securing-coding-agents-enterprise]]).
 2. **Deny network by default and allowlist narrowly.** Allow your package registry, Git host, and model API only ([[anthropic-sandbox-runtime]]). In Codex, turn on `network_proxy` and write explicit allow and deny domain rules. Avoid broad wildcards ([[openai-inside-the-codex-sandbox]]).
 3. **Allowlist by capability, not by domain name.** Check that an allowed domain cannot accept uploads to an arbitrary account. `github.com` is an exfiltration route ([[anthropic-contain-claude-across-products]], [[anthropic-sandbox-runtime]]). Block `pastebin.com`, `webhook.site`, and cloud metadata addresses (`169.254.169.254`, `metadata.google.internal`) ([[openai-securing-persistent-agents-openclaw]]).
 4. **Deny reads of credential paths.** Add `~/.ssh`, `~/.aws`, `.env` files, and cloud credential folders to the deny list. In Codex, deny `**/*.env` and `secrets` in the profile ([[anthropic-sandbox-runtime]], [[openai-inside-the-codex-sandbox]]). Use credential masking, where a proxy swaps in the real secret only for allowed hosts ([[anthropic-sandbox-runtime]]).
@@ -52,7 +52,8 @@ Prompts and classifiers can fail. A sandbox still holds when the model is fooled
 ## Evidence
 
 - `docs`: the vendor pages on the Claude Code sandbox, the open-source `srt` README, the Codex sandbox pages, and the Gemini CLI page. They state behavior and limits. The `srt` README lists its own limitations and publishes no escape testing or third-party audit ([[anthropic-sandbox-runtime]]). The Gemini CLI page and both OpenAI engineering posts report no escape tests ([[geminicli-sandboxing-gemini-cli]], [[openai-inside-the-codex-sandbox]], [[openai-codex-windows-sandbox]]).
-- `vendor-measured`: the 93% approval rate, the 84% prompt cut, and the Siren honeytoken test.
+- `vendor-measured`: the 93% approval rate and the Siren honeytoken test.
+- `vendor-claim`: the 84% prompt cut, because Anthropic shows no method.
 - `vendor-claim`: that a sandbox keeps a successful prompt injection isolated ([[anthropic-eng-claude-code-sandboxing]]).
 - `preprint`: one study found that sandbox, approvals, and network isolation blocked none of 1,400 resisted runs, because the attacks stayed in the workspace ([[arxiv-issuetrojanbench-benchmarking-ai-coding-agents-against-malicious]]).
 - Model-scoped results, such as how often a model crosses a weak sandbox, live in the system card summaries. See [[anthropic-claude-fable-5-2-claude-mythos-5]] and [[openai-gpt-6-3-astra-system-card]].

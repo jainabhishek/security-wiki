@@ -3,7 +3,7 @@ title: Project Glasswing (Anthropic)
 type: entity
 subtype: other
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-21
 tags: [glasswing, anthropic, mythos, vulnerability-discovery, disclosure]
 models: ["Claude Mythos Preview"]
 as_of: 2026-12-16
@@ -20,7 +20,7 @@ Anthropic announced Glasswing with Claude Mythos Preview on 2026-04-07. It does 
 ## Key facts
 
 - Initial update (2026-05-22): about 50 partners found more than 10,000 high or critical bugs in one month. Anthropic names verifying, disclosing, and patching as the limit ([[anthropic-project-glasswing-initial-update]]).
-- Open-source scan of over 1,000 projects: 6,202 of 23,019 estimated findings were high or critical. Independent firms checked 1,752: 90.6% were true positives and 62.4% were confirmed high or critical ([[anthropic-project-glasswing-initial-update]]).
+- Open-source scan of over 1,000 projects: 6,202 of 23,019 estimated findings were high or critical. Six independent firms, or Anthropic in a few cases, checked 1,752: 90.6% were true positives and 62.4% were confirmed high or critical ([[anthropic-project-glasswing-initial-update]]).
 - Disclosure funnel: about 530 disclosed, 75 patched, 65 with public advisories. A high or critical bug took about two weeks to patch ([[anthropic-project-glasswing-initial-update]]).
 - Mozilla: 271 Firefox 150 bugs found and fixed ([[anthropic-project-glasswing-initial-update]]).
 - Expansion (2026-06-02): about 150 more organizations in over 15 countries. Anthropic forecasts that other companies will hold Mythos-class models within 6 to 12 months ([[anthropic-expanding-project-glasswing]]).
