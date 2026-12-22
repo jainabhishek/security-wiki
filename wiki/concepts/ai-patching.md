@@ -2,7 +2,7 @@
 title: AI patching
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [ai, patching, remediation, benchmarks, code-review]
 ---
 
@@ -58,7 +58,7 @@ This checklist suits a company of 20 to 200 people.
    - a rerun of the original analysis, such as CodeQL on the original alert ([[github-agentic-autofix-code-scanning-alerts-public-preview]]);
    - a short fuzzing run with the original harness ([[engineering-introducing-autopatchbench-benchmark-ai-powered-security-f]]);
    - a variant check: PoC variants and sibling code ([[openssf-finding-fixing-software-vulnerabilities-ai-guide-developers]]).
-4. **Move the PoC to a newer or changed version of the code when you evaluate a tool.** PatchBench bugs whose real fix lies outside the crash stack. 81% of one top agent's patches edit a crash-stack function, and 64% still do so when the true fix lies elsewhere ([[arxiv-patchbench-evaluating-ai-agents-vulnerability-patching]]).
+4. **Move the PoC to a newer or changed version of the code when you evaluate a tool.** PatchBench uses bugs whose real fix lies outside the crash stack, and moves each bug into a newer version of the code. 81% of one top agent's patches edit a crash-stack function, and 64% still do so when the true fix lies elsewhere ([[arxiv-patchbench-evaluating-ai-agents-vulnerability-patching]]).
 5. **Look for "hide the crash" patches during review.** Examples: a null check at the crash site, or code removal. Meta saw these more often on retries, and verification caught most ([[engineering-introducing-autopatchbench-benchmark-ai-powered-security-f]]). CyberGym-E2E also finds a small share of passing patches are shallow guards ([[arxiv-cybergym-e2e-scalable-real-world-benchmark-ai]]).
 6. **Confirm the fix on the merged revision.** Before you mark a finding Fixed, check that the original attack path fails on the merged code ([[openai-daybreak-defense-factory]], [[openai-codex-security]]).
 7. **Prefer a bug-class fix over single patches when you can.** Meta wraps unsafe Android APIs in secure-by-default frameworks and uses an LLM loop with a retry limit of five to migrate call sites. A person reviews each submitted patch ([[engineering-ai-transforming-adoption-secure-default-mobile-frameworks]]). Meta admits wrong-scope and wrong-syntax errors still occur ([[engineering-ai-transforming-adoption-secure-default-mobile-frameworks]]).

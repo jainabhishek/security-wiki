@@ -190,3 +190,15 @@ Event types: `ingest`, `query`, `lint`, `schema`.
   `raw/anthropic-development-containers.md:11` repeats a 19-word run of its
   source.
 - The review ran on Opus. It gave no green light.
+
+## [2026-12-22] lint | Fixes from the second advisor loop, round 3
+- Untrusted repositories now need a disposable VM, or a container with no
+  credentials and an egress limit. Anthropic says to use dev containers only
+  with trusted repositories.
+- With the HIPAA configuration, Claude Code starts in auto mode from v2.1.326.
+  `agent-permissions-and-approvals` records the conflict with the older guide.
+- The CISA attestation form is no longer described as required.
+- Smaller fixes: the PatchBench sentence, the Node versions for npm v12, the
+  "about 530" counts, the secret scanning rule, and the honeytoken test scope.
+- `tools/wikilib.py` now stops on a file that is not valid UTF-8, and names it.
+- The review ran on Opus. It gave no green light, so the loop ended.

@@ -3,7 +3,7 @@ title: Claude Code
 type: entity
 subtype: product
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 models: ["Claude Sonnet 4.6"]
 as_of: 2026-12-16
 tags: [claude-code, anthropic, coding-agent, permissions, sandbox]
@@ -21,7 +21,7 @@ Claude Code decides whether each tool call runs by a permission mode, permission
 
 - Version: the docs read on 2026-12-16 name versions up to v2.1.346 (the hooks and permission-mode pages). No release date is stated for it ([[anthropic-hooks-reference]], [[anthropic-choose-permission-mode]]).
 - Six modes: `default` (Manual), `acceptEdits`, `plan`, `auto`, `dontAsk`, `bypassPermissions` ([[anthropic-choose-permission-mode]]).
-- Auto mode is the built-in starting mode for interactive terminal and VS Code sessions from v2.1.283 ([[anthropic-choose-permission-mode]], [[anthropic-security]]). Manual stays the default for headless `claude -p`, the Agent SDK, and the HIPAA configuration ([[anthropic-securing-coding-agents-enterprise]]).
+- Auto mode is the built-in starting mode for interactive terminal and VS Code sessions from v2.1.283 ([[anthropic-choose-permission-mode]], [[anthropic-security]]). Manual stays the default for headless `claude -p` and the Agent SDK ([[anthropic-securing-coding-agents-enterprise]]). With the HIPAA configuration, sessions start in auto mode from v2.1.326, and in Manual for v2.1.285 to v2.1.325 ([[anthropic-choose-permission-mode]]).
 - A classifier reviews actions that no rule resolves. After 3 blocks in a row or 20 in total, auto mode pauses ([[anthropic-choose-permission-mode]]). Anthropic says auto mode "reduces permission prompts but does not guarantee safety" ([[anthropic-choose-permission-mode]]).
 - Rule order is deny, then ask, then allow. Deny rules hold in every mode. A Bash rule matches text, not the program ([[anthropic-configure-permissions]]).
 - The sandbox is off until `/sandbox`. Anthropic states it is not a security boundary, because Claude can request an unsandboxed rerun ([[anthropic-bash-sandboxing-overview]]).

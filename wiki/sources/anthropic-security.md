@@ -2,7 +2,7 @@
 title: "Security (Claude Code docs)"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: Anthropic
 date: living (read 2026-12-16)
 source_url: https://code.claude.com/docs/en/security
@@ -43,7 +43,7 @@ The page says a session's permission mode decides what Claude Code does without 
 
 1. Roll out managed settings to every developer machine. Share a reviewed permission configuration through version control.
 2. Turn on Bash sandboxing (`/sandbox`) and require it by policy. Do not rely on the working directory boundary.
-3. Run Claude Code inside a dev container or VM for repositories you do not trust.
+3. Use a virtual machine for scripts and tool calls that touch untrusted content. For extra isolation around sensitive code, run Claude Code in the sandbox runtime or a dev container.
 4. Add deny rules for `curl` and `wget` where you need them blocked, and use sandbox network isolation for real enforcement.
 5. Use managed MCP configuration to allow only approved servers. Review plugins and connectors, not only `.mcp.json`.
 6. Add a `ConfigChange` hook that logs or blocks settings changes during sessions.

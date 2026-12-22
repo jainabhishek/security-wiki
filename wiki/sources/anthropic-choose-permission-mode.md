@@ -2,7 +2,7 @@
 title: Choose a permission mode (Claude Code docs)
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: Anthropic
 date: living page (read 2026-12-16)
 source_url: https://code.claude.com/docs/en/permission-modes
@@ -26,6 +26,7 @@ The page defines six modes: `default` (Manual), `acceptEdits`, `plan`, `auto`, `
 
 ## Key points
 
+- From v2.1.283, auto mode is the built-in starting mode for interactive terminal and VS Code sessions. With the HIPAA configuration, sessions start in auto mode from v2.1.326, and in Manual for v2.1.285 to v2.1.325.
 - Deny rules block in every mode. Allow rules do nothing in `bypassPermissions`.
 - Some actions are never auto-approved in any mode: `ask` rules, tools needing user interaction, first file transfer to most connectors, and recognized critical-path `rm` and `rmdir`.
 - A checked-in `.claude/settings.json` cannot start a session in `auto` or `bypassPermissions`. Cloud sessions also ignore `bypassPermissions` and `dontAsk` from settings files.

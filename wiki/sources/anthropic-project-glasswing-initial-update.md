@@ -2,7 +2,7 @@
 title: "Project Glasswing: An initial update"
 type: source
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 author: Anthropic
 date: 2026-05-22
 source_url: https://www.anthropic.com/news/glasswing-initial-update
@@ -56,7 +56,7 @@ Anthropic and about 50 partners used Claude Mythos Preview for one month. They r
 ## Notable claims & data
 
 - Most figures are Anthropic's. The 90.6% and 62.4% rates come from checks by six independent security firms (and Anthropic in a few cases) on a subset of 1,752 findings. Anthropic chose the subset process, and the 3,900 projection assumes the same rates hold for the rest.
-- 530 disclosed and 75 patched. Anthropic says these counts may undercount patches that land without advisories.
+- About 530 high or critical bugs disclosed and 75 patched. Anthropic says these counts may undercount patches that land without advisories.
 - Partner results (Cloudflare, Mozilla, XBOW, UK AISI) are reported by those parties and cited by Anthropic. Their primary pages were not read.
 - The page names the model "Claude Mythos Preview". It is not generally available, so outsiders cannot repeat the results.
 - The manifest URL points to anthropic.com/research/glasswing-initial-update. The page read lives at anthropic.com/news/glasswing-initial-update, and other Anthropic posts link the research path.
