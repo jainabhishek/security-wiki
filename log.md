@@ -187,3 +187,28 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - The Project Zero overlap now gives both figures: 25% in production and 60%
   in an experiment.
 - The review ran on Opus. It gave no green light.
+
+## [2026-12-22] lint | Fixes from the second advisor loop, round 2
+- The 2026 CWE Top 25 gives equal weight to KEV and EPSS, not to exploitation
+  evidence and frequency.
+- The dev container advice now covers only the credentials of Claude Code, and
+  says never to write a credential value in `devcontainer.json`.
+- DARPA's patch rate of 68% matches 43 of all 63 bugs, not 43 of 54 found. The
+  pages now say so.
+- `pdftext.swift` exits 2 on an empty page range.
+- Known and not fixed, because `raw/` is immutable:
+  `raw/anthropic-development-containers.md:11` repeats a 19-word run of its
+  source.
+- The review ran on Opus. It gave no green light.
+
+## [2026-12-22] lint | Fixes from the second advisor loop, round 3
+- Untrusted repositories now need a disposable VM, or a container with no
+  credentials and an egress limit. Anthropic says to use dev containers only
+  with trusted repositories.
+- With the HIPAA configuration, Claude Code starts in auto mode from v2.1.326.
+  `agent-permissions-and-approvals` records the conflict with the older guide.
+- The CISA attestation form is no longer described as required.
+- Smaller fixes: the PatchBench sentence, the Node versions for npm v12, the
+  "about 530" counts, the secret scanning rule, and the honeytoken test scope.
+- `tools/wikilib.py` now stops on a file that is not valid UTF-8, and names it.
+- The review ran on Opus. It gave no green light, so the loop ended.

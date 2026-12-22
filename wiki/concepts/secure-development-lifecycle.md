@@ -2,7 +2,7 @@
 title: Secure development lifecycle
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [sdlc, ssdf, governance, process, devsecops]
 ---
 
@@ -30,7 +30,7 @@ Edition status as of 2026-12-16:
 
 A company that sells software has to show how it builds it. Buyers, regulators, and attackers all test the process, not only the product.
 
-- The US government requires a producer to attest that it "presently makes consistent use of" four groups of SSDF-derived practices. The groups cover secure environments, trusted source code supply chains, provenance, and automated vulnerability checks with a disclosure program ([[cisa-secure-software-development-attestation-form]]). A false statement may violate 18 U.S.C. 1001 ([[cisa-secure-software-development-attestation-form]]).
+- The CISA form asks a producer to attest that it "presently makes consistent use of" four groups of SSDF-derived practices. The groups cover secure environments, trusted source code supply chains, provenance, and automated vulnerability checks with a disclosure program ([[cisa-secure-software-development-attestation-form]]). Under OMB M-26-05, agencies may choose to use the form. A false statement may violate 18 U.S.C. 1001 ([[cisa-secure-software-development-attestation-form]]).
 - The UK Software Security Code of Practice lists 14 principles in four themes. Principle 1.1 asks a vendor to follow a secure development framework. The code says it reflects the SSDF and the EU Cyber Resilience Act ([[gov-software-security-code-practice]]).
 - NIST SP 800-204D names SOLORIGATE (SolarWinds) and Log4Shell as its examples of supply chain failure, and it maps pipeline controls to SSDF tasks ([[nist-sp-800-204d-strategies-integration-software-supply]]).
 - Code volume now strains the process. Anthropic reports that its engineers ship on average 8x as much code per quarter as in 2021 to 2025, and that Claude writes about 80% of the code it merges (`vendor-claim`) ([[anthropic-securing-ai-native-sdlc]]).

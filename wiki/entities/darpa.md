@@ -3,7 +3,7 @@ title: DARPA
 type: entity
 subtype: org
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 tags: [government, aixcc, formal-methods, provers]
 ---
 
@@ -18,7 +18,7 @@ DARPA ran AIxCC, a contest for AI systems that find and patch bugs in open-sourc
 ## Key facts
 
 - AIxCC final prizes: Team Atlanta $4 million, Trail of Bits $3 million, Theori $1.5 million ([[darpa-ai-cyber-challenge-marks-pivotal-inflection-point]]).
-- Final round: teams found 54 of 63 synthetic vulnerabilities (86%) and patched 43 (68% of those found). DARPA corrected the count from 70 to 63 ([[darpa-ai-cyber-challenge-marks-pivotal-inflection-point]]).
+- Final round: teams found 54 of 63 synthetic vulnerabilities (86%) and patched 43. DARPA gives a patch rate of 68% of the bugs found, but 43 of 54 is about 80%, and 43 of all 63 is 68%. DARPA corrected the count from 70 to 63 ([[darpa-ai-cyber-challenge-marks-pivotal-inflection-point]]).
 - The 2024 semifinal rates were 37% found and 25% patched ([[darpa-ai-cyber-challenge-marks-pivotal-inflection-point]]).
 - Teams also found 18 real vulnerabilities and wrote 11 patches for real bugs. DARPA reports an average cost of about $152 per task ([[darpa-ai-cyber-challenge-marks-pivotal-inflection-point]]).
 - Anthropic, Google, and OpenAI each gave $350,000 in LLM credits ([[darpa-ai-cyber-challenge-marks-pivotal-inflection-point]]).
@@ -47,4 +47,4 @@ DARPA ran AIxCC, a contest for AI systems that find and patch bugs in open-sourc
 ## Contradictions / open questions
 
 - Contest size: DARPA lists $4M, $3M, and $1.5M for the top three prizes ([[darpa-ai-cyber-challenge-marks-pivotal-inflection-point]], 2025-08-08). Microsoft calls the contest a "$29.5 million challenge" ([[microsoft-defense-ai-speed-microsoft-s-new-multi]], 2026-05-12). The pages do not explain the gap. A capture report also noted a "$6 million" figure for Team Atlanta in [[microsoft-3-lessons-frontier-ai-vulnerability-research]]. The raw file has no such figure.
-- Patch quality: DARPA reports 68% of found bugs patched. The survey reports that many patches that pass checks are wrong ([[arxiv-sok-darpa-s-ai-cyber-challenge-competition]], 2026-02-07).
+- Patch quality: DARPA reports a patch rate of 68%, which matches 43 of all 63 bugs. The survey reports that many patches that pass checks are wrong ([[arxiv-sok-darpa-s-ai-cyber-challenge-competition]], 2026-02-07).

@@ -2,7 +2,7 @@
 title: Secure coding
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [secure-coding, owasp, asvs, cwe, ai-generated-code]
 ---
 
@@ -26,7 +26,7 @@ Secure coding differs from [[secure-by-design]]. Secure coding asks each develop
 
 - Access control and injection hold the most volume. In the Top 10:2025, A01 Broken Access Control has 40 CWEs and 1,839,701 occurrences. A05 Injection has 62,445 CVEs ([[owasp-top-10-2025]]).
 - The 2026 CWE Top 25 puts cross-site scripting first (score 44.24, 7,945 CVEs), OS command injection second (44.19, 16 in the KEV catalog), and SQL injection third (39.93) ([[mitre-2026-cwe-top-25-most-dangerous-software]]).
-- Authentication and access control weaknesses rose. CWE-306 (missing authentication) went from rank 21 to 4, and CWE-284 went from 19 to 5 ([[mitre-2026-cwe-top-25-most-dangerous-software]]). MITRE now weighs exploitation evidence (KEV count and EPSS) as much as frequency and severity ([[mitre-2026-cwe-top-25-key-insights]]).
+- Authentication and access control weaknesses rose. CWE-306 (missing authentication) went from rank 21 to 4, and CWE-284 went from 19 to 5 ([[mitre-2026-cwe-top-25-most-dangerous-software]]). MITRE now adds exploitation evidence to frequency and severity. The KEV count and the average EPSS score get equal weight with each other ([[mitre-2026-cwe-top-25-key-insights]]).
 - Software supply chain failures became A03 in the Top 10:2025. They have only 6 CWEs and 11 CVEs but the highest average exploit score (8.17) ([[owasp-top-10-2025]]).
 - AI assistants write much of the code. Anthropic reports that Claude writes about 80% of the code merged into its codebase (`vendor-claim`) ([[anthropic-securing-ai-native-sdlc]]). The studies below measure whether that code is safe.
 - Old studies found a problem. A 2021 test of Copilot found 40.73% of 1,689 programs vulnerable across 89 scenarios (`peer-reviewed`) ([[arxiv-asleep-keyboard-assessing-security-github-copilot-s]]). A 2022 user study of 47 people found that the assistant group wrote less secure code on four of five tasks and trusted its code more (`peer-reviewed`) ([[arxiv-do-users-write-more-insecure-code-ai]]).

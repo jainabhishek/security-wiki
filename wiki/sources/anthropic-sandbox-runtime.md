@@ -2,7 +2,7 @@
 title: sandbox-runtime (srt)
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: Anthropic
 date: 2026-12-16 (repository read; last push per manifest)
 source_url: https://github.com/anthropics/sandbox-runtime
@@ -46,7 +46,7 @@ tags: [sandbox, srt, bubblewrap, seatbelt, egress-allowlist, mcp, anthropic]
 - Install `srt` globally, outside the project tree.
 - Use `credentials` masking for API keys the agent needs to call allowed hosts, so the agent never reads the real value.
 - Treat a broad domain such as `github.com` as an exfiltration route. Narrow it with the request rules (`allowWrite`, `denyWrite` with paths, which need `tlsTerminate`) where you can.
-- Treat the Windows backend as alpha. Use a VM or dev container there for untrusted work.
+- Treat the Windows backend as alpha. Use a VM there for untrusted work.
 
 ## Entities
 

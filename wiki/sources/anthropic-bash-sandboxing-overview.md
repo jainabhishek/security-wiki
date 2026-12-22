@@ -2,7 +2,7 @@
 title: "Bash sandboxing overview (Claude Code docs)"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: Anthropic
 date: living (read 2026-12-16)
 source_url: https://code.claude.com/docs/en/sandboxing
@@ -41,7 +41,7 @@ The sandbox is off by default. When on, shell commands from the Bash, PowerShell
 
 1. Turn on `/sandbox` for every developer, and require it for the team through managed settings.
 2. Add deny rules for credential files that sandboxed commands can read, such as `~/.ssh` and cloud credential folders.
-3. Use a dev container or VM when you open untrusted repositories, since the sandbox does not hold against a malicious repository.
+3. Use a container or virtual machine when you open untrusted repositories, since the sandbox does not hold against a malicious repository.
 4. In auto mode, watch for unsandboxed reruns. Do not add allow rules that approve unsandboxed commands.
 5. Do not use `bypassPermissions` mode outside a throwaway VM.
 6. Remember that hooks and local MCP servers have your full access. Review them like code you run.
@@ -57,7 +57,7 @@ The sandbox is off by default. When on, shell commands from the Bash, PowerShell
 
 ## Notable claims & data
 
-- Anthropic states the sandbox "isn't a security boundary" (`docs`). This is a vendor limit statement and matches the guidance on [[anthropic-security]] to use VMs or dev containers.
+- Anthropic states the sandbox "isn't a security boundary" (`docs`). This is a vendor limit statement and matches the guidance on [[anthropic-security]] to use virtual machines for untrusted content. The dev container page is stricter: it says to use dev containers only with trusted repositories ([[anthropic-development-containers]]).
 - The page lists an AppArmor profile for Ubuntu on a separate troubleshooting page (not captured).
 
 ## Connections

@@ -2,7 +2,7 @@
 title: "The enterprise guide to securing coding agents"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: unknown (no byline; quotes Jason Clinton and Patrick Collison)
 date: 2026-11-23
 source_url: https://claude.com/resources/articles/enterprise-guide-to-securing-coding-agents
@@ -43,7 +43,7 @@ Salesforce reports, after standardizing on Claude Code, 79% more pull requests m
 - Gray Swan indirect-injection benchmark (up to 15 attempts per scenario), probes off: Claude Opus 5.5 1.0%, Claude Fable 5.2 4.1%.
 - Injection probes (November 2026 system card, 40 scenarios with 200 attempts each, Gray Swan Shade): Fable 5.2 attack success 89.8% to 28.2% with probes on; Opus 5.5 54.6% to 11.1%.
 - Auto mode (Trajectory Labs, July 2026, agents public as of 2026-07-17): 0 of 720 attempts worked for each of Fable 5, Opus 5, and Sonnet 5. GPT-5.6 Sol in Codex: 5.83% in automated review mode, 19.03% in full-access mode. Tests covered agents only, not browser extensions.
-- Auto mode is the start mode on all plans. Manual stays the default for headless `claude -p`, the Agent SDK, and the HIPAA configuration.
+- Auto mode is the start mode on all plans. Manual stays the default for headless `claude -p`, the Agent SDK, and the HIPAA configuration. The permission-mode page differs on HIPAA: it says auto mode from v2.1.326 ([[anthropic-choose-permission-mode]]).
 - August 2026 study: 1,053 testers caught 13.6% of dangerous commands; auto mode blocked 89%.
 - Rule for human approval: require it when the action is irreversible and one mistake costs more than reviewing every instance. Examples: production database migrations, IAM changes and credential rotation, infrastructure definition edits.
 

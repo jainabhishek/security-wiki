@@ -108,11 +108,19 @@ def _doc(path: Path, scope: str, text: str) -> dict:
     }
 
 
+def _read(path: Path) -> str:
+    """Read a file as strict UTF-8, and name the file if it is not."""
+    try:
+        return path.read_text(encoding="utf-8")
+    except UnicodeDecodeError as err:
+        raise ValueError(f"{path} is not valid UTF-8: {err}") from err
+
+
 def load_wiki() -> list[dict]:
     if not WIKI_DIR.exists():
         return []
     return [
-        _doc(p, "wiki", p.read_text(encoding="utf-8", errors="replace"))
+        _doc(p, "wiki", _read(p))
         for p in sorted(WIKI_DIR.rglob("*.md"))
     ]
 
@@ -126,7 +134,7 @@ def load_raw() -> list[dict]:
             continue
         if RAW_SKIP_DIRS & set(p.relative_to(RAW_DIR).parts[:-1]):
             continue
-        docs.append(_doc(p, "raw", p.read_text(encoding="utf-8", errors="replace")))
+        docs.append(_doc(p, "raw", _read(p)))
     return docs
 
 
