@@ -2,7 +2,7 @@
 title: "MCPTox: A Benchmark for Tool Poisoning Attack on Real-World MCP Servers"
 type: source
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 author: Zhiqiang Wang, Yichao Gao, et al.
 date: 2025-08-19
 source_url: https://arxiv.org/abs/2508.14925
@@ -62,5 +62,5 @@ Tool Poisoning hides instructions in an MCP tool's description. The agent reads 
 ## Connections
 
 - Measures the attack that [[microsoft-taxonomy-failure-modes-agentic-ai-systems-v2]] calls MCP/plugin abuse.
-- Pairs with [[arxiv-model-context-protocol-first-glance-studying-security]], which found 5.5% of 1,899 public MCP servers with tool poisoning.
+- Pairs with [[arxiv-model-context-protocol-first-glance-studying-security]], which found tool poisoning in 5.5% of the 73 servers that its scan completed.
 - Microsoft's [[microsoft-protecting-against-indirect-prompt-injection-attacks-mcp]] describes the same attack and its defenses.

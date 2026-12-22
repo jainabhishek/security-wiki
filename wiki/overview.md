@@ -16,7 +16,7 @@ infrastructure, model training, and compliance certification are out of scope.
 
 The wiki holds 430 source pages, 44 concept pages, and the entity pages
 for organizations, standards, products, and proof tools. Start with the
-concept pages below. Each concept page ends with a numbered "What to do" list
+concept pages below. Each concept page has a numbered "What to do" list
 for a company of this size. Most steps cite a source, and a few are the wiki's
 own advice.
 

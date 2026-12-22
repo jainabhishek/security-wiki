@@ -2,7 +2,7 @@
 title: Agent permissions and approvals
 type: concept
 created: 2026-12-16
-updated: 2026-12-21
+updated: 2026-12-22
 tags: [ai-agents, permissions, approvals, auto-mode, least-agency]
 ---
 
@@ -44,13 +44,13 @@ People approve almost everything they see. Anthropic reports that users approved
 7. **Fail closed in hooks.** In Claude Code, exit code `2` blocks. Other non-zero exits do not, unless you set `onFailure: "block"`. Set `allowManagedHooksOnly` so that user, project, and plugin hooks cannot replace yours ([[anthropic-hooks-reference]], [[owasp-ai-agent-security-cheat-sheet]]).
 8. **Bind each approval to the exact action.** The binding covers actor, tool, target, parameters, and expiry. Consume it once. If the arguments change, ask again ([[owasp-ai-agent-security-cheat-sheet]], [[openai-guardrails-human-review]]). Show the full tool call in the approval step, not a summary ([[microsoft-state-mcp-security-2026]]).
 9. **Cut prompts that do not matter, so the ones left do.** Use a sandbox, plan review for long tasks, and read-only commands on an allowlist (`gh pr view`, `kubectl get`) ([[anthropic-trustworthy-agents-practice]], [[openai-running-codex-safely]]). Prompts that people approve without reading give no protection.
-10. **For CI, deny what is not listed.** Use `claude -p --permission-mode dontAsk --allowedTools "Bash(npm test)" "Read"`, or `permissions.denyInsteadOfPrompting`. For Codex, use `--sandbox read-only --ask-for-approval never`. Expect `claude -p` to end after repeated denials ([[anthropic-choose-permission-mode]], [[anthropic-configure-permissions]], [[openai-agent-approvals-security]], [[anthropic-eng-claude-code-auto-mode]]).
+10. **For CI, deny what is not listed.** Use `claude -p --permission-mode dontAsk --allowedTools "Bash(npm test)" "Read"`, or `permissions.denyInsteadOfPrompting`. For Codex, use `--sandbox read-only --ask-for-approval never`. Set a job timeout, because in auto mode `claude -p` keeps working after repeated blocks. With `permissions.denyInsteadOfPrompting`, the turn ends after 20 consecutive blocks ([[anthropic-choose-permission-mode]], [[anthropic-configure-permissions]], [[openai-agent-approvals-security]], [[anthropic-eng-claude-code-auto-mode]]).
 11. **Review denials before you widen permissions.** Check Codex `~/.codex/sessions` and Claude Code classifier denials. Log escalation rate, rejection rate, and overrides, and alert on repeated denials ([[openai-auto-review]], [[openai-auto-review-agent-actions-without-synchronous-human]]).
 12. **Gate who can start an agent.** Only users with write access should trigger it on issues. Bots need explicit listing ([[anthropic-claude-code-github-actions]], [[github-s-agentic-security-principles-make-ai]]).
 
 ## Evidence
 
-- `docs`: all setting names, precedence rules, and limits. Anthropic documents the permission engine and states its limits plainly ([[anthropic-configure-permissions]], [[anthropic-choose-permission-mode]]). Versions matter: the page names gates from v2.1.172 to v2.1.349.
+- `docs`: all setting names, precedence rules, and limits. Anthropic documents the permission engine and states its limits plainly ([[anthropic-configure-permissions]], [[anthropic-choose-permission-mode]]). Versions matter: the page names gates from v2.1.172 to v2.1.346.
 - `vendor-measured`: the classifier error rates, the 13.6% against 89% study, and the approval rates. Anthropic funded or ran these tests. OpenAI reports its own Auto-review recall on synthetic data that is not public ([[openai-auto-review-agent-actions-without-synchronous-human]]).
 - `vendor-claim`: the customer figures, including a claim of 9 times longer runs between interruptions with no method ([[anthropic-auto-mode-production]]).
 - `preprint`: attack studies that show allowlists and prompts failing ([[arxiv-ai-my-shell-demystifying-prompt-injection-attacks]]).
@@ -76,6 +76,7 @@ People approve almost everything they see. Anthropic reports that users approved
 - **Rules as a boundary.** Anthropic says `autoMode` rules are additive and "not a hard policy boundary", and that `permissions.deny` is the hard boundary ([[anthropic-configure-auto-mode]]). A developer `allow` entry can override a managed `soft_deny` entry.
 - **Do approvals and sandboxes stop attacks?** The IssueTrojanBench preprint (2026-07-22) reports that approvals stopped none of 1,400 resisted runs, since the actions stayed inside the workspace ([[arxiv-issuetrojanbench-benchmarking-ai-coding-agents-against-malicious]]). Vendors present approvals as a control. See [[coding-agent-security]].
 - **Denial limits differ by vendor.** Claude Code pauses auto mode after 3 blocks in a row or 20 in total ([[anthropic-choose-permission-mode]]). Codex stops a turn after 3 consecutive denials or 10 in the last 50 reviews, and after the first denial for cybersecurity models ([[openai-auto-review]]).
+- **Does `claude -p` stop after repeated blocks?** Anthropic's post of March 2026 says that the process ends ([[anthropic-eng-claude-code-auto-mode]]). The docs read on 2026-12-16 say that it keeps working, unless `permissions.denyInsteadOfPrompting` is on ([[anthropic-choose-permission-mode]]). This page follows the newer docs.
 - **Naming.** The Codex approvals page says "GPT-6 Astra" for safety monitoring, and the system card is for GPT-6.3 Astra. The pages do not say the names match ([[openai-agent-approvals-security]], [[openai-gpt-6-3-astra-system-card]]).
 - **Retired setting.** `approval_policy = "untrusted"` is retired in Codex and can block startup ([[openai-agent-approvals-security]]). Copy no old configs.
 - **Gaps.** No source gives an independent false-negative rate for any automatic reviewer.

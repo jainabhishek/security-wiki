@@ -2,14 +2,14 @@
 title: Concise Guide for Developing More Secure Software
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: OpenSSF Best Practices Working Group
 date: 2023-06-14
 source_url: https://best.openssf.org/Concise-Guide-for-Developing-More-Secure-Software
 source_path: raw/openssf-concise-guide-developing-more-secure-software.md
 source_id: S012
 publisher: OpenSSF Best Practices WG
-evidence: docs
+evidence: community-guide
 edition: Living page; byline 2023-06-14, text edited after 2024 (mentions polyfill.io 2024 and cooldowns)
 status:
 tags: [openssf, developer-checklist, dependencies, cooldown, signing, sbom]

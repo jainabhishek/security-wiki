@@ -140,6 +140,15 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - touched: dependency-management, package-registry-security,
   github-disrupting-supply-chain-attacks-npm-github-actions, overview, index
 
+## [2026-12-22] lint | Fixes from the fourth advisor review
+- The npm advice now says not to combine `ignore-scripts=true` with npm v12
+  approvals. The npm v12 config docs were read live and are not captured.
+- `claude -p` in auto mode keeps working after repeated blocks. The page said
+  that it stops. The older source is recorded as a contradiction.
+- Corrected the MCP server sample (73 completed scans, not 1,899 servers), one
+  version number, and one evidence label.
+- The review ran on Opus. It gave no green light.
+
 ## [2026-12-22] ingest | Securing Open Source in the Age of AI (S199)
 - summary: wiki/sources/openssf-securing-open-source-age-ai-practical-guide.md
 - The publisher offers the PDF only through a form. The owner filled in the

@@ -126,7 +126,7 @@ that were approved but not captured are listed in [[overview]] under "Known gaps
 - [[nist-sp-800-218a-secure-software-development-practices]] — SP 800-218A, Secure Software Development Practices for Generative AI and Dual-Use Foundation Models: An SSDF Community Profile (NIST, 2024-07) · `standard`
 - [[google-secure-design-google]] — Secure by Design at Google (Google Research (Christoph Kern), 2024) · `vendor-claim`
 - [[cisa-secure-design-shifting-balance-cybersecurity-risk-principles]] — Secure-by-Design: Shifting the Balance of Cybersecurity Risk: Principles and Approaches for Secure by Design Software (CISA, 2023-10 (updated guide, 2025)) · `standard`
-- [[openssf-concise-guide-developing-more-secure-software]] — Concise Guide for Developing More Secure Software (OpenSSF Best Practices WG, 2023-06-14 (updated in place)) · `docs`
+- [[openssf-concise-guide-developing-more-secure-software]] — Concise Guide for Developing More Secure Software (OpenSSF Best Practices WG, 2023-06-14 (updated in place)) · `community-guide`
 - [[anthropic-code-review]] — Code Review (Claude Code docs) (Anthropic (code.claude.com), living (read 2026-12-16)) · `docs`
 - [[mitre-2026-cwe-top-25-key-insights]] — 2026 CWE Top 25 Key Insights (MITRE) (MITRE (CWE), 2026-12) · `standard`
 - [[engineering-catching-bugs-before-they-land-jittesting-s]] — Catching Bugs Before They Land: JiTTesting's Human-on-the-Loop Approach at Full Scale (Engineering at Meta, 2026-10-29) · `vendor-claim`

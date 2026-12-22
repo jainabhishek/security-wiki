@@ -55,7 +55,7 @@ npm released v12.0.0 on 2026-07-08. The release blocks the lifecycle scripts of 
 ## Notable claims & data
 
 - The npm registry listed 12.2.3 as the latest version on 2026-12-22.
-- An allowed script still runs with the user's rights. The notes describe a default, not a sandbox.
+- Note from this wiki, not from the release notes: the new default is not a sandbox. Review a script before you approve it.
 
 ## Connections
 
