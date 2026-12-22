@@ -2,7 +2,7 @@
 title: Trust but Verify? Uncovering the Security Debt of Autonomous Coding Agents
 type: source
 created: 2026-12-16
-updated: 2026-12-18
+updated: 2026-12-22
 author: A H M Nazmus Sakib, Dipayan Banik, Murtuza Jadliwala
 date: 2026-07-14
 source_url: https://arxiv.org/abs/2607.12428
@@ -60,4 +60,4 @@ The authors apply an LLM judge to risky files (CI, containers, infrastructure, s
 
 - Contrasts with [[arxiv-large-scale-comprehensive-measurement-ai-generated-code]] on secrets.
 - Related to [[owasp-ci-cd-security-cheat-sheet]], [[owasp-top-10-ci-cd-security-risks]], and [[owasp-secrets-management-cheat-sheet]].
-- Related to the OpenSSF and CNCF guide "Securing Open Source in the Age of AI" (S199, not captured).
+- Related to [[openssf-securing-open-source-age-ai-practical-guide]].

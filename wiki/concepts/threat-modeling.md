@@ -2,7 +2,7 @@
 title: Threat modeling
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 tags: [threat-modeling, design, stride, trust-boundaries, ai-agents]
 ---
 
@@ -41,7 +41,7 @@ This checklist suits a software company of 20 to 200 people.
 
 1. **Model each new service or major feature before coding.** Draw a data flow diagram with trust boundaries. Walk each element with the six STRIDE prompts ([[owasp-threat-modeling-cheat-sheet]]).
 2. **Record each threat with a response and an owner.** Use mitigate, eliminate, transfer, or accept. Turn each mitigation into a ticket or a test ([[owasp-threat-modeling-cheat-sheet]]).
-3. **Store the model in the repository.** Use a file such as `THREAT_MODEL.md` or `docs/security/threat-model.md`, so code reviews can update it ([[anthropic-llms-secure-source-code]], [[openai-codex-security-review-sdlc]]).
+3. **Store the model in the repository.** Use a file such as `THREAT_MODEL.md` or `docs/security/threat-model.md`, so code reviews can update it ([[anthropic-llms-secure-source-code]], [[openai-codex-security-review-sdlc]]). Name the configurations that you forbid or do not support, so you can decline reports that depend on them ([[openssf-securing-open-source-age-ai-practical-guide]], `community-guide`).
 4. **Re-run the model when a trust boundary changes.** Add one security-aware person to each session ([[owasp-threat-modeling-cheat-sheet]]). Update it when entry points, trust boundaries, or privileged operations move ([[openai-codex-security-review-sdlc]]).
 5. **Make mitigations testable.** The sheet says review involves all stakeholders and that mitigations must be testable ([[owasp-threat-modeling-cheat-sheet]]). Add a "threat model updated" step to design review ([[nist-guidelines-minimum-standards-developer-verification-software]]).
 6. **List the assets, entry points, attacker-controlled inputs, and risky operations.** OpenAI's example model records assets, input entry points, attacker-controlled inputs, trust boundaries, and risky operations ([[openai-codex-security-review-sdlc]]). Codex Security shows entry points, trust boundaries, sensitive data, and focus areas, and lets you edit them ([[openai-codex-security]]).
@@ -115,6 +115,7 @@ This checklist suits a software company of 20 to 200 people.
 - [[openai-introducing-aardvark-openai-s-agentic-security-researcher]]
 - [[openai-scaling-cyber-defenders-daybreak]]
 - [[openssf-finding-fixing-software-vulnerabilities-ai-guide-developers]]
+- [[openssf-securing-open-source-age-ai-practical-guide]]
 - [[owasp-application-security-verification-standard-5-0]]
 - [[owasp-samm]]
 - [[owasp-secure-code-review-cheat-sheet]]

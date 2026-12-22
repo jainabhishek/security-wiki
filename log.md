@@ -140,6 +140,16 @@ Event types: `ingest`, `query`, `lint`, `schema`.
 - touched: dependency-management, package-registry-security,
   github-disrupting-supply-chain-attacks-npm-github-actions, overview, index
 
+## [2026-12-22] ingest | Securing Open Source in the Age of AI (S199)
+- summary: wiki/sources/openssf-securing-open-source-age-ai-practical-guide.md
+- The publisher offers the PDF only through a form. The owner filled in the
+  form and supplied the file. All 20 pages were read. The PDF is not in the
+  repository.
+- touched: coordinated-vulnerability-disclosure, threat-modeling,
+  package-hallucination, vulnerability-management,
+  software-supply-chain-security, openssf, overview, index, and four source
+  pages that named S199 as not captured
+
 ## [2026-12-22] lint | Fixes from the fourth advisor review
 - The npm advice now says not to combine `ignore-scripts=true` with npm v12
   approvals. The npm v12 config docs were read live and are not captured.
@@ -202,3 +212,12 @@ Event types: `ingest`, `query`, `lint`, `schema`.
   "about 530" counts, the secret scanning rule, and the honeytoken test scope.
 - `tools/wikilib.py` now stops on a file that is not valid UTF-8, and names it.
 - The review ran on Opus. It gave no green light, so the loop ended.
+
+## [2026-12-22] lint | Fixes from the advisor loop on the S199 guide, round 1
+- `coordinated-vulnerability-disclosure` now says to respect a project that
+  refuses AI-made code or analysis, and to test and review an AI-written patch.
+- `package-hallucination` records that the guide and the USENIX paper differ on
+  names shared between models.
+- Smaller fixes on the source page: "consider" an AI policy, "can take" 1 to 8
+  hours, three audiences, the origin of the date, and links in both directions.
+- The review ran on Opus. It gave no green light.

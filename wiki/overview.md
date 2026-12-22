@@ -14,7 +14,7 @@ pipeline, its secrets and access controls, the AI agents that read and change
 the code, and the ways to find and prove bugs. Network and cloud
 infrastructure, model training, and compliance certification are out of scope.
 
-The wiki holds 429 source pages, 44 concept pages, and the entity pages
+The wiki holds 430 source pages, 44 concept pages, and the entity pages
 for organizations, standards, products, and proof tools. Start with the
 concept pages below. Each concept page has a numbered "What to do" list
 for a company of this size. Most steps cite a source, and a few are the wiki's
@@ -143,8 +143,6 @@ Each point names its evidence label (see `CLAUDE.md`).
 
 These sources were approved but not captured, so no page cites them:
 
-- S199, OpenSSF and CNCF "Securing Open Source in the Age of AI" (behind a
-  form).
 - S351, ACM paper "Formal Methods in Industry: A Critical Evaluation of Their
   Use at AWS" (optional; ACM returned HTTP 403).
 - S407, Google AI Vulnerability Reward Program rules (optional; the page needs

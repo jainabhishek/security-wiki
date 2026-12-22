@@ -2,7 +2,7 @@
 title: AI-generated code risks
 type: concept
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 tags: [ai-code, code-review, sast, supply-chain, vibe-coding]
 ---
 
@@ -117,6 +117,7 @@ These steps suit a company of 20 to 200 people.
 - [[openssf-finding-fixing-software-vulnerabilities-ai-guide-developers]]
 - [[openssf-security-focused-guide-ai-code-assistant-instructions]]
 - [[owasp-samm]]
+- [[openssf-securing-open-source-age-ai-practical-guide]]
 - [[usenix-have-package-you-comprehensive-analysis-package-hallucinations]]
 - [[lean-when-ai-writes-world-s-software-who]]
 - [[andtruth-blog-ground-truth-what-program-verification]]
