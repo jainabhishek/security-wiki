@@ -2,7 +2,7 @@
 title: Development containers (Claude Code docs)
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: Anthropic
 date: living page (read 2026-12-16)
 source_url: https://code.claude.com/docs/en/devcontainer
@@ -25,7 +25,7 @@ The page shows how to install Claude Code in a dev container with the Claude Cod
 ## Key points
 
 - Anthropic's warning: a dev container with `--dangerously-skip-permissions` does not prevent exfiltration of anything accessible inside the container, including `~/.claude` credentials. Use trusted repositories only.
-- Do not mount `~/.ssh` or cloud credential files into the container. Use repository-scoped or short-lived tokens, and pass cloud credentials as `containerEnv`, Codespaces secrets, or workload identity.
+- Do not mount `~/.ssh` or cloud credential files into the container. Use repository-scoped or short-lived tokens. For Bedrock, Google Cloud, or Foundry, prefer workload identity. The page also lists a Codespaces secret and `containerEnv`. Note from this wiki: never write a credential value in `devcontainer.json`, because teams commit that file.
 - The feature tag `:1.0` pins the install script, not the Claude Code release. The feature installs the latest release and auto-updates unless `DISABLE_AUTOUPDATER=1`.
 - To pin the version, install `@anthropic-ai/claude-code@X.Y.Z` with npm in the Dockerfile.
 - `/etc/claude-code/managed-settings.json` has the highest precedence on Linux. A Dockerfile in the repo can be edited by anyone with write access, so use server-managed settings or MDM for policy engineers cannot bypass.

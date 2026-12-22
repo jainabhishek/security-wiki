@@ -2,7 +2,7 @@
 title: 2026 CWE Top 25 Key Insights (MITRE)
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: MITRE CWE Program
 date: 2026-12
 source_url: https://cwe.mitre.org/top25/archive/2026/2026_key_insights.html
@@ -20,7 +20,7 @@ tags: [cwe, weaknesses, kev, epss, ranking]
 
 ## Summary
 
-The 2026 list uses 81,550 CVE Records, more than twice the 39,080 of 2025. The scoring now weighs exploitation evidence (CISA KEV count and average EPSS) equally with frequency and severity. As a result, weaknesses that appear often but are rarely exploited fell, and weaknesses with many known-exploited CVEs rose.
+The 2026 list uses 81,550 CVE Records, more than twice the 39,080 of 2025. The scoring now adds exploitation evidence to frequency and severity. The CISA KEV count and the average EPSS score get equal weight with each other. As a result, weaknesses that appear often but are rarely exploited fell, and weaknesses with many known-exploited CVEs rose.
 
 Cross-site scripting (CWE-79) stays first. OS command injection (CWE-78) rises to second, 0.05 points behind. Missing authentication (CWE-306) rises 17 places to fourth. Authentication and access-control weaknesses fill much of the middle of the list. Cross-site request forgery (CWE-352) falls from third to 44th.
 
@@ -56,7 +56,7 @@ Cross-site scripting (CWE-79) stays first. OS command injection (CWE-78) rises t
 - 81,550 CVE Records analyzed, against 39,080 in 2025. 23 CWEs had over 1,000 mappings, against 6 in 2025.
 - Top 25 held 51,426 mappings in total. 54.53% were "Allowed", 26.11% "Allowed-with-Review", 19.36% "Discouraged".
 - CWE-352 had 1,272 mappings, KEV count 1, average EPSS 0.2%.
-- Scoring uses KEV count and average EPSS with equal weight. EPSS data is from 2026-12-01.
+- The KEV count and the average EPSS score get equal weight with each other. The capture gives no weight for either one against frequency or severity. EPSS data is from 2026-12-01.
 
 ## Connections
 

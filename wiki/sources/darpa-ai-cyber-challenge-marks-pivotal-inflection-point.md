@@ -2,7 +2,7 @@
 title: "AI Cyber Challenge marks pivotal inflection point for cyber defense"
 type: source
 created: 2026-12-16
-updated: 2026-12-16
+updated: 2026-12-22
 author: DARPA
 date: 2025-08-08
 source_url: https://www.darpa.mil/news/2025/aixcc-results
@@ -24,12 +24,12 @@ tags: [aixcc, darpa, cyber-reasoning-system, results, open-source]
 
 ## Summary
 
-DARPA reports the August 2025 AIxCC final. Seven teams ran autonomous cyber reasoning systems on challenges built from real open-source code. DARPA states the headline numbers: 86% of synthetic bugs found, 68% of those patched, and about $152 per task. All seven systems are to be released as open source. The label `standard` here means government-published information, not a technical standard.
+DARPA reports the August 2025 AIxCC final. Seven teams ran autonomous cyber reasoning systems on challenges built from real open-source code. DARPA states the headline numbers: 86% of synthetic bugs found, a patch rate of 68%, and about $152 per task. All seven systems are to be released as open source. The label `standard` here means government-published information, not a technical standard.
 
 ## Key points
 
 - Winners: Team Atlanta ($4 million), Trail of Bits ($3 million), Theori ($1.5 million).
-- Final round: 54 million lines of code. 54 of 63 synthetic vulnerabilities found (86%) and 43 patched (68% of found).
+- Final round: 54 million lines of code. 54 of 63 synthetic vulnerabilities found (86%) and 43 patched. DARPA calls this 68% of the bugs found, but 43 of 54 is about 80%, and 43 of all 63 is 68%.
 - Real bugs: 18 non-synthetic vulnerabilities (6 in C, 12 in Java) and 11 patches for real vulnerabilities, under responsible disclosure.
 - Cost and speed: about $152 per task; patches in about 45 minutes on average.
 - Progress from the 2024 semifinal: find rate from 37% to 86%, patch rate from 25% to 68%.
